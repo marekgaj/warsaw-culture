@@ -1,18 +1,18 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T15:14:34Z",
+  "built_at": "2026-12-29T22:18:05Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
-    "total": 301,
-    "must_see": 50,
-    "curated_8plus": 177,
-    "top_picks": 50,
-    "new_drops": 301,
+    "total": 303,
+    "must_see": 51,
+    "curated_8plus": 179,
+    "top_picks": 51,
+    "new_drops": 303,
     "coming_soon": 3,
-    "sold_out": 11
+    "sold_out": 10
   },
   "picks": [
     {
@@ -27,8 +27,8 @@
       "tier": "worth_it",
       "urg": "fast_sellout",
       "top": false,
-      "so": true,
-      "tk_st": "sold_out",
+      "so": false,
+      "tk_st": "available",
       "hrs": "",
       "free": "",
       "what": "Polish-language contemporary drama directed by Jarosław Tumidajski at Teatr Współczesny.",
@@ -113,7 +113,7 @@
       "v": "STUDIO teatrgaleria",
       "p": "",
       "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3971&ter_idt=b915e064dff3c4ded535e1662b866346",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3972&ter_idt=381ef811d600e8ffc07d5eab4dd86464",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -127,8 +127,7 @@
       "perf": [
         [
           "2026-12-29",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3971&ter_idt=b915e064dff3c4ded535e1662b866346"
+          "19:00"
         ],
         [
           "2026-12-30",
@@ -425,7 +424,7 @@
       "v": "Teatr Polonia",
       "p": "",
       "u": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/957326",
+      "tk": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
       "s": 7,
       "tier": "radar",
       "urg": "",
@@ -9670,6 +9669,38 @@
       "new_dates": []
     },
     {
+      "k": "eivind aarset 4tet w audun erlien erland dahlen wetle holte|pardon to tu",
+      "t": "Eivind Aarset 4tet",
+      "c": "music",
+      "v": "Pardon, To Tu",
+      "p": "",
+      "u": "https://pardontotu.pl/wydarzenia/eivind-aarset-4tet-w-audun-erlien-erland-dahlen-wetle-holte/",
+      "tk": "https://pardontotu.pl/wydarzenia/eivind-aarset-4tet-w-audun-erlien-erland-dahlen-wetle-holte/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Norwegian nu-jazz guitarist Eivind Aarset plays with Audun Erlien and drummers Erland Dahlen and Wetle Holte.",
+      "why": "A potent, atmospheric double-drum Nordic jazz lineup—essential listening for adventurous ears at Pardon, To Tu.",
+      "perf": [
+        [
+          "2027-02-24",
+          "20:30"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-29T22:18:05Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-24"
+      ]
+    },
+    {
       "k": "thee marloes|jassmine",
       "t": "Thee Marloes",
       "c": "music",
@@ -11221,6 +11252,43 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "emmet cohen trio|jassmine",
+      "t": "Emmet Cohen Trio",
+      "c": "music",
+      "v": "Jassmine",
+      "p": "",
+      "u": "https://jassmine.com/concert/emmet-cohen-trio/",
+      "tk": "https://jassmine.com/concert/emmet-cohen-trio/",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "American jazz pianist Emmet Cohen leads his swinging trio across two intimate club sets at Jassmine.",
+      "why": "A rare Warsaw stop for one of contemporary jazz's brightest headliners; the close-up room makes it unmissable.",
+      "perf": [
+        [
+          "2027-03-23",
+          "19:00"
+        ],
+        [
+          "2027-03-24",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-29T22:18:05Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-23",
+        "2027-03-24"
+      ]
     },
     {
       "k": "kiedy stopnieje snieg|tr warszawa",
