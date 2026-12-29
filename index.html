@@ -4,7 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Curated Warsaw theatre, opera, ballet, classical concerts, jazz, electronic nights, and exhibitions — updated twice daily for early-ticket drops.">
+<meta name="application-name" content="Warsaw Culture Radar">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Warsaw Culture">
+<meta name="theme-color" id="themeColorMeta" content="#f9f9f7">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f9f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0d">
+<link rel="canonical" href="https://marekgaj.github.io/warsaw-culture/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marekgaj.github.io/warsaw-culture/">
+<meta property="og:site_name" content="Warsaw Culture Radar">
+<meta property="og:title" content="Warsaw Culture Radar">
+<meta property="og:description" content="Curated Warsaw theatre, opera, ballet, classical concerts, jazz, electronic nights, and exhibitions — updated twice daily for early-ticket drops.">
+<meta property="og:image" content="https://marekgaj.github.io/warsaw-culture/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Warsaw Culture Radar">
+<meta name="twitter:description" content="Curated Warsaw theatre, opera, ballet, classical concerts, jazz, electronic nights, and exhibitions — updated twice daily for early-ticket drops.">
+<meta name="twitter:image" content="https://marekgaj.github.io/warsaw-culture/og-image.png">
 <title>Warsaw Culture Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap">
 <style>
 :root{
@@ -48,9 +76,12 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;padding:0;background:var(--page);color:var(--ink);font:15px/1.45 var(--body)}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:var(--gutter);padding-block:24px 64px}
+body{margin:0;padding:0;background:var(--page);color:var(--ink);font:15px/1.45 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{max-width:1040px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) calc(var(--gutter) + env(safe-area-inset-right)) calc(64px + env(safe-area-inset-bottom)) calc(var(--gutter) + env(safe-area-inset-left))}
 button,select,input{font:inherit;color:inherit}
+button,a,summary,.day[data-day]{-webkit-tap-highlight-color:transparent}
+button,.iconbtn,.types button,.tbtn,.fmore-btn,.tier-pills button,.savebtn,.pbtn,.morebtn,.day[data-day]{user-select:none;-webkit-user-select:none}
+.iconbtn:active,.types button:active,.tbtn:active,.fmore-btn:active,.tier-pills button:active,.savebtn:active,.pbtn:active,.morebtn:active,.links a:active{transform:scale(.97)}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
 :focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:6px}
@@ -62,12 +93,21 @@ a:hover{text-decoration:underline}
 /* masthead */
 .hdr{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;padding-bottom:11px;border-bottom:3px solid var(--ink);position:relative}
 .hdr::after{content:"";position:absolute;left:0;right:0;bottom:-6px;border-bottom:1px solid var(--ink)}
-.hdr-title{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;min-width:0}
+.hdr-title{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;min-width:0}
+.brand-mark{width:28px;height:28px;border-radius:7px;flex:0 0 auto;display:block;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 h1{font-family:var(--display);font-weight:700;font-size:34px;line-height:1.05;margin:0;letter-spacing:-.012em}
 .stamp{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.stamp-btn{border:0;background:none;padding:2px 4px;margin:-2px -4px;border-radius:6px;color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.stamp-btn:hover{color:var(--ink);background:var(--wash)}
+.stamp-btn.is-offline{color:var(--soon-ink)}
+.stamp-btn .spin{display:inline-block;transition:transform .4s ease}
+.stamp-btn.loading .spin{animation:wcr-spin .85s linear infinite}
+@keyframes wcr-spin{to{transform:rotate(360deg)}}
 .hdr-right{margin-left:auto;display:flex;gap:6px;align-items:center;flex-shrink:0}
 .iconbtn{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
 .iconbtn:hover{background:var(--wash)}
+.iconbtn.install{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
+.iconbtn.install:hover{opacity:.9}
 .subhead{margin:12px 0 0;color:var(--ink2);font-size:14px;max-width:74ch}
 
 /* filters */
@@ -212,6 +252,27 @@ dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(3px);-webkit-ba
 .dbody .row:last-child{border-bottom:0}
 .dsec{padding:16px 2px 6px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;border-bottom:1px solid var(--grid)}
 
+/* skeleton loader */
+.skel-list{margin-top:22px;border-top:1px solid var(--grid)}
+.skel-row{display:grid;grid-template-columns:var(--wcol) minmax(0,1fr);gap:0 var(--cgap);padding:16px 4px;border-bottom:1px solid var(--grid)}
+.skel-b{display:block;border-radius:6px;background:linear-gradient(90deg,var(--wash) 25%,var(--grid) 50%,var(--wash) 75%);background-size:200% 100%;animation:wcr-shimmer 1.3s ease-in-out infinite}
+@keyframes wcr-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.skel-date{height:16px;width:54px;margin-bottom:7px}
+.skel-sub{height:12px;width:38px}
+.skel-pill{height:12px;width:96px;margin-bottom:9px}
+.skel-ttl{height:20px;width:72%;margin-bottom:8px}
+.skel-meta{height:13px;width:48%}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--ink);color:var(--page);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:100;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* install guide inside dialog */
+.inst-steps{margin:14px 0 6px;padding:0;list-style:none;display:grid;gap:12px}
+.inst-steps li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--grid);border-radius:12px;background:var(--surface);font-size:14.5px;line-height:1.4}
+.inst-num{flex:0 0 auto;width:26px;height:26px;border-radius:999px;background:var(--gold-bg);color:var(--gold-ink);font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.inst-note{margin:12px 0 6px;color:var(--muted);font-size:13px;line-height:1.45}
+
 footer{margin-top:40px;color:var(--muted);font-size:13.5px;display:grid;gap:10px;border-top:1px solid var(--grid);padding-top:16px;max-width:74ch}
 footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
 .pbtn{border:1px solid var(--hairline);background:var(--surface);border-radius:8px;min-height:38px;padding:0 13px;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink2)}
@@ -220,8 +281,9 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
 
 @media (max-width:640px){
   :root{--gutter:14px;--wcol:58px;--cgap:8px}
-  .wrap{padding-block:14px 56px}
+  .wrap{padding:calc(14px + env(safe-area-inset-top)) calc(var(--gutter) + env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) calc(var(--gutter) + env(safe-area-inset-left))}
   .hdr{gap:6px 10px;padding-bottom:9px}
+  .brand-mark{width:24px;height:24px;border-radius:6px}
   h1{font-size:24px}
   .stamp{font-size:10.5px}
   .iconbtn{min-height:30px;padding:0 9px;font-size:12px}
@@ -259,20 +321,24 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
   .chip,.cmore{display:none}
   .ccount{display:inline-block;min-width:22px;padding:1px 6px;border-radius:999px;background:var(--wash);color:var(--ink2);font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
   .ccount.top{background:var(--gold-bg);color:var(--gold-ink)}
-  dialog{max-height:92vh;width:calc(100% - 14px)}
-  .dbody{padding-inline:10px}
+  dialog{margin:auto 0 0;width:100%;max-height:88dvh;border-radius:18px 18px 0 0;border-left:0;border-right:0;border-bottom:0;overscroll-behavior:contain}
+  .dhead{padding-top:22px;position:sticky;top:0}
+  .dhead::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:38px;height:4px;border-radius:999px;background:var(--hairline)}
+  .dbody{padding:0 10px calc(18px + env(safe-area-inset-bottom))}
 }
-@media (prefers-reduced-motion:reduce){ details.fold > summary::after{transition:none} html{scroll-behavior:auto} }
+@media (prefers-reduced-motion:reduce){ details.fold > summary::after,.toast,.stamp-btn .spin{transition:none;animation:none} .skel-b{animation:none} html{scroll-behavior:auto} }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hdr" id="top">
     <div class="hdr-title">
+      <img src="favicon.svg" alt="" width="28" height="28" class="brand-mark">
       <h1>Warsaw Culture Radar</h1>
-      <span class="stamp" id="stamp">Loading…</span>
+      <button class="stamp-btn" id="stampBtn" type="button" title="Refresh programme" aria-label="Refresh programme"><span id="stamp">Loading…</span><span class="spin" aria-hidden="true">↻</span></button>
     </div>
     <div class="hdr-right">
+      <button class="iconbtn install" id="installBtn" type="button" hidden>Install</button>
       <button class="iconbtn" id="shareBtn" type="button">Share</button>
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle color theme">Theme</button>
     </div>
@@ -302,7 +368,14 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
     <nav class="jump-nav" id="jumpNav" aria-label="Jump to section"></nav>
   </div>
 
-  <main id="main"><p class="empty">Loading the programme…</p></main>
+  <main id="main" aria-busy="true">
+    <div class="skel-list" aria-label="Loading programme">
+      <div class="skel-row"><div><span class="skel-b skel-date"></span><span class="skel-b skel-sub"></span></div><div><span class="skel-b skel-pill"></span><span class="skel-b skel-ttl"></span><span class="skel-b skel-meta"></span></div></div>
+      <div class="skel-row"><div><span class="skel-b skel-date"></span><span class="skel-b skel-sub"></span></div><div><span class="skel-b skel-pill"></span><span class="skel-b skel-ttl"></span><span class="skel-b skel-meta"></span></div></div>
+      <div class="skel-row"><div><span class="skel-b skel-date"></span><span class="skel-b skel-sub"></span></div><div><span class="skel-b skel-pill"></span><span class="skel-b skel-ttl"></span><span class="skel-b skel-meta"></span></div></div>
+      <div class="skel-row"><div><span class="skel-b skel-date"></span><span class="skel-b skel-sub"></span></div><div><span class="skel-b skel-pill"></span><span class="skel-b skel-ttl"></span><span class="skel-b skel-meta"></span></div></div>
+    </div>
+  </main>
 
   <footer>
     <div id="footMeta">Curated twice daily directly from Warsaw theatres, opera houses, concert halls, clubs, and museums. <span class="star">★</span> marks 9–10/10 must-see highlights. Sold out means sold out at last check — returns may still appear.</div>
@@ -316,6 +389,7 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
   </footer>
 </div>
 <dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
@@ -378,20 +452,96 @@ const CAL_OPEN_WEEKS=5, LEAD_N=6, TOP=9;
 let D=null, ALL=[], ORIG={}, SAVED=new Set();
 const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,venue:"",q:"",calAll:false};
 
-// Theme
+// Toast notification
+let toastTimer=null;
+function showToast(msg){
+  const el=document.getElementById("toast");
+  if(!el) return;
+  el.textContent=msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove("show"),2200);
+}
+
+// Theme + dynamic status bar theme-color
+function syncThemeColor(){
+  const cur=document.documentElement.getAttribute("data-theme");
+  const isDark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const meta=document.getElementById("themeColorMeta");
+  if(meta) meta.setAttribute("content",isDark?"#0d0d0d":"#f9f9f7");
+}
 (function initTheme(){
   try{
     const th=localStorage.getItem("wcr-theme");
     if(th==="dark"||th==="light") document.documentElement.setAttribute("data-theme",th);
   }catch(_){}
+  syncThemeColor();
 })();
+try{
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",syncThemeColor);
+}catch(_){}
 document.getElementById("themeBtn").addEventListener("click",()=>{
   const cur=document.documentElement.getAttribute("data-theme");
   const isDark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
   const next=isDark?"light":"dark";
   document.documentElement.setAttribute("data-theme",next);
   try{ localStorage.setItem("wcr-theme",next); }catch(_){}
+  syncThemeColor();
 });
+
+// Service Worker registration
+if("serviceWorker" in navigator){
+  window.addEventListener("load",()=>{
+    navigator.serviceWorker.register("./sw.js").catch(()=>{});
+  });
+}
+
+// Non-intrusive Install flow (Android/Desktop beforeinstallprompt + iOS Safari guide)
+(function initInstall(){
+  const btn=document.getElementById("installBtn");
+  const isStandalone=window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
+  if(!btn||isStandalone) return;
+  let deferredPrompt=null;
+  const ua=navigator.userAgent||"";
+  const isIOS=/iPad|iPhone|iPod/.test(ua)&&/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+
+  window.addEventListener("beforeinstallprompt",e=>{
+    e.preventDefault();
+    deferredPrompt=e;
+    btn.hidden=false;
+  });
+  window.addEventListener("appinstalled",()=>{
+    deferredPrompt=null;
+    btn.hidden=true;
+    showToast("Installed on your home screen");
+  });
+  if(isIOS) btn.hidden=false;
+
+  btn.addEventListener("click",async()=>{
+    if(deferredPrompt){
+      deferredPrompt.prompt();
+      try{
+        const res=await deferredPrompt.userChoice;
+        if(res&&res.outcome==="accepted") btn.hidden=true;
+      }catch(_){}
+      deferredPrompt=null;
+      return;
+    }
+    if(isIOS){
+      const dlg=document.getElementById("dlg");
+      dlg.innerHTML=`<div class="dhead"><h3 id="dlgTitle">Install Warsaw Culture Radar</h3><button class="dclose" type="button" aria-label="Close">×</button></div>
+        <div class="dbody">
+          <ol class="inst-steps">
+            <li><span class="inst-num">1</span><span>Tap the <strong>Share</strong> icon (square with arrow) in Safari's toolbar.</span></li>
+            <li><span class="inst-num">2</span><span>Scroll down and tap <strong>Add to Home Screen</strong>, then confirm <strong>Add</strong>.</span></li>
+          </ol>
+          <p class="inst-note">It opens full-screen like a native app, keeps the latest programme offline, and updates twice daily.</p>
+        </div>`;
+      document.documentElement.style.overflow="hidden";
+      if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
+    }
+  });
+})();
 
 // Saved shortlist
 (function loadSaved(){
@@ -798,7 +948,8 @@ dlg.addEventListener("click",e=>{
 });
 
 function toggleSave(key){
-  if(SAVED.has(key)) SAVED.delete(key); else SAVED.add(key);
+  const adding=!SAVED.has(key);
+  if(adding) SAVED.add(key); else SAVED.delete(key);
   persistSaved();
   // Refresh all matching save buttons in place (including inside open modal)
   document.querySelectorAll(`[data-save="${CSS.escape(key)}"]`).forEach(btn=>{
@@ -810,6 +961,7 @@ function toggleSave(key){
   renderControls();
   if(state.onlySaved) render();
   else renderSummaryAndJump();
+  showToast(adding?"Saved to shortlist":"Removed from shortlist");
 }
 
 // wiring
@@ -848,9 +1000,25 @@ document.getElementById("main").addEventListener("click",e=>{
   const l=e.target.closest("[data-l]"); if(l){ state.lang=l.dataset.l; update(); return; }
   if(e.target.id==="calMore"||e.target.id==="calLess"){ state.calAll=e.target.id==="calMore"; render(); }
 });
-document.getElementById("shareBtn").addEventListener("click",()=>{
+document.getElementById("shareBtn").addEventListener("click",async()=>{
   const url=location.href, btn=document.getElementById("shareBtn");
-  const done=()=>{ btn.textContent="Copied!"; setTimeout(()=>{ btn.textContent="Share"; },1600); };
+  if(navigator.share){
+    try{
+      await navigator.share({
+        title:"Warsaw Culture Radar",
+        text:"Curated Warsaw theatre, opera, ballet, concerts, jazz, club & exhibitions.",
+        url
+      });
+      return;
+    }catch(err){
+      if(err&&err.name==="AbortError") return;
+    }
+  }
+  const done=()=>{
+    btn.textContent="Copied!";
+    showToast("Link copied");
+    setTimeout(()=>{ btn.textContent="Share"; },1600);
+  };
   try{ navigator.clipboard.writeText(url).then(done,()=>{ prompt("Copy this link:",url); }); }catch(_){ prompt("Copy this link:",url); }
 });
 
@@ -858,7 +1026,7 @@ function copyPoll(lines, label){
   const txt=lines.slice(0,12).join("\n");
   const out=document.getElementById("pollOut"), msg=document.getElementById("pollMsg");
   out.value=txt||"Nothing matching right now."; out.hidden=false;
-  const ok=()=>{ msg.textContent=`Copied ${Math.min(12,lines.length)} ${label} (WhatsApp limit: 12).`; };
+  const ok=()=>{ msg.textContent=`Copied ${Math.min(12,lines.length)} ${label} (WhatsApp limit: 12).`; showToast(`Copied ${Math.min(12,lines.length)} ${label}`); };
   const no=()=>{ out.focus(); out.select(); msg.textContent="Select all and copy."; };
   try{ navigator.clipboard.writeText(txt).then(ok,no); }catch(_){ no(); }
 }
@@ -880,27 +1048,58 @@ document.getElementById("savedPollBtn").addEventListener("click",()=>{
   copyPoll(lines,"saved picks");
 });
 
-// load data
-fetch("picks.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
-  D=data;
-  ORIG=Object.fromEntries((D.picks||[]).map(p=>[p.k,(p.perf||[]).length]));
-  ALL=(D.picks||[])
-    .map(p=>Object.assign({},p,{perf:(p.perf||[]).filter(x=>x[0]>=T)}))
-    .filter(p=>p.run?p.run[1]>=T:p.perf.length>0);
-  // Drop saved IDs that no longer exist in the radar
-  const validKeys=new Set(ALL.map(p=>p.k));
-  const before=SAVED.size;
-  SAVED.forEach(k=>{ if(!validKeys.has(k)) SAVED.delete(k); });
-  if(SAVED.size!==before) persistSaved();
+// load data (+ tap-to-refresh & offline status indicator)
+function updateStamp(){
+  const stampEl=document.getElementById("stamp");
+  const btn=document.getElementById("stampBtn");
+  if(!stampEl||!btn) return;
+  const offline=!navigator.onLine;
+  btn.classList.toggle("is-offline",offline);
+  if(D){
+    stampEl.textContent=(offline?"Offline · ":"Updated ")+day(D.built);
+  }else if(offline){
+    stampEl.textContent="Offline";
+  }
+}
+function loadProgramme(isRefresh){
+  const btn=document.getElementById("stampBtn");
+  const mainEl=document.getElementById("main");
+  if(btn) btn.classList.add("loading");
+  fetch("picks.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
+    D=data;
+    ORIG=Object.fromEntries((D.picks||[]).map(p=>[p.k,(p.perf||[]).length]));
+    ALL=(D.picks||[])
+      .map(p=>Object.assign({},p,{perf:(p.perf||[]).filter(x=>x[0]>=T)}))
+      .filter(p=>p.run?p.run[1]>=T:p.perf.length>0);
+    // Drop saved IDs that no longer exist in the radar
+    const validKeys=new Set(ALL.map(p=>p.k));
+    const before=SAVED.size;
+    SAVED.forEach(k=>{ if(!validKeys.has(k)) SAVED.delete(k); });
+    if(SAVED.size!==before) persistSaved();
 
-  const newCnt=ALL.filter(p=>p.is_new).length;
-  D._isBaseline=ALL.length>20&&(newCnt/ALL.length)>0.8;
-  document.getElementById("stamp").textContent="Updated "+day(D.built);
-  renderControls();
-  render();
-}).catch(()=>{
-  document.getElementById("main").innerHTML=`<p class="empty">The programme didn't load. Refresh to try again.</p>`;
-});
+    const newCnt=ALL.filter(p=>p.is_new).length;
+    D._isBaseline=ALL.length>20&&(newCnt/ALL.length)>0.8;
+    if(mainEl) mainEl.setAttribute("aria-busy","false");
+    updateStamp();
+    renderControls();
+    render();
+    if(isRefresh) showToast(navigator.onLine?"Programme updated":"Offline — showing saved programme");
+  }).catch(()=>{
+    if(mainEl) mainEl.setAttribute("aria-busy","false");
+    if(D){
+      updateStamp();
+      showToast("Offline — showing saved programme");
+    }else{
+      mainEl.innerHTML=`<p class="empty">The programme didn't load. Tap the timestamp above to try again.</p>`;
+    }
+  }).finally(()=>{
+    if(btn) btn.classList.remove("loading");
+  });
+}
+document.getElementById("stampBtn").addEventListener("click",()=>loadProgramme(true));
+window.addEventListener("offline",updateStamp);
+window.addEventListener("online",()=>{ updateStamp(); loadProgramme(true); });
+loadProgramme(false);
 })();
 </script>
 </body>

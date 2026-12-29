@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#1e1d1a"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="11.5" fill="none" stroke="#e9c46a" stroke-opacity="0.32" stroke-width="1.2"/>
+  <!-- High-contrast geometric editorial serif W (font-independent) -->
+  <path d="M10.5 19.5h8.4v2h-2.3l6.1 19.2 6.0-16.8h3.4l5.9 16.8 6.2-19.2h-2.3v-2h8.2v2h-2.2l-8.1 24.5h-4.1l-5.3-15.2-5.4 15.2h-4.1l-8.1-24.5h-2.3z" fill="#faf8f2"/>
+  <!-- Theatre crimson playbill rule -->
+  <rect x="20" y="49.5" width="24" height="2.4" rx="1.2" fill="#b92c44"/>
+  <!-- Warm gold 4-point star -->
+  <path d="M51 11.2c.3 3.0 1.0 3.7 4.0 4.0-3.0.3-3.7 1.0-4.0 4.0-.3-3.0-1.0-3.7-4.0-4.0 3.0-.3 3.7-1.0 4.0-4.0z" fill="#e9c46a"/>
+</svg>
