@@ -1,4 +1,4 @@
-const CACHE_NAME = "wcr-shell-v1";
+const CACHE_NAME = "wcr-shell-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
