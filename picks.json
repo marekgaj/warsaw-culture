@@ -1,18 +1,18 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T15:10:12Z",
+  "built_at": "2026-12-29T15:14:34Z",
   "weeks": 16,
-  "sources_ok": 24,
-  "sources_total": 24,
+  "sources_ok": 23,
+  "sources_total": 23,
   "default_tier": "curated",
   "stats": {
-    "total": 338,
+    "total": 301,
     "must_see": 50,
-    "curated_8plus": 180,
+    "curated_8plus": 177,
     "top_picks": 50,
-    "new_drops": 338,
+    "new_drops": 301,
     "coming_soon": 3,
-    "sold_out": 15
+    "sold_out": 11
   },
   "picks": [
     {
@@ -355,74 +355,6 @@
       ]
     },
     {
-      "k": "ciemny grylaz|och teatr",
-      "t": "Ciemny Grylaż",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4651/ciemny-grylaz-2023-12-07-15-59-09-174",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/957303",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Cezary Żak directs the classic Polish satirical comedy of PRL-era absurdity at Och-Teatr.",
-      "why": "Smart, biting classic satire in a reliable boulevard production for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ],
-        [
-          "2027-02-17",
-          "19:00"
-        ],
-        [
-          "2027-02-18",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "ferdydurke|teatr druga strefa",
-      "t": "Ferdydurke",
-      "c": "theatre",
-      "v": "Teatr Druga Strefa",
-      "p": "",
-      "u": "https://e-teatr.pl/ferdydurke-s30258",
-      "tk": "https://www.teatrdrugastrefa.pl/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Intimate independent adaptation of Witold Gombrowicz's absurdist classic, directed by Alejandro Radawski.",
-      "why": "Worth a curious detour for Gombrowicz fans, though it remains a modest fringe staging.",
-      "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "grzegorz turnau|jassmine",
       "t": "Grzegorz Turnau",
       "c": "music",
@@ -642,89 +574,6 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
-    },
-    {
-      "k": "klub kawalerow|och teatr",
-      "t": "Klub Kawalerów",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4962/klub-kawalerow-2025-10-23",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1002529",
-      "s": 7,
-      "tier": "radar",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Krystyna Janda directs Michał Bałucki's classic 19th-century Polish comedy at Och-Teatr.",
-      "why": "Light, well-acted period farce that keeps selling out—solid boulevard browsing for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2026-12-31",
-          "17:00"
-        ],
-        [
-          "2026-12-31",
-          "20:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "osiecka dzikosc serca|teatr rampa",
-      "t": "Osiecka. Dzikość serca (Osiecka: Wild at Heart)",
-      "c": "theatre",
-      "v": "Teatr Rampa",
-      "p": "",
-      "u": "https://e-teatr.pl/osiecka-dzikosc-serca-s31332",
-      "tk": "https://www.teatr-rampa.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Musical-biographical stage tribute to iconic Polish lyricist Agnieszka Osiecka, directed by Lena Frankiewicz at Teatr Rampa.",
-      "why": "Smart direction lifts this above routine jukebox fare, though the off-center venue and Polish-heavy poetry limit crossover pull.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-02",
-        "2027-01-03"
-      ]
     },
     {
       "k": "very very happy end|teatr powszechny",
@@ -1129,51 +978,6 @@
       "new_dates": []
     },
     {
-      "k": "prezent|teatr komedia",
-      "t": "Prezent (The Gift)",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/prezent-s30408",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary stage comedy directed by Aneta Groszyńska at Teatr Komedia.",
-      "why": "Sharper directing than typical Warsaw comedy stages, making it a decent lighter night out.",
-      "perf": [
-        [
-          "2026-12-31",
-          "17:00"
-        ],
-        [
-          "2026-12-31",
-          "20:30"
-        ],
-        [
-          "2027-01-27",
-          "19:00"
-        ],
-        [
-          "2027-01-28",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-27",
-        "2027-01-28"
-      ]
-    },
-    {
       "k": "przetanczmy to sylwester w nowym teatrze|nowy teatr",
       "t": "Przetańczmy to! Sylwester w Nowym Teatrze (NYE Party)",
       "c": "music",
@@ -1548,48 +1352,6 @@
       "new_dates": []
     },
     {
-      "k": "lily|och teatr",
-      "t": "Lily",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/3882/lily",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985842",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Classic British comedy-thriller staged by Krystyna Janda at Och-Teatr.",
-      "why": "Reliable boulevard crowd-pleaser carried by Janda's house style, though strictly light Polish-only entertainment.",
-      "perf": [
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "16:00"
-        ],
-        [
-          "2027-02-14",
-          "16:00"
-        ],
-        [
-          "2027-02-15",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "napis|teatr ateneum im stefana jaracza",
       "t": "Napis (The Inscription)",
       "c": "theatre",
@@ -1844,40 +1606,6 @@
       "new_dates": [
         "2027-01-05"
       ]
-    },
-    {
-      "k": "sinatra 100|teatr 6 pietro",
-      "t": "Sinatra 100+",
-      "c": "concert",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/sinatra-100/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2657&identyfikator=4b35260642b2d0e35d602b6e68822208&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Theatrical tribute revisiting Frank Sinatra standards with live musicians and Polish framing.",
-      "why": "Safe, slickly produced nostalgia night for crooner fans on a relaxed evening.",
-      "perf": [
-        [
-          "2027-01-05",
-          "19:30"
-        ],
-        [
-          "2027-01-06",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "trucizna|teatr wspolczesny",
@@ -2622,64 +2350,6 @@
       ]
     },
     {
-      "k": "antropologia|teatr 6 pietro",
-      "t": "Antropologia (Anthropology)",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/antropologia/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2505&identyfikator=cddce73e3a51ac5701fc35f37f494967&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary chamber drama probing technology, grief, and memory at Teatr 6. piętro.",
-      "why": "More ambitious material than this venue's usual fare; a solid pick if you know Polish.",
-      "perf": [
-        [
-          "2027-01-08",
-          "19:30"
-        ],
-        [
-          "2027-01-09",
-          "18:00"
-        ],
-        [
-          "2027-01-10",
-          "18:00"
-        ],
-        [
-          "2027-02-09",
-          "19:30"
-        ],
-        [
-          "2027-02-10",
-          "19:30"
-        ],
-        [
-          "2027-02-11",
-          "19:30"
-        ],
-        [
-          "2027-02-20",
-          "18:00"
-        ],
-        [
-          "2027-02-21",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "fogg 2126|teatr dramatyczny",
       "t": "Fogg 2126",
       "c": "theatre",
@@ -2761,48 +2431,6 @@
         "2027-01-09",
         "2027-01-10",
         "2027-01-12"
-      ]
-    },
-    {
-      "k": "lalka 89 kapitalistyczna komedia romantyczna|teatr rampa",
-      "t": "Lalka ’89. Kapitalistyczna komedia romantyczna",
-      "c": "theatre",
-      "v": "Teatr Rampa",
-      "p": "",
-      "u": "https://e-teatr.pl/lalka-89-kapitalistyczna-komedia-romantyczna-s31087",
-      "tk": "https://www.teatr-rampa.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Michał Walczak spins Bolesław Prus's classic into a 1989 capitalist rom-com satire at Teatr Rampa.",
-      "why": "Cheeky, Warsaw-insider satire with sharp pop-cultural instincts—uneven perhaps, but lively radar fare.",
-      "perf": [
-        [
-          "2027-01-08",
-          "19:00"
-        ],
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-01-10",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10"
       ]
     },
     {
@@ -3017,43 +2645,6 @@
       ]
     },
     {
-      "k": "nie jestesmy tu dla przyjemnosci|teatr komedia",
-      "t": "Nie jesteśmy tu dla przyjemności",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/nie-jestesmy-tu-dla-przyjemnosci-s31825",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Sharp contemporary tragicomedy directed by Katarzyna Minkowska at the revitalized Teatr Komedia.",
-      "why": "One of Poland's standout younger directors brings real bite to a traditionally light stage.",
-      "perf": [
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-01-10",
-          "16:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-09",
-        "2027-01-10"
-      ]
-    },
-    {
       "k": "ojciec|teatr ateneum im stefana jaracza",
       "t": "Ojciec (The Father)",
       "c": "theatre",
@@ -3154,43 +2745,6 @@
         [
           "2027-01-10",
           "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-09",
-        "2027-01-10"
-      ]
-    },
-    {
-      "k": "wady postawy|teatr ochoty",
-      "t": "Wady postawy (Postural Defects)",
-      "c": "theatre",
-      "v": "Teatr Ochoty",
-      "p": "",
-      "u": "https://e-teatr.pl/wady-postawy-s29903",
-      "tk": "https://teatrochoty.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary Polish drama directed by Paweł Aigner at Teatr Ochoty.",
-      "why": "A respected off-mainstream repertory choice for a quieter free evening.",
-      "perf": [
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-01-10",
-          "19:00"
         ]
       ],
       "run": null,
@@ -3551,40 +3105,6 @@
       "new_dates": []
     },
     {
-      "k": "prapremiera dreszczowca|och teatr",
-      "t": "Prapremiera dreszczowca",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/2156/prapremiera-dreszczowca",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985839",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Slick backstage thriller-comedy directed by Grzegorz Warchoł at Och-Teatr.",
-      "why": "Agreeable mid-tier boulevard entertainment if you want a breezy, uncomplicated night.",
-      "perf": [
-        [
-          "2027-01-11",
-          "19:00"
-        ],
-        [
-          "2027-01-12",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "scena muzyki polskiej|filharmonia narodowa",
       "t": "Scena Muzyki Polskiej (Polish Music Stage)",
       "c": "concert",
@@ -3618,101 +3138,6 @@
       ],
       "run": null,
       "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "jak zawsze|teatr komedia",
-      "t": "Jak zawsze (As Always)",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/jak-zawsze-s30615",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary comedy-drama at Teatr Komedia involving Magda Małecka-Wippich and Marta Miłoszewska.",
-      "why": "Part of Komedia's smarter recent pivot beyond routine farce; a pleasant Polish-language browse option.",
-      "perf": [
-        [
-          "2027-01-12",
-          "19:00"
-        ],
-        [
-          "2027-01-13",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-12",
-        "2027-01-13"
-      ]
-    },
-    {
-      "k": "wspaniale horyzonty|teatr 6 pietro",
-      "t": "Wspaniałe Horyzonty (Grand Horizons)",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/wspaniale-horyzonty/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2517&identyfikator=5c8ed1718205464604ec92a85fe81016&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Polish staging of Bess Wohl's sharp Broadway comedy-drama about a late-life divorce.",
-      "why": "Smartly written middlebrow theatre that hits the sweet spot for an easy evening out.",
-      "perf": [
-        [
-          "2027-01-12",
-          "19:30"
-        ],
-        [
-          "2027-01-13",
-          "19:30"
-        ],
-        [
-          "2027-01-14",
-          "19:30"
-        ],
-        [
-          "2027-02-12",
-          "19:30"
-        ],
-        [
-          "2027-02-13",
-          "16:00"
-        ],
-        [
-          "2027-02-13",
-          "19:30"
-        ],
-        [
-          "2027-02-14",
-          "15:00"
-        ],
-        [
-          "2027-02-14",
-          "18:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
@@ -3824,52 +3249,6 @@
           "2027-01-15",
           "19:00",
           "https://bilety.nowyteatr.org/nienumerowane.html?id=3147&idt=ed197831ff33c1e3d10d951b18a21161"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "stowarzyszenie umarlych poetow|och teatr",
-      "t": "Stowarzyszenie Umarłych Poetów (Dead Poets Society)",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/3502/stowarzyszenie-umarlych-poetow",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985843",
-      "s": 7,
-      "tier": "radar",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Stage adaptation of Dead Poets Society directed by Piotr Ratajczak at Och-Teatr.",
-      "why": "Heartfelt mainstream crowd-pleaser that consistently sells out; more nostalgic than daring.",
-      "perf": [
-        [
-          "2027-01-13",
-          "19:00"
-        ],
-        [
-          "2027-01-14",
-          "12:00"
-        ],
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-02-16",
-          "12:00"
-        ],
-        [
-          "2027-02-16",
-          "19:00"
         ]
       ],
       "run": null,
@@ -4049,90 +3428,6 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
-    },
-    {
-      "k": "jak sie starzec bez godnosci|teatr komedia",
-      "t": "Jak się starzeć bez godności",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/jak-sie-starzec-bez-godnosci-s28410",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Wry comedy about aging directed by Maciej Podstawny at Teatr Komedia.",
-      "why": "Sharp directorial touch lifts this above typical light comedy into a solid evening out.",
-      "perf": [
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-01-15",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-14",
-        "2027-01-15"
-      ]
-    },
-    {
-      "k": "orgazmy i upiory duchowa historia polskiego libido|teatr rampa",
-      "t": "Orgazmy i upiory. Duchowa historia polskiego libido",
-      "c": "theatre",
-      "v": "Teatr Rampa",
-      "p": "",
-      "u": "https://e-teatr.pl/orgazmy-i-upiory-duchowa-historia-polskiego-libido-s31711",
-      "tk": "https://www.teatr-rampa.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Provocative stage piece examining Polish attitudes to sex and desire at Teatr Rampa.",
-      "why": "Lively, culturally specific premise that offers a fresher detour from standard Rampa fare.",
-      "perf": [
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-01-15",
-          "19:00"
-        ],
-        [
-          "2027-01-16",
-          "19:00"
-        ],
-        [
-          "2027-01-17",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17"
-      ]
     },
     {
       "k": "czarodziejska gora|tr warszawa",
@@ -4533,44 +3828,6 @@
       "new_dates": [
         "2027-01-15"
       ]
-    },
-    {
-      "k": "biala bluzka|och teatr",
-      "t": "Biała Bluzka",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/1339/biala-bluzka",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985847",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Classic Agnieszka Osiecka monodrama directed by Magda Umer and long anchored in Och-Teatr's repertoire.",
-      "why": "An iconic Warsaw crowd-pleaser for Polish speakers, though a familiar, long-running revival.",
-      "perf": [
-        [
-          "2027-01-15",
-          "19:00"
-        ],
-        [
-          "2027-01-17",
-          "17:00"
-        ],
-        [
-          "2027-02-19",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "nie tylko o milosci recital zbigniewa zamachowskiego|teatr polonia",
@@ -5146,44 +4403,6 @@
       "new_dates": []
     },
     {
-      "k": "koniec czerwonego czlowieka|och teatr",
-      "t": "Koniec czerwonego człowieka",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4839/koniec-czerwonego-czlowieka-2024-08-09",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1003197",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Stage adaptation of Svetlana Alexievich's post-Soviet chronicle directed by Krystyna Janda.",
-      "why": "One of Och-Teatr's weightiest evenings, trading boulevard laughs for gripping ensemble drama.",
-      "perf": [
-        [
-          "2027-01-17",
-          "16:00"
-        ],
-        [
-          "2027-02-27",
-          "19:00"
-        ],
-        [
-          "2027-02-28",
-          "16:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "inventing myths|muzeum narodowe w warszawie mnw",
       "t": "Inventing Myths",
       "c": "exhibition",
@@ -5569,140 +4788,6 @@
       ]
     },
     {
-      "k": "blizej|teatr 6 pietro",
-      "t": "Bliżej (Closer)",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/blizej/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2527&identyfikator=5bc82ebe1b08a9b697027efb47856096&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Patrick Marber's biting four-character drama on modern love, lust, and betrayal.",
-      "why": "Stronger, sharper text than typical 6. piętro fare, making it worth browsing for Polish speakers.",
-      "perf": [
-        [
-          "2027-01-19",
-          "19:30"
-        ],
-        [
-          "2027-01-20",
-          "19:30"
-        ],
-        [
-          "2027-02-17",
-          "19:30"
-        ],
-        [
-          "2027-02-18",
-          "19:30"
-        ],
-        [
-          "2027-02-19",
-          "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "masz cos w zebach|teatr ochoty",
-      "t": "Masz coś w zębach / У тебе щось в зубах",
-      "c": "theatre",
-      "v": "Teatr Ochoty",
-      "p": "",
-      "u": "https://e-teatr.pl/masz-cos-w-zebach-У-тебе-щось-в-зубах-s30761",
-      "tk": "https://teatrochoty.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Polish-Ukrainian contemporary theatre piece directed by Luba Ilnytska at Teatr Ochoty.",
-      "why": "Timely, independent-spirited programming at a gutsy small Warsaw stage.",
-      "perf": [
-        [
-          "2027-01-19",
-          "19:00"
-        ],
-        [
-          "2027-01-20",
-          "10:00"
-        ],
-        [
-          "2027-01-21",
-          "10:00"
-        ]
-      ],
-      "run": null,
-      "lang": "",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21"
-      ]
-    },
-    {
-      "k": "ozenek|och teatr",
-      "t": "Ożenek",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4184/ozenek-2021-11-08",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985894",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Gogol's classic marriage satire featuring Janusz Gajos at Och-Teatr.",
-      "why": "Veteran stagecraft keeps this lively repertoire staple humming on a free night.",
-      "perf": [
-        [
-          "2027-01-19",
-          "12:00"
-        ],
-        [
-          "2027-01-19",
-          "19:00"
-        ],
-        [
-          "2027-02-24",
-          "19:00"
-        ],
-        [
-          "2027-02-25",
-          "12:00"
-        ],
-        [
-          "2027-02-25",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "shirley valentine|teatr polonia",
       "t": "Shirley Valentine",
       "c": "theatre",
@@ -5924,40 +5009,6 @@
         "2027-01-20",
         "2027-01-21"
       ]
-    },
-    {
-      "k": "sloneczni chlopcy|och teatr",
-      "t": "Słoneczni Chłopcy (The Sunshine Boys)",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4169/sloneczni-chlopcy-2021-09-10",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985898",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Marcin Hycnar's polished production of Neil Simon's classic comedy about sparring vaudeville vets.",
-      "why": "Solid, well-acted boulevard theatre at Och-Teatr, best suited for an easy Polish-speaking evening.",
-      "perf": [
-        [
-          "2027-01-20",
-          "19:00"
-        ],
-        [
-          "2027-01-21",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "451 fahrenheita|teatr narodowy",
@@ -6207,48 +5258,6 @@
         "2027-01-22",
         "2027-01-23",
         "2027-01-24"
-      ]
-    },
-    {
-      "k": "zemsta|teatr komedia",
-      "t": "Zemsta (The Revenge)",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/zemsta-s28769",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Michał Zadara's sharp, crime-flick reinvention of Aleksander Fredro's classic Polish verse comedy.",
-      "why": "Witty, fearless subversion that turns a school-reading staple into one of Warsaw's smartest comedies.",
-      "perf": [
-        [
-          "2027-01-21",
-          "19:00"
-        ],
-        [
-          "2027-01-22",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "16:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23"
       ]
     },
     {
@@ -6645,77 +5654,6 @@
       "new_dates": []
     },
     {
-      "k": "bezdech|teatr collegium nobilium",
-      "t": "Bezdech",
-      "c": "theatre",
-      "v": "Teatr Collegium Nobilium",
-      "p": "",
-      "u": "https://e-teatr.pl/bezdech-s31704",
-      "tk": "https://tcn.at.edu.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Ensemble stage production directed by Wojciech Kościelniak at the National Theatre Academy's showcase stage.",
-      "why": "An intriguing radar pick for spotting Warsaw's next generation of actors under a veteran director's eye.",
-      "perf": [
-        [
-          "2027-01-22",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-22",
-        "2027-01-23"
-      ]
-    },
-    {
-      "k": "ferdydurke|och teatr",
-      "t": "Ferdydurke",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4848/ferdydurke-2024-10-24",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985901",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Mariusz Malec's accessible, crowd-pleasing adaptation of Witold Gombrowicz's absurdist anti-novel at Och-Teatr.",
-      "why": "Lively and literate enough for an easy night out, though milder than Teatr Dramatyczny's competing take.",
-      "perf": [
-        [
-          "2027-01-22",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "wariacje enigmatyczne|teatr ateneum im stefana jaracza",
       "t": "Wariacje enigmatyczne (Enigma Variations)",
       "c": "theatre",
@@ -6927,81 +5865,6 @@
         [
           "2027-01-23",
           "19:00"
-        ],
-        [
-          "2027-01-24",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-23",
-        "2027-01-24"
-      ]
-    },
-    {
-      "k": "bog mordu|teatr 6 pietro",
-      "t": "Bóg Mordu (God of Carnage)",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/bog-mordu/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2713&identyfikator=2bbd24ec72ca6c16ec6c93d02a813224&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Yasmina Reza's razor-sharp four-hander dismantling polite bourgeois civility.",
-      "why": "A crisp, perennial boulevard sellout with punchy pacing, if still strictly commercial polish.",
-      "perf": [
-        [
-          "2027-01-23",
-          "15:00"
-        ],
-        [
-          "2027-01-23",
-          "18:00"
-        ],
-        [
-          "2027-01-24",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "krol komedii|teatr komedia",
-      "t": "Król komedii (The King of Comedy)",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/krol-komedii-s30309",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Marta Miłoszewska directs a dark-comedy take on fame and obsession at Teatr Komedia.",
-      "why": "Sharper than typical Komedia fare, worth browsing on a free night if you speak Polish.",
-      "perf": [
-        [
-          "2027-01-23",
-          "19:30"
         ],
         [
           "2027-01-24",
@@ -7351,48 +6214,6 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
-    },
-    {
-      "k": "niezidentyfikowane szczatki ludzkie i prawdziwa natura milosci|teatr collegium nobilium",
-      "t": "Niezidentyfikowane szczątki ludzkie i prawdziwa natura miłości",
-      "c": "theatre",
-      "v": "Teatr Collegium Nobilium",
-      "p": "",
-      "u": "https://e-teatr.pl/niezidentyfikowane-szczatki-ludzkie-i-prawdziwa-natura-milosci-s31501",
-      "tk": "https://tcn.at.edu.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Brad Fraser's gritty 1990s urban drama, directed by Jarosław Tumidajski at Teatr Collegium Nobilium.",
-      "why": "Punchy academy staging of a sharp modern classic; intriguing way to see emerging Warsaw talent.",
-      "perf": [
-        [
-          "2027-01-26",
-          "19:00"
-        ],
-        [
-          "2027-01-27",
-          "19:00"
-        ],
-        [
-          "2027-01-28",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-26",
-        "2027-01-27",
-        "2027-01-28"
-      ]
     },
     {
       "k": "scena forum wszystko bedzie ok|teatr dramatyczny",
@@ -7924,68 +6745,6 @@
       "new_dates": []
     },
     {
-      "k": "oskarzony|och teatr",
-      "t": "Oskarżony",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/5131/oskarzony",
-      "tk": "https://www.ochteatr.com.pl/event-data/5131/oskarzony",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "A Polish-language drama at Krystyna Janda's Och-Teatr with nine scheduled dates.",
-      "why": "Solid mainstream repertoire with steady crowd appeal, though not an essential theatrical landmark.",
-      "perf": [
-        [
-          "2027-01-28",
-          "19:00"
-        ],
-        [
-          "2027-01-29",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "19:00"
-        ],
-        [
-          "2027-01-31",
-          "16:00"
-        ],
-        [
-          "2027-02-01",
-          "19:00"
-        ],
-        [
-          "2027-02-02",
-          "19:00"
-        ],
-        [
-          "2027-02-05",
-          "19:00"
-        ],
-        [
-          "2027-02-06",
-          "19:00"
-        ],
-        [
-          "2027-02-07",
-          "16:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "vanitas|teatr wspolczesny",
       "t": "Vanitas",
       "c": "theatre",
@@ -8015,48 +6774,6 @@
       "is_new": true,
       "new_dates": [
         "2027-01-28"
-      ]
-    },
-    {
-      "k": "zycie towarzyskie i uczuciowe|teatr ochoty",
-      "t": "Życie towarzyskie i uczuciowe",
-      "c": "theatre",
-      "v": "Teatr Ochoty",
-      "p": "",
-      "u": "https://e-teatr.pl/Zycie-towarzyskie-i-uczuciowe-s27780",
-      "tk": "https://teatrochoty.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Igor Gorzkowski's intimate staging of Leopold Tyrmand's postwar Warsaw novel at Teatr Ochoty.",
-      "why": "Smart literary theatre steeped in local lore, rewarding for Polish speakers on a quiet night.",
-      "perf": [
-        [
-          "2027-01-28",
-          "19:00"
-        ],
-        [
-          "2027-01-29",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-28",
-        "2027-01-29",
-        "2027-01-30"
       ]
     },
     {
@@ -8393,47 +7110,6 @@
       ]
     },
     {
-      "k": "ich czworo|teatr komedia",
-      "t": "Ich czworo",
-      "c": "theatre",
-      "v": "Teatr Komedia",
-      "p": "",
-      "u": "https://e-teatr.pl/ich-czworo-s31178",
-      "tk": "https://teatrkomedia.pl/repertuar/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Marek Kalita directs Gabriela Zapolska's classic bourgeois satire at Teatr Komedia.",
-      "why": "A stronger literary choice than usual Komedia fare, worth catching if you enjoy sharp Polish classics.",
-      "perf": [
-        [
-          "2027-01-29",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "15:00"
-        ],
-        [
-          "2027-01-30",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-29",
-        "2027-01-30"
-      ]
-    },
-    {
       "k": "my way|teatr polonia",
       "t": "My Way",
       "c": "theatre",
@@ -8722,43 +7398,6 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
-    },
-    {
-      "k": "kalina|teatr rampa",
-      "t": "Kalina",
-      "c": "theatre",
-      "v": "Teatr Rampa",
-      "p": "",
-      "u": "https://e-teatr.pl/kalina-s31710",
-      "tk": "https://www.teatr-rampa.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Agata Biziuk's musical-biographical portrait of Warsaw icon Kalina Jędrusik at Praga's Teatr Rampa.",
-      "why": "Breezy, affectionate tribute with local cultural charm—a pleasant free-night option for Polish speakers.",
-      "perf": [
-        [
-          "2027-01-30",
-          "19:00"
-        ],
-        [
-          "2027-01-31",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-30",
-        "2027-01-31"
-      ]
     },
     {
       "k": "knats|jassmine",
@@ -10031,40 +8670,6 @@
       ]
     },
     {
-      "k": "czule slowka|och teatr",
-      "t": "Czułe słówka (Terms of Endearment)",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/4766/czule-slowka-2024-04-11",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1008216",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Och-Teatr dates for the stage adaptation of the bittersweet mother-daughter dramedy.",
-      "why": "Reliable, crowd-pleasing melodrama for Polish speakers, best treated as a casual backup option.",
-      "perf": [
-        [
-          "2027-02-12",
-          "19:00"
-        ],
-        [
-          "2027-02-13",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "daltonists|jassmine",
       "t": "Daltonists",
       "c": "music",
@@ -10454,36 +9059,6 @@
       ],
       "run": null,
       "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "art|teatr 6 pietro",
-      "t": "Art",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/art/",
-      "tk": "https://teatr6pietro.pl/spektakle/art/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Yasmina Reza's witty three-hander on modern art, ego, and male friendship.",
-      "why": "Teatr 6. piętro's sharpest perennial crowd-pleaser and a tough ticket when dates drop.",
-      "perf": [
-        [
-          "2027-02-16",
-          "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
@@ -11065,40 +9640,6 @@
       ]
     },
     {
-      "k": "handlarze gumek|teatr 6 pietro",
-      "t": "Handlarze Gumek (Rubber Merchants)",
-      "c": "theatre",
-      "v": "Teatr 6. piętro",
-      "p": "",
-      "u": "https://teatr6pietro.pl/spektakle/handlarze-gumek/",
-      "tk": "https://bilety.teatr6pietro.pl/rezerwacja/miejsca.html?id=2618&identyfikator=3a00c982933862f37011ddd667024453&d=3",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Hanoch Levin's darkly comic, absurd Israeli chamber play about loneliness and transaction.",
-      "why": "Far richer, stranger writing than standard boulevard fare; a smart pick on this stage.",
-      "perf": [
-        [
-          "2027-02-22",
-          "19:30"
-        ],
-        [
-          "2027-02-23",
-          "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "bloto we remember j dilla|jassmine",
       "t": "Błoto: We Remember J Dilla",
       "c": "music",
@@ -11124,40 +9665,6 @@
       ],
       "run": null,
       "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "zemsta|och teatr",
-      "t": "Zemsta (Revenge)",
-      "c": "theatre",
-      "v": "Och-Teatr",
-      "p": "",
-      "u": "https://www.ochteatr.com.pl/event-data/1367/zemsta",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1008231",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Classic Polish verse comedy of feuding neighbors by Aleksander Fredro at Och-Teatr.",
-      "why": "Dependable, breezy boulevard staging of a Polish canon staple if you speak the language.",
-      "perf": [
-        [
-          "2027-02-23",
-          "12:00"
-        ],
-        [
-          "2027-02-23",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
