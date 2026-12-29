@@ -1,18 +1,18 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T14:44:26Z",
+  "built_at": "2026-12-29T14:54:31Z",
   "weeks": 16,
-  "sources_ok": 20,
-  "sources_total": 21,
+  "sources_ok": 25,
+  "sources_total": 25,
   "default_tier": "curated",
   "stats": {
-    "total": 324,
-    "must_see": 48,
-    "curated_8plus": 173,
-    "top_picks": 48,
-    "new_drops": 324,
-    "coming_soon": 2,
-    "sold_out": 14
+    "total": 346,
+    "must_see": 51,
+    "curated_8plus": 185,
+    "top_picks": 51,
+    "new_drops": 346,
+    "coming_soon": 3,
+    "sold_out": 15
   },
   "picks": [
     {
@@ -30,6 +30,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Polish-language contemporary drama directed by Jarosław Tumidajski at Teatr Współczesny.",
       "why": "Sold out across all three dates—a strong, well-crafted repertory night worth grabbing on returns.",
       "perf": [
@@ -70,6 +71,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Sławomir Narloch stages a theatrical take on the lives of Polish rural women at Teatr Współczesny.",
       "why": "Ambitious adaptation of a major Polish cultural topic at one of Warsaw's sharpest repertory houses.",
       "perf": [
@@ -110,8 +112,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/mala-empiria-s30970",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3971&ter_idt=b915e064dff3c4ded535e1662b866346",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -119,20 +121,29 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary stage piece directed by Anna Ilczuk at avant-leaning STUDIO teatrgaleria.",
       "why": "Consistently rewarding modern Warsaw theatre at a top venue with sharp artistic curation.",
       "perf": [
         [
           "2026-12-29",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3971&ter_idt=b915e064dff3c4ded535e1662b866346"
         ],
         [
           "2026-12-30",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3972&ter_idt=381ef811d600e8ffc07d5eab4dd86464"
         ],
         [
           "2027-01-03",
-          "16:30"
+          "16:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139"
+        ],
+        [
+          "2027-03-29",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4242&ter_idt=c2fb95e84a68a21a367e29f476b48410"
         ]
       ],
       "run": null,
@@ -140,7 +151,7 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-03"
+        "2027-03-29"
       ]
     },
     {
@@ -158,6 +169,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish drama directed by acclaimed filmmaker Bartek Konopka at Teatr Ateneum.",
       "why": "A strong directorial draw at a storied repertory house makes this a solid Warsaw theatre night.",
       "perf": [
@@ -202,6 +214,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
       "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
       "perf": [
@@ -356,6 +369,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Cezary Żak directs the classic Polish satirical comedy of PRL-era absurdity at Och-Teatr.",
       "why": "Smart, biting classic satire in a reliable boulevard production for Polish speakers.",
       "perf": [
@@ -393,6 +407,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate independent adaptation of Witold Gombrowicz's absurdist classic, directed by Alejandro Radawski.",
       "why": "Worth a curious detour for Gombrowicz fans, though it remains a modest fringe staging.",
       "perf": [
@@ -422,6 +437,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Intimate club set by beloved Polish poetic singer-songwriter Grzegorz Turnau.",
       "why": "Warm treat for Polish-speaking fans of classic songcraft, already sold out.",
       "perf": [
@@ -451,6 +467,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Igor Gorzkowski directs a Polish-language drama on the classical stage of Teatr Polski.",
       "why": "Respected director and only two upcoming dates make it a solid radar pick for Polish speakers.",
       "perf": [
@@ -484,6 +501,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krystyna Janda directs this Polish-language chamber play at her own Teatr Polonia.",
       "why": "Dependable mid-tier boulevard theatre for Polish speakers, if rarely artistically adventurous.",
       "perf": [
@@ -529,6 +547,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
       "why": "Monumental text, flagship Warsaw ensemble, and eight straight sold-out nights—hunt returns immediately.",
       "perf": [
@@ -593,6 +612,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Chamber comedy-drama directed by Krzysztof Dracz at Teatr Polonia.",
       "why": "Competent, actor-forward mid-tier repertory fare worth a casual look for Polish speakers.",
       "perf": [
@@ -638,6 +658,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Krystyna Janda directs Michał Bałucki's classic 19th-century Polish comedy at Och-Teatr.",
       "why": "Light, well-acted period farce that keeps selling out—solid boulevard browsing for Polish speakers.",
       "perf": [
@@ -675,6 +696,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Musical-biographical stage tribute to iconic Polish lyricist Agnieszka Osiecka, directed by Lena Frankiewicz at Teatr Rampa.",
       "why": "Smart direction lifts this above routine jukebox fare, though the off-center venue and Polish-heavy poetry limit crossover pull.",
       "perf": [
@@ -710,8 +732,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/very-very-happy-end-s30663",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/very-very-happy-end",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4297&idt=456ccd9bf383b52b20005f476db67316&d=3&idw=422",
       "s": 7,
       "tier": "radar",
       "urg": "",
@@ -719,20 +741,24 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish production featuring Karolina Adamczyk at boldly progressive Teatr Powszechny.",
       "why": "Powszechny rarely plays it safe, making this an intriguing lower-key pick for adventurous theatregoers.",
       "perf": [
         [
           "2026-12-30",
-          "19:00"
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4297&idt=456ccd9bf383b52b20005f476db67316&d=3&idw=422"
         ],
         [
           "2026-12-31",
-          "18:00"
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422"
         ],
         [
           "2026-12-31",
-          "20:30"
+          "20:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4299&idt=096250c99c8e732e20747dddeea22118&d=3&idw=422"
         ]
       ],
       "run": null,
@@ -756,6 +782,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Four-room New Year's Eve blowout at Smolna 38 headlined by Berghain resident techno icon Ben Klock.",
       "why": "The flagship techno NYE ticket in Warsaw, anchored by a genuinely major international headliner.",
       "perf": [
@@ -778,8 +805,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/strach-przed-lataniem-s30832",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/strach-przed-lataniem/",
+      "tk": "https://trwarszawa.pl/program/strach-przed-lataniem/",
       "s": 9,
       "tier": "must_see",
       "urg": "",
@@ -787,6 +814,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Bold contemporary staging by Weronika Szczawińska at TR Warszawa riffing on Erica Jong's classic novel.",
       "why": "Essential modern Warsaw theatre: incisive director, major flagship stage, genuinely provocative ideas.",
       "perf": [
@@ -809,6 +837,18 @@
         [
           "2027-01-06",
           "19:00"
+        ],
+        [
+          "2027-03-19",
+          "19:00"
+        ],
+        [
+          "2027-03-20",
+          "19:00"
+        ],
+        [
+          "2027-03-21",
+          "17:00"
         ]
       ],
       "run": null,
@@ -816,10 +856,9 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-05",
-        "2027-01-06"
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
       ]
     },
     {
@@ -837,6 +876,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Three-room New Year's Eve rave headlined by Belgian pioneer CJ Bolland, Estella Boersma, and Jasna 1 residents.",
       "why": "Far better curated than typical Warsaw NYE parties, anchored by a rave legend and a sharp local roster.",
       "perf": [
@@ -857,8 +897,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/magiczna-rana-s30686",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3931&ter_idt=a7e7df0ca375fb0d458def8d14390356",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -866,20 +906,34 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Dorota Masłowska's razor-sharp novel, directed by Radosław B. Maciąg at STUDIO.",
       "why": "Buzzy contemporary literary adaptation at one of Warsaw's most adventurous galleries-cum-theatres.",
       "perf": [
         [
           "2026-12-31",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3931&ter_idt=a7e7df0ca375fb0d458def8d14390356"
         ],
         [
           "2027-01-02",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646"
         ],
         [
           "2027-01-03",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3932&ter_idt=2d98f7c75e713cda8acf4ad1f6259616"
+        ],
+        [
+          "2027-03-05",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4234&ter_idt=20e73a0a835e416a9469ee10aa530234"
+        ],
+        [
+          "2027-03-07",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4236&ter_idt=064364fda043807e78536ffb8f439599"
         ]
       ],
       "run": null,
@@ -887,8 +941,8 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-02",
-        "2027-01-03"
+        "2027-03-05",
+        "2027-03-07"
       ]
     },
     {
@@ -906,6 +960,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Sold-out New Year's Eve pairing saxophonist Kuba Więcek with percussionist Jose Torres.",
       "why": "Inventive jazz-meets-Afro-Cuban fire that easily beats Warsaw's standard NYE parties.",
       "perf": [
@@ -927,21 +982,21 @@
       "v": "Teatr Współczesny",
       "p": "",
       "u": "https://wspolczesny.pl/spektakle/pacyfisci/",
-      "tk": "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
+      "tk": "https://wspolczesny.pl/spektakle/pacyfisci/",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
       "top": false,
-      "so": false,
-      "tk_st": "available",
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish drama at Teatr Współczesny starring acclaimed character actor Jacek Braciak.",
       "why": "Top-tier Warsaw rep stage anchored by one of Poland's sharpest actors; strong pick if you speak Polish.",
       "perf": [
         [
           "2026-12-31",
-          "17:30",
-          "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
+          "17:30"
         ],
         [
           "2026-12-31",
@@ -980,6 +1035,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Michał Bałucki's 19th-century Polish bourgeois comedy directed by Krystyna Janda at Teatr Polski.",
       "why": "Handsome classic repertory with Janda's lively touch — solid heritage outing, though conservative.",
       "perf": [
@@ -1020,6 +1076,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Teatr Wielki's festive New Year's Eve symphonic gala modelled on London's Last Night of the Proms.",
       "why": "Glittery, language-free holiday spectacle—fun for the occasion, if predictably crowd-pleasing.",
       "perf": [
@@ -1050,6 +1107,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish staging of the Cyndi Lauper and Harvey Fierstein Broadway hit, directed by Ewelina Pietrowiak.",
       "why": "Well-mounted, high-energy crowd-pleaser for musical fans, even if the IP feels familiar.",
       "perf": [
@@ -1085,6 +1143,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "New Year's Eve orchestral gala at Filharmonia Narodowa built around dance repertoire.",
       "why": "Polished festive tradition with top players, even if holiday galas rarely break artistic ground.",
       "perf": [
@@ -1114,6 +1173,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary stage comedy directed by Aneta Groszyńska at Teatr Komedia.",
       "why": "Sharper directing than typical Warsaw comedy stages, making it a decent lighter night out.",
       "perf": [
@@ -1158,6 +1218,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Nowy Teatr’s New Year’s Eve dance night featuring the Wojtek Mazolewski Quintet and actors.",
       "why": "Cooler than your average NYE gala thanks to Mazolewski’s band, though still a festive party night.",
       "perf": [
@@ -1188,6 +1249,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Second day of Smolna's New Year marathon led by Polish hard-dance fixture Eargasm God across four rooms.",
       "why": "Fun, high-energy continuation for marathon survivors, though mostly local outside the headliner.",
       "perf": [
@@ -1210,8 +1272,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/komediant-s27631",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,427,komediant.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6327",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -1219,16 +1281,29 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Thomas Bernhard's blistering backstage drama staged by Andrzej Domalik at Teatr Narodowy.",
       "why": "Landmark Narodowy repertoire pairing razor-sharp European writing with powerhouse craft across just two dates.",
       "perf": [
         [
           "2027-01-02",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6327"
         ],
         [
           "2027-01-03",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6328"
+        ],
+        [
+          "2027-02-05",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6395"
+        ],
+        [
+          "2027-02-06",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6396"
         ]
       ],
       "run": null,
@@ -1236,8 +1311,8 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-02",
-        "2027-01-03"
+        "2027-02-05",
+        "2027-02-06"
       ]
     },
     {
@@ -1255,6 +1330,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Charity club and live night supporting Feminoteka with 2k88, Marysia Osu, Aleksandra Slyż & Alex Freiheit, and Elijah Minnelli.",
       "why": "A stacked snapshot of Warsaw's sharpest experimental and club talent playing for a worthy cause.",
       "perf": [
@@ -1284,6 +1360,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Sharp contemporary relationship drama directed by Artur Tyszkiewicz on Teatr Ateneum's stage.",
       "why": "More incisive and psychologically taut than Warsaw's usual middlebrow fare; worth planning an evening around.",
       "perf": [
@@ -1325,6 +1402,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage work at Teatr Dramatyczny directed by acclaimed auteur filmmaker Jagoda Szelc.",
       "why": "Rare, intriguing theatrical turn from one of Polish cinema's most singular voices.",
       "perf": [
@@ -1361,6 +1439,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Puccini's taut operatic thriller in three acts, sung in Italian with Polish and English surtitles.",
       "why": "Dependable, high-craft Opera Narodowa repertory night and an easy win for English-speaking visitors.",
       "perf": [
@@ -1397,8 +1476,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/zacmienie-w-dwoch-aktach-s30157",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,442,zacmienie_w_dwoch_aktach.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6342",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -1406,16 +1485,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Two-act dramatic production directed by Grzegorz Małecki at Poland's flagship Teatr Narodowy.",
       "why": "Strong ensemble craft and literary seriousness from Warsaw's national stage, though strictly Polish-language.",
       "perf": [
         [
           "2027-01-02",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6342"
         ],
         [
           "2027-01-03",
-          "17:30"
+          "17:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6343"
         ]
       ],
       "run": null,
@@ -1442,6 +1524,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Sándor Márai's intense novel about memory, betrayal, and friendship, directed by Jan Englert.",
       "why": "One of Polonia's weightier dramatic hits; crisp literary theatre anchored by seasoned Polish acting talent.",
       "perf": [
@@ -1539,6 +1622,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Classic British comedy-thriller staged by Krystyna Janda at Och-Teatr.",
       "why": "Reliable boulevard crowd-pleaser carried by Janda's house style, though strictly light Polish-only entertainment.",
       "perf": [
@@ -1580,6 +1664,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Gérald Sibleyras's biting French dark comedy about neighborly hypocrisy, directed by Artur Tyszkiewicz.",
       "why": "Smart, briskly paced repertory satire at Ateneum—well acted, if more pleasant than groundbreaking.",
       "perf": [
@@ -1616,6 +1701,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Poetic-musical chamber staging directed by Magda Umer at Teatr Polski.",
       "why": "Warm, literary old-school Warsaw charm—cozy and tasteful rather than daring or essential.",
       "perf": [
@@ -1657,6 +1743,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Annual New Year's Day orchestral gala at the Grand Theatre – Polish National Opera.",
       "why": "Reliable, elegant holiday tradition with full English accessibility, though routine in programming.",
       "perf": [
@@ -1687,6 +1774,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "New Year's orchestral gala at Filharmonia Narodowa featuring dance-themed classics.",
       "why": "Classy way to open January, though squarely in familiar seasonal gala territory.",
       "perf": [
@@ -1716,6 +1804,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Thomas Vinterberg's Oscar-winning film, directed by Marcin Hycnar.",
       "why": "Breezy, smartly cast adaptation of a great film, though still a step softer than Polonia's best dramas.",
       "perf": [
@@ -1757,6 +1846,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Local resident showcase at Jasna 1 featuring Tamaz, Marcuccio, SBTM, Kata (live), and Nøiseia.",
       "why": "Solid homegrown electronic night on a great sound system, though lacking a standout international draw.",
       "perf": [
@@ -1788,6 +1878,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary satirical comedy directed by Wojciech Malajkat at Teatr Współczesny.",
       "why": "Witty, solidly acted repertory fare on identity, even if it stays comfortably inside crowd-pleasing bounds.",
       "perf": [
@@ -1829,6 +1920,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Multi-room Day 6 marathon party at Smolna 38 led by Polish techno veteran Carla Roca b2b WRK and locals.",
       "why": "Dependable late-night techno across four rooms, but essentially a local lineup rather than a major booking.",
       "perf": [
@@ -1860,6 +1952,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Theatrical tribute revisiting Frank Sinatra standards with live musicians and Polish framing.",
       "why": "Safe, slickly produced nostalgia night for crooner fans on a relaxed evening.",
       "perf": [
@@ -1893,6 +1986,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Lot Vekemans's spare two-hander on grief and estrangement, directed by Marcin Hycnar.",
       "why": "Precision-cut chamber drama at one of Warsaw's most reliable repertory houses—sharp, absorbing theatre.",
       "perf": [
@@ -1939,6 +2033,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Swedish auteur Markus Öhrn stages a stark, unsettling family triptych at Nowy Teatr.",
       "why": "A rare chance to see Öhrn's radical, fiercely original stage language on Warsaw's sharpest contemporary stage.",
       "perf": [
@@ -1985,6 +2080,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Witkacy's modernist grotesque about art, decay, and obsession, directed by Waldemar Zawodziński.",
       "why": "Ambitious, heavyweight Polish classic staging that stands well above Polonia's lighter boulevard offerings.",
       "perf": [
@@ -2023,8 +2119,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/moralnosc-pani-dulskiej-s30828",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,455,moralnosc_pani_dulskiej.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6329",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -2032,24 +2128,44 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Augustynowicz directs Gabriela Zapolska's sharp classic on bourgeois hypocrisy at Teatr Narodowy.",
       "why": "Augustynowicz's taut, unsentimental precision makes this a standout repertoire pick, though Polish fluency is essential.",
       "perf": [
         [
           "2027-01-07",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6329"
         ],
         [
           "2027-01-08",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6330"
         ],
         [
           "2027-01-09",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6331"
         ],
         [
           "2027-01-10",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6332"
+        ],
+        [
+          "2027-02-17",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6402"
+        ],
+        [
+          "2027-02-18",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6403"
+        ],
+        [
+          "2027-02-19",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6404"
         ]
       ],
       "run": null,
@@ -2057,10 +2173,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10"
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
       ]
     },
     {
@@ -2078,6 +2193,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Annual Viennese-style New Year's gala featuring soloists, dancers, and orchestra.",
       "why": "Crowd-pleasing waltz-and-polka tradition for a nostalgic night out, nothing daring.",
       "perf": [
@@ -2109,6 +2225,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Agata Biziuk directs this drama at Warsaw's Teatr Żydowski.",
       "why": "A serviceable mid-tier drama for local theatregoers, but not urgent enough to anchor your cultural week.",
       "perf": [
@@ -2154,8 +2271,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/sukcesja-s31670",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3998&ter_idt=ec3426500709fcd21fc885d7a4172758",
       "s": 9,
       "tier": "must_see",
       "urg": "",
@@ -2163,20 +2280,39 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Acclaimed director Anna Smolar brings her razor-sharp contemporary eye to power and legacy at STUDIO.",
       "why": "Smolar at STUDIO is reliably essential Warsaw theatre—smart, incisive, and fiercely attuned to contemporary nerves.",
       "perf": [
         [
           "2027-01-08",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3998&ter_idt=ec3426500709fcd21fc885d7a4172758"
         ],
         [
           "2027-01-09",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3999&ter_idt=714db39f1e38190f7f047dfaf0498923"
         ],
         [
           "2027-01-10",
-          "16:00"
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4000&ter_idt=f64ca1be9edeecfe71723108fb856342"
+        ],
+        [
+          "2027-02-19",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4180&ter_idt=05ecffa28a539921d09a839083926320"
+        ],
+        [
+          "2027-02-20",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4178&ter_idt=c428a74835b4a4325e616e3abce77664"
+        ],
+        [
+          "2027-02-21",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4179&ter_idt=a4f317d91787725530ee42fed9378528"
         ]
       ],
       "run": null,
@@ -2184,9 +2320,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10"
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21"
       ]
     },
     {
@@ -2204,6 +2340,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Staged concert-theatre tribute to Polish rock icon Kora (Maanam), directed by Anna Sroka-Hryń with young performers.",
       "why": "Warmly received, tightly directed repertoire gem at Współczesny that rewards anyone curious about modern Polish music.",
       "perf": [
@@ -2231,8 +2368,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26-s31404",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26/",
+      "tk": "https://trwarszawa.pl/program/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26/",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -2240,6 +2377,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Julia Nowak directs a wry contemporary drama named for a slow-motion tram crash at TR Warszawa.",
       "why": "TR Warszawa's keen eye for fresh voices makes this an appealing bet for curious contemporary-theatre fans.",
       "perf": [
@@ -2258,17 +2396,28 @@
         [
           "2027-01-12",
           "19:00"
+        ],
+        [
+          "2027-03-05",
+          "19:00"
+        ],
+        [
+          "2027-03-06",
+          "19:00"
+        ],
+        [
+          "2027-03-07",
+          "17:00"
         ]
       ],
       "run": null,
-      "lang": "pl",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-12"
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
       ]
     },
     {
@@ -2286,6 +2435,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Veteran director Mikołaj Grabowski adapts Miron Białoszewski's iconic diary of 1970s Warsaw life at Ateneum.",
       "why": "Grabowski's biting theatricality meets one of Warsaw's essential literary texts—well worth planning around.",
       "perf": [
@@ -2327,6 +2477,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Handel's dazzling early baroque oratorio staged by Waldemar Raźniak at Polska Opera Królewska.",
       "why": "Rarely staged Handel repertoire in an intimate historic setting makes this a smart catch for opera lovers.",
       "perf": [
@@ -2363,6 +2514,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Handel's fiery first oratorio staged by Polska Opera Królewska across two rare dates.",
       "why": "Lush baroque drama in an intimate period setting; note Polish subtitles only if you don't follow Italian.",
       "perf": [
@@ -2396,6 +2548,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Core orchestral subscription series at Filharmonia Narodowa running across the season.",
       "why": "Warsaw's gold-standard symphonic night—check individual weekend programs for guest soloists and repertoire.",
       "perf": [
@@ -2495,8 +2648,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,453,mezczyzni_objasniaja_mi_swiat.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6344",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -2504,24 +2657,49 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Klaudia Gębska directs a stage take inspired by Rebecca Solnit's landmark essay at Teatr Narodowy.",
       "why": "A bold, timely voice inside Poland's flagship national theatre—definitely worth seeing for Polish speakers.",
       "perf": [
         [
           "2027-01-08",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6344"
         ],
         [
           "2027-01-09",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6345"
         ],
         [
           "2027-01-10",
-          "17:30"
+          "17:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6346"
         ],
         [
           "2027-01-12",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6347"
+        ],
+        [
+          "2027-02-24",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6422"
+        ],
+        [
+          "2027-02-25",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6423"
+        ],
+        [
+          "2027-02-26",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6424"
+        ],
+        [
+          "2027-02-27",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6425"
         ]
       ],
       "run": null,
@@ -2529,10 +2707,10 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-12"
+        "2027-02-24",
+        "2027-02-25",
+        "2027-02-26",
+        "2027-02-27"
       ]
     },
     {
@@ -2550,6 +2728,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary chamber drama probing technology, grief, and memory at Teatr 6. piętro.",
       "why": "More ambitious material than this venue's usual fare; a solid pick if you know Polish.",
       "perf": [
@@ -2607,6 +2786,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Karolina Gorajska directs a retro-futuristic theatrical riff on Polish crooner Mieczysław Fogg at Dramatyczny.",
       "why": "An intriguing, slightly quirky Warsaw curiosity with just two performances, best treated as a wildcard pick.",
       "perf": [
@@ -2643,6 +2823,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Andrzej Seweryn stages Pierre Corneille's classical tragedy of duty and family loyalty at Teatr Polski.",
       "why": "Handsomely traditional and text-driven; worthwhile for lovers of formal classics, less vital for adventurous tastes.",
       "perf": [
@@ -2689,6 +2870,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Emaho! collective showcase headlined by French lo-fi electro and techno producer Raär alongside local DJs.",
       "why": "A solid mid-tier booking worth checking on a free night if you like gritty French club sounds.",
       "perf": [
@@ -2718,6 +2900,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Michał Walczak spins Bolesław Prus's classic into a 1989 capitalist rom-com satire at Teatr Rampa.",
       "why": "Cheeky, Warsaw-insider satire with sharp pop-cultural instincts—uneven perhaps, but lively radar fare.",
       "perf": [
@@ -2759,6 +2942,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Ewa Telega directs a song-filled stage portrait celebrating Polish lyricist Agnieszka Osiecka at Ateneum.",
       "why": "Warm, well-crafted literary nostalgia for Polish-speaking fans of Osiecka's songbook, if a bit safe.",
       "perf": [
@@ -2800,6 +2984,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jacek Jabrzyk directs a darkly comic stage take on modern Warsaw at Teatr Syrena.",
       "why": "Playful, offbeat local entertainment with only two dates—fun radar browsing, though lighter than the top stages.",
       "perf": [
@@ -2827,8 +3012,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/byk-s26612",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/byk/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3959&ter_idt=99c3d15f1b4cce272891b8da23972545",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -2836,16 +3021,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Szczepan Twardoch's fierce monodrama on identity, guilt, and Silesian roots, directed by and starring Robert Talarczyk.",
       "why": "A powerhouse literary-theatrical hit with rare Warsaw dates at Studio; genuinely unmissable.",
       "perf": [
         [
           "2027-01-09",
-          "16:30"
+          "16:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3959&ter_idt=99c3d15f1b4cce272891b8da23972545"
         ],
         [
           "2027-01-10",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3960&ter_idt=ab21729d5e67a15eaf68450aa3600254"
         ]
       ],
       "run": null,
@@ -2863,8 +3051,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/1984-s21214",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/1984",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4448&idt=846f84185d722074601ce6fc71d46267&d=3&idw=273",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -2872,16 +3060,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Barbara Wysocka's sharp political staging of George Orwell's dystopian classic at Teatr Powszechny.",
       "why": "Crisp, unsettling repertory staple that plays straight to Powszechny's socially engaged strengths.",
       "perf": [
         [
           "2027-01-09",
-          "19:00"
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4448&idt=846f84185d722074601ce6fc71d46267&d=3&idw=273"
         ],
         [
           "2027-01-10",
-          "17:00"
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4449&idt=bd7e81a75d547a50b5041bf1a2161656&d=3&idw=273"
         ],
         [
           "2027-01-12",
@@ -2889,11 +3080,13 @@
         ],
         [
           "2027-01-13",
-          "11:00"
+          "11:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4451&idt=317e2f531cd531b830cfadef40d11625&d=3&idw=273"
         ],
         [
           "2027-01-14",
-          "11:00"
+          "11:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4452&idt=8182c0db98fdbfa53e83b95f55809264&d=3&idw=273"
         ]
       ],
       "run": null,
@@ -2923,6 +3116,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Original production directed by Wojciech Faruga at Teatr Dramatyczny exploring city history and contemporary tension.",
       "why": "Serious, ambitious house-defining work from Dramatyczny's current artistic leadership.",
       "perf": [
@@ -2959,6 +3153,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Sharp contemporary tragicomedy directed by Katarzyna Minkowska at the revitalized Teatr Komedia.",
       "why": "One of Poland's standout younger directors brings real bite to a traditionally light stage.",
       "perf": [
@@ -2995,6 +3190,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Florian Zeller's acclaimed psychological drama on dementia and memory, directed by Iwona Kempa at Teatr Ateneum.",
       "why": "Devastating, actor-driven mainstream theatre—one of Warsaw's most reliable serious nights out.",
       "perf": [
@@ -3031,6 +3227,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Polish premiere of Richard Gadd's searing autobiographical monodrama about stalking and vulnerability, directed by Tomasz Gawron.",
       "why": "Sold-out contemporary buzz at Polonia; sharp, harrowing solo theatre worth chasing returns for.",
       "perf": [
@@ -3068,6 +3265,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Samuel Beckett's existential two-hander staged by leading Beckett specialist Antoni Libera at Teatr Dramatyczny.",
       "why": "Reverent, traditional chamber theatre—solid literary fare, though less urgent than newer premieres.",
       "perf": [
@@ -3104,6 +3302,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish drama directed by Paweł Aigner at Teatr Ochoty.",
       "why": "A respected off-mainstream repertory choice for a quieter free evening.",
       "perf": [
@@ -3131,8 +3330,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s31064",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,454,prowadz_swoj_plug_przez_kosci_umarlych.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6358",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -3140,16 +3339,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Ewa Platt's staging of Olga Tokarczuk's Nobel-winning ecological noir at Poland's Teatr Narodowy.",
       "why": "Major Polish literature on the country's flagship stage; book early for these rare dates.",
       "perf": [
         [
           "2027-01-10",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6358"
         ],
         [
           "2027-01-12",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6359"
         ]
       ],
       "run": null,
@@ -3175,7 +3377,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Thematic MSN exhibition examining the historical intersections of surrealist art and anti-fascist resistance.",
       "why": "Urgent, historically resonant premise that plays directly to MSN's strength in politically sharp curating.",
       "perf": [],
@@ -3203,6 +3406,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 12:00–20:00",
+      "free": "Free Thu",
       "what": "Solo exhibition examining the politics of the senses and how power reshapes bodily perception and physiology.",
       "why": "Sharp, research-driven Polish contemporary art that leaves a lingering impression well past the gallery door.",
       "perf": [],
@@ -3230,6 +3434,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish staging of Suzie Miller's hit courtroom solo drama about consent and the legal system.",
       "why": "Sharp, gripping contemporary writing that stands well above typical Polonia repertoire; Polish speakers only.",
       "perf": [
@@ -3263,6 +3468,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Album launch concert pairing avant-garde legend Zygmunt Krauze with Hashtag Ensemble.",
       "why": "A meeting of Polish modernism's pioneer and Warsaw's sharpest contemporary ensemble.",
       "perf": [
@@ -3293,7 +3499,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Solo exhibition at MSN by contemporary Polish artist Adam Kozicki.",
       "why": "A solid stop while already touring the building, though lower priority than MSN's headline shows.",
       "perf": [],
@@ -3321,6 +3528,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 12:00–20:00",
+      "free": "Free Thu",
       "what": "Two-artist exhibition born from a year-long dialogue about human surroundings, memory, and passing time.",
       "why": "A quiet, reflective side dish worth browsing while visiting Zachęta's bigger headline shows.",
       "perf": [],
@@ -3348,6 +3556,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "French comedy-drama on male friendship and conformity, directed by Wojciech Malajkat at Teatr Współczesny.",
       "why": "Polished, well-acted boulevard drama at a top house, though lighter than Współczesny's peaks.",
       "perf": [
@@ -3383,7 +3592,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Contemporary exhibition presented at the Museum of Modern Art in Warsaw (MSN).",
       "why": "MSN's curatorial track record makes this worth checking out on a museum afternoon, even without headline hype.",
       "perf": [],
@@ -3411,6 +3621,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Rescheduled solo concert by veteran Polish rock vocalist Krzysztof Cugowski (ex-Budka Suflera) and band.",
       "why": "Reliable mainstream nostalgia for Polish rock fans at Stodoła, if hardly adventurous programming.",
       "perf": [
@@ -3442,6 +3653,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Guest run of Michael Weller's intimate two-hander dissecting a marriage over one sleepless night.",
       "why": "Solid, well-acted relationship drama worth considering on a quiet night if you speak Polish.",
       "perf": [
@@ -3475,6 +3687,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Slick backstage thriller-comedy directed by Grzegorz Warchoł at Och-Teatr.",
       "why": "Agreeable mid-tier boulevard entertainment if you want a breezy, uncomplicated night.",
       "perf": [
@@ -3508,6 +3721,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Three-date recital series spotlighting Polish classical repertoire at Filharmonia Narodowa.",
       "why": "Thoughtfully curated chance to explore Polish music beyond the standard Chopin canon.",
       "perf": [
@@ -3545,6 +3759,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary comedy-drama at Teatr Komedia involving Magda Małecka-Wippich and Marta Miłoszewska.",
       "why": "Part of Komedia's smarter recent pivot beyond routine farce; a pleasant Polish-language browse option.",
       "perf": [
@@ -3581,6 +3796,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish staging of Bess Wohl's sharp Broadway comedy-drama about a late-life divorce.",
       "why": "Smartly written middlebrow theatre that hits the sweet spot for an easy evening out.",
       "perf": [
@@ -3638,6 +3854,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate contemporary drama directed by acclaimed stage director Iwona Kempa at Teatr Dramatyczny.",
       "why": "Smart, carefully crafted repertory theatre from a director worth following; Polish-only.",
       "perf": [
@@ -3669,6 +3886,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Julian Tuwim's biting satirical poem directed by Artur Barciś at Teatr Polonia.",
       "why": "Polished, witty literary satire with a sharp Polish edge; solid pick for Polish speakers.",
       "perf": [
@@ -3710,6 +3928,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Collaborative performance piece by Warsaw feminist collective Teraz Poliż and Olga Ciężkowska.",
       "why": "Smart indie-theatre pairing over a tight three-night run, though likely Polish-heavy for non-locals.",
       "perf": [
@@ -3750,6 +3969,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Dead Poets Society directed by Piotr Ratajczak at Och-Teatr.",
       "why": "Heartfelt mainstream crowd-pleaser that consistently sells out; more nostalgic than daring.",
       "perf": [
@@ -3795,6 +4015,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate live set by genre-bending jazz drummer, producer, and MC Kassa Overall.",
       "why": "Rare, unmissable Jassmine booking of one of modern jazz and hip-hop's boldest voices.",
       "perf": [
@@ -3824,6 +4045,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Amy Herzog's poignant contemporary American drama directed by Grzegorz Małecki at Teatr Ateneum.",
       "why": "Intimate, finely acted chamber drama and one of Ateneum's strongest recent repertoire choices.",
       "perf": [
@@ -3861,8 +4083,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/slodki-ptak-mlodosci-s30825",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,457,slodki_ptak_mlodosci.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6333",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -3870,24 +4092,44 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Tennessee Williams's blistering classic directed by Małgorzata Bogajewska at the National Theatre.",
       "why": "Flagship ensemble acting and sharp psychological direction make this a strong Narodowy night.",
       "perf": [
         [
           "2027-01-14",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6333"
         ],
         [
           "2027-01-15",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6334"
         ],
         [
           "2027-01-16",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6335"
         ],
         [
           "2027-01-17",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6336"
+        ],
+        [
+          "2027-02-12",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6399"
+        ],
+        [
+          "2027-02-13",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6400"
+        ],
+        [
+          "2027-02-14",
+          "17:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6401"
         ]
       ],
       "run": null,
@@ -3895,10 +4137,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17"
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
       ]
     },
     {
@@ -3916,6 +4157,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-evening sacred-music-themed concert at Filharmonia Narodowa.",
       "why": "Potentially atmospheric midweek option, though unannounced performers keep expectations measured.",
       "perf": [
@@ -3945,6 +4187,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Wry comedy about aging directed by Maciej Podstawny at Teatr Komedia.",
       "why": "Sharp directorial touch lifts this above typical light comedy into a solid evening out.",
       "perf": [
@@ -3981,6 +4224,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Provocative stage piece examining Polish attitudes to sex and desire at Teatr Rampa.",
       "why": "Lively, culturally specific premise that offers a fresher detour from standard Rampa fare.",
       "perf": [
@@ -4018,8 +4262,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/czarodziejska-gora-s28764",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/czarodziejska-gora/",
+      "tk": "https://trwarszawa.pl/program/czarodziejska-gora/",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -4027,6 +4271,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Michał Borczuch adapts Thomas Mann's monumental novel into a contemporary ensemble staging at TR Warszawa.",
       "why": "Ambitious, atmospheric major-league theatre from one of Poland's sharpest directors on a limited run.",
       "perf": [
@@ -4059,8 +4304,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/oresteja-s31547",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,456,oresteja.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6377",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -4068,30 +4313,49 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Belgian auteur Luk Perceval directs Aeschylus's tragic trilogy on the National Theatre stage.",
       "why": "A rare international-caliber directorial event at Narodowy; genuinely unmissable for theatregoers.",
       "perf": [
         [
           "2027-01-15",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6377"
         ],
         [
           "2027-01-16",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6360"
         ],
         [
           "2027-01-17",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6378"
+        ],
+        [
+          "2027-02-06",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6381"
+        ],
+        [
+          "2027-02-07",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6382"
+        ],
+        [
+          "2027-02-09",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6383"
         ]
       ],
       "run": null,
-      "lang": "pl",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17"
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-09"
       ]
     },
     {
@@ -4109,6 +4373,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Grzegorz Jarzyna's major staging of Jan Potocki's labyrinthine classic at Teatr Polski.",
       "why": "A marquee event pairing one of Poland's defining modern directors with an iconic epic; plan ahead.",
       "perf": [
@@ -4150,6 +4415,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "French soprano saxophonist Émile Parisien brings his daring Floating project to Jassmine.",
       "why": "One of Europe's sharpest contemporary jazz voices in a tiny room—already sold out for good reason.",
       "perf": [
@@ -4170,8 +4436,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/alphago_lee_teoria-poswiecenia/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3950&ter_idt=5f6c2a1276ac4b90bcb9d52fbcc21953",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -4179,20 +4445,39 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Natalia Korczakowska stages a sci-tech drama inspired by the landmark Lee Sedol vs. AlphaGo match.",
       "why": "Conceptually bold, brainy contemporary theatre that fits Studio's adventurous aesthetic.",
       "perf": [
         [
           "2027-01-15",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3950&ter_idt=5f6c2a1276ac4b90bcb9d52fbcc21953"
         ],
         [
           "2027-01-16",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3951&ter_idt=82dfc95cf3545e9222c9e5e15dd13961"
         ],
         [
           "2027-01-17",
-          "16:00"
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3952&ter_idt=3dbd24e45844c6b475a86ac286239248"
+        ],
+        [
+          "2027-03-12",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4237&ter_idt=344b88d5b35aa30f9b6239ff63491811"
+        ],
+        [
+          "2027-03-13",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4238&ter_idt=4458ad6f90af154b173dac7114459955"
+        ],
+        [
+          "2027-03-14",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4239&ter_idt=3eb3517faee9dca4643cf1d74df52515"
         ]
       ],
       "run": null,
@@ -4200,9 +4485,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17"
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
       ]
     },
     {
@@ -4220,6 +4505,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Damian Josef Neć reimagines Shakespeare's The Tempest through Yiddish theatre traditions at Teatr Żydowski.",
       "why": "Inventive, culturally layered staging at one of Warsaw's most historically resonant houses.",
       "perf": [
@@ -4252,8 +4538,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/koncowka-s31851",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/koncowka",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4479&idt=5e8da4a4f6ef341f7f9e3294e5918164&d=3&idw=437",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -4261,6 +4547,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Patryk Warchoł directs Samuel Beckett's stark modernist classic at Teatr Powszechny.",
       "why": "Rigorous, unsettling reading of a core 20th-century text at one of Warsaw's sharpest houses.",
       "perf": [
@@ -4270,15 +4557,18 @@
         ],
         [
           "2027-01-16",
-          "19:30"
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4480&idt=9ffa810bce3db5d8d7dd695f05356880&d=3&idw=437"
         ],
         [
           "2027-01-17",
-          "18:00"
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4481&idt=73731886c7214b639ec97997b4141532&d=3&idw=437"
         ],
         [
           "2027-01-19",
-          "19:30"
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4482&idt=6feeb01eea0f8bb33e52b3b702b29223&d=3&idw=437"
         ]
       ],
       "run": null,
@@ -4307,6 +4597,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Wojciech Faruga directs a sharp portrait of Polish theatrical diva mythos at Teatr Dramatyczny.",
       "why": "Stylish, well-mounted repertoire drama with plenty of bite for culturally curious adults.",
       "perf": [
@@ -4348,6 +4639,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Chamber recital by cellist Magdalena Bojanowicz, pianist Paavali Jumppanen, and violinist Marcin Markowicz.",
       "why": "High-caliber trio led by an internationally acclaimed Finnish pianist in a superb acoustic.",
       "perf": [
@@ -4379,6 +4671,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Classic Agnieszka Osiecka monodrama directed by Magda Umer and long anchored in Och-Teatr's repertoire.",
       "why": "An iconic Warsaw crowd-pleaser for Polish speakers, though a familiar, long-running revival.",
       "perf": [
@@ -4416,6 +4709,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Four-collective marathon (Edykt, Narocz13, Wireframe, Bełkot) featuring Chino, 997, and a huge roster of local live acts.",
       "why": "Heavy on local Warsaw collectives rather than touring names, though Chino live and the energy make it browsable.",
       "perf": [
@@ -4445,6 +4739,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night song recital by veteran Polish actor Zbigniew Zamachowski performing poetic classics.",
       "why": "Warm, nostalgic evening for Polish-speaking fans of lyrical song, though modest in ambition.",
       "perf": [
@@ -4474,6 +4769,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Repertory drama directed by Grzegorz Damięcki at Teatr Ateneum.",
       "why": "Solid, actor-driven evening at a dependable Warsaw stage, best for Polish speakers.",
       "perf": [
@@ -4515,6 +4811,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish-language staging of Jonathan Larson's autobiographical musical at Teatr Muzyczny Roma.",
       "why": "Energetic, professional musical theatre worth a browse if you enjoy Larson in Polish.",
       "perf": [
@@ -4564,6 +4861,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Iwona Kempa directs Andrew Bovell's domestic drama with Teatr Ateneum's seasoned ensemble.",
       "why": "Polished, moving repertory acting on a free night, though conventional rather than daring.",
       "perf": [
@@ -4605,6 +4903,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Poland's flagship ECM jazz trio plays an intimate home-turf club date at Jassmine.",
       "why": "Unmatched telepathy from Poland's top jazz export; predictably snapped up, so chase returns if you can.",
       "perf": [
@@ -4634,6 +4933,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Multi-date club run pairing German electro veteran Anthony Rother with DJ Mell G, Olivia, and Błażej Malinowski b2b Spectribe.",
       "why": "Top-shelf electro and hypnotic techno curation that plays directly to Jasna 1's rooms.",
       "perf": [
@@ -4671,6 +4971,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate contemporary psychological drama directed by Aldona Figura at Teatr Dramatyczny.",
       "why": "Taut chamber theatre that probes modern estrangement without easy sentimental turns.",
       "perf": [
@@ -4707,6 +5008,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Gryszkówna's staging of a tense contemporary dystopian drama at Teatr Współczesny.",
       "why": "Sharp, unsettling modern theatre carried by Współczesny's reliably strong ensemble.",
       "perf": [
@@ -4743,6 +5045,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Mozart's comic opera staged by Jitka Stokalska for Polska Opera Królewska.",
       "why": "Intimate, period-spirited Mozart in a historic setting that rewards planning ahead.",
       "perf": [
@@ -4779,6 +5082,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Kinga Dębska directs an acclaimed paramedic-memoir monodrama at Teatr Polonia.",
       "why": "Unflinching, deeply humane solo performance that remains one of Polonia's toughest tickets.",
       "perf": [
@@ -4820,6 +5124,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Cimarosa's sparkling opera buffa presented with Jerzy Snakowski at Warsaw Chamber Opera.",
       "why": "Breezy 18th-century charm for opera buffs, though Polish framing favors local audiences.",
       "perf": [
@@ -4856,6 +5161,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Wry ensemble stage play directed by Wojciech Adamczyk at Teatr Współczesny.",
       "why": "Well-crafted repertory piece with assured comic timing, if lighter than the house's peak.",
       "perf": [
@@ -4883,8 +5189,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/niesmiala-dzokejka-s30558",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/niesmiala-dzokejka/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3922&ter_idt=e54edeeea3a52d3d07819cc156921233",
       "s": 7,
       "tier": "radar",
       "urg": "limited_run",
@@ -4892,16 +5198,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish staging directed by Aleksandra Bielewicz at STUDIO teatrgaleria.",
       "why": "Intriguing younger-generation work worth keeping on the radar for adventurous locals.",
       "perf": [
         [
           "2027-01-16",
-          "16:30"
+          "16:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3922&ter_idt=e54edeeea3a52d3d07819cc156921233"
         ],
         [
           "2027-01-17",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3923&ter_idt=400518ee378a06b0231003bc17d67343"
         ]
       ],
       "run": null,
@@ -4928,6 +5237,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Symphonic program spanning Samuel Barber, Kroschel, and George Gershwin.",
       "why": "Accessible, crowd-friendly orchestral evening worth catching on a relaxed night.",
       "perf": [
@@ -4959,6 +5269,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "New Teatr Wielki production of Janáček's tragedy in original Czech with English surtitles.",
       "why": "A standout Opera Narodowa premiere of a scorching 20th-century masterwork — fully English-ready.",
       "perf": [
@@ -5009,6 +5320,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krystyna Janda's celebrated solo performance pairing Agnieszka Osiecka's prose and songs.",
       "why": "A genuine Warsaw theatre institution; rare single-date catch for Polish speakers.",
       "perf": [
@@ -5038,6 +5350,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of Svetlana Alexievich's post-Soviet chronicle directed by Krystyna Janda.",
       "why": "One of Och-Teatr's weightiest evenings, trading boulevard laughs for gripping ensemble drama.",
       "perf": [
@@ -5075,6 +5388,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 10:00–18:00, Fri to 20:00",
+      "free": "Free Tue (perm.)",
       "what": "Exhibition at the National Museum in Warsaw investigating how myths are crafted and reframed through art.",
       "why": "Polished thematic staging with easy crossover appeal for international visitors.",
       "perf": [],
@@ -5102,6 +5416,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Young Polish quintet brings high-energy avant-jazz and collective improvisation under the Jazz po Polsku banner.",
       "why": "Spirited, hungry young players worth catching on a loose night, even if still rough around the edges.",
       "perf": [
@@ -5131,6 +5446,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Aleksander Fredro's classic verse comedy of infidelity directed by Krystyna Janda.",
       "why": "Crisp, entertaining staging of a Polish classic, even if it stays safely traditional.",
       "perf": [
@@ -5172,6 +5488,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krzysztof Warlikowski's flagship Coetzee staging at Nowy Teatr.",
       "why": "Once-a-season European-calibre theatre; book instantly and check for English-surtitled dates.",
       "perf": [
@@ -5216,6 +5533,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night 25th anniversary concert by the Chamber Orchestra at Filharmonia Narodowa.",
       "why": "A celebratory milestone for a tight, respected Warsaw ensemble worth marking on the calendar.",
       "perf": [
@@ -5236,8 +5554,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/power-play-s31018",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/power-play/",
+      "tk": "https://trwarszawa.pl/program/power-play/",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -5245,6 +5563,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary stage work by Australian director Samara Hersch probing power and agency at TR Warszawa.",
       "why": "A rare, sharp international booking at one of Warsaw's most adventurous contemporary theatres.",
       "perf": [
@@ -5272,8 +5591,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/sonata-jesienna-s25018",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,404,sonata_jesienna.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6348",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -5281,20 +5600,39 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Ingmar Bergman's stark chamber drama directed by Grzegorz Wiśniewski at Teatr Narodowy.",
       "why": "Razor-sharp National Theatre acting; a strong pick for fluent Polish speakers.",
       "perf": [
         [
           "2027-01-19",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6348"
         ],
         [
           "2027-01-20",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6349"
         ],
         [
           "2027-01-21",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6350"
+        ],
+        [
+          "2027-02-12",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6415"
+        ],
+        [
+          "2027-02-13",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6416"
+        ],
+        [
+          "2027-02-14",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6417"
         ]
       ],
       "run": null,
@@ -5302,9 +5640,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21"
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
       ]
     },
     {
@@ -5322,6 +5660,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Biting Polish social comedy directed by Wojciech Malajkat at Teatr Współczesny.",
       "why": "Savagely funny modern comedy of manners and one of Warsaw's sharpest hits.",
       "perf": [
@@ -5378,6 +5717,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Łukasz Czuj's cabaret-style musical theatre piece on Teatr Muzyczny Roma's Nova Scena.",
       "why": "More stylish and politically edged than typical Roma fare, though firmly Polish-language.",
       "perf": [
@@ -5433,6 +5773,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Patrick Marber's biting four-character drama on modern love, lust, and betrayal.",
       "why": "Stronger, sharper text than typical 6. piętro fare, making it worth browsing for Polish speakers.",
       "perf": [
@@ -5478,6 +5819,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish-Ukrainian contemporary theatre piece directed by Luba Ilnytska at Teatr Ochoty.",
       "why": "Timely, independent-spirited programming at a gutsy small Warsaw stage.",
       "perf": [
@@ -5519,6 +5861,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Gogol's classic marriage satire featuring Janusz Gajos at Och-Teatr.",
       "why": "Veteran stagecraft keeps this lively repertoire staple humming on a free night.",
       "perf": [
@@ -5564,6 +5907,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Maciej Wojtyszko's long-running Warsaw staging of Willy Russell's comic solo drama about a midlife breakaway.",
       "why": "A legendary Polonia fixture that sells out fast, though still familiar Polish-only crowd-pleasing fare.",
       "perf": [
@@ -5593,6 +5937,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate contemporary dialogue drama directed by Błażej Peszek at Teatr Polonia.",
       "why": "Solid acting-driven evening at Polonia, though less urgent than Warsaw's bolder stages.",
       "perf": [
@@ -5634,6 +5979,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Free-jazz tornado led by 81-year-old sax legend Akira Sakata with top Nordic rhythm players.",
       "why": "Uncompromising, physical live improvisation from a rare heavyweight trio—do not miss this storm.",
       "perf": [
@@ -5656,8 +6002,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/matka-joanna-od-aniolow-s24592",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,401,matka_joanna_od_aniolow.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6337",
       "s": 9,
       "tier": "must_see",
       "urg": "",
@@ -5665,20 +6011,24 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Wojciech Faruga's taut, atmospheric staging of Jarosław Iwaszkiewicz's demonic possession classic.",
       "why": "One of Teatr Narodowy's standout modern productions—intense, haunting, and genuinely essential.",
       "perf": [
         [
           "2027-01-20",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6337"
         ],
         [
           "2027-01-21",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6338"
         ],
         [
           "2027-01-22",
-          "19:30"
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6339"
         ]
       ],
       "run": null,
@@ -5706,6 +6056,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jakub Krofta's stage adaptation of The Curious Incident of the Dog in the Night-Time.",
       "why": "Accessible, well-crafted mainstream drama at Dramatyczny, even if the material feels familiar.",
       "perf": [
@@ -5742,6 +6093,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate contemporary chamber play by Helena Urbańska examining mother-daughter tensions.",
       "why": "A modest, focused Dramatyczny pick for viewers drawn to smaller Polish psychological drama.",
       "perf": [
@@ -5778,6 +6130,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Marcin Hycnar's polished production of Neil Simon's classic comedy about sparring vaudeville vets.",
       "why": "Solid, well-acted boulevard theatre at Och-Teatr, best suited for an easy Polish-speaking evening.",
       "perf": [
@@ -5802,8 +6155,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/451-fahrenheita-s31752",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,459,451_fahrenheita.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6369",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -5811,24 +6164,49 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jan Klata's bold staging of Ray Bradbury's dystopian novel on Warsaw's flagship national stage.",
       "why": "Major Warsaw theatre event pairing a provocative director with Poland's premier ensemble.",
       "perf": [
         [
           "2027-01-21",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6369"
         ],
         [
           "2027-01-22",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6370"
         ],
         [
           "2027-01-23",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6371"
         ],
         [
           "2027-01-24",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6372"
+        ],
+        [
+          "2027-02-12",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6384"
+        ],
+        [
+          "2027-02-13",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6385"
+        ],
+        [
+          "2027-02-14",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6386"
+        ],
+        [
+          "2027-02-16",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6387"
         ]
       ],
       "run": null,
@@ -5836,10 +6214,10 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-24"
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-16"
       ]
     },
     {
@@ -5857,6 +6235,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Chicago spiritual-jazz percussionist Kahil El'Zabar leads the Ethnic Heritage Ensemble honoring Don Cherry.",
       "why": "A rare Warsaw stop for an AACM heavyweight—deep, hypnotic, and easily the month's standout buyable gig.",
       "perf": [
@@ -5886,6 +6265,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Directed by Ewa Galica with Piotr Polak at Nowy Teatr, one of Warsaw's premier modern stages.",
       "why": "Strong ensemble work and inventive staging make this a dependable highlight of Nowy's slate.",
       "perf": [
@@ -5936,6 +6316,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Verdi's three-act tragedy based on Victor Hugo, sung in Italian with Polish subtitles.",
       "why": "Reliable, dramatic mainstage Verdi with strong theatrical pull, though Polish-only surtitles limit newcomers.",
       "perf": [
@@ -5966,7 +6347,7 @@
         ]
       ],
       "run": null,
-      "lang": "pl-sub",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
@@ -5986,6 +6367,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Magdalena Łazarkiewicz's adaptation of Mateusz Pakuła's darkly funny novel on family and memory.",
       "why": "Biting, poignant Polish-Jewish theatre built on one of the sharpest recent books in Poland.",
       "perf": [
@@ -6032,6 +6414,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Michał Zadara's sharp, crime-flick reinvention of Aleksander Fredro's classic Polish verse comedy.",
       "why": "Witty, fearless subversion that turns a school-reading staple into one of Warsaw's smartest comedies.",
       "perf": [
@@ -6073,6 +6456,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Tribute concert celebrating Polish contemporary composer Zbigniew Bargielski's 90th birthday.",
       "why": "Worthy milestone salute to a respected modernist, best suited to new-music followers.",
       "perf": [
@@ -6095,8 +6479,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/capri-wyspa-uciekinierow-s23276",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/capri-wyspa-uciekinierow",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4294&idt=1531d8c59c4cab2a8be07a956bd15863&d=3&idw=324",
       "s": 10,
       "tier": "must_see",
       "urg": "limited_run",
@@ -6104,20 +6488,24 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krystian Lupa's monumental, hours-long theatrical meditation on Curzio Malaparte, European decline, and artistic escapism.",
       "why": "A defining landmark of contemporary Polish and European theatre—rarely staged in Warsaw blocks and genuinely unmissable.",
       "perf": [
         [
           "2027-01-22",
-          "18:00"
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4294&idt=1531d8c59c4cab2a8be07a956bd15863&d=3&idw=324"
         ],
         [
           "2027-01-23",
-          "16:00"
+          "16:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4295&idt=d7381ae41646021116392fffa1131267&d=3&idw=324"
         ],
         [
           "2027-01-24",
-          "16:00"
+          "16:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4296&idt=c0eff11a246f0320c9cbb62deda65624&d=3&idw=324"
         ]
       ],
       "run": null,
@@ -6136,8 +6524,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/koniec-z-eddym-s24052",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/koniec-z-eddym/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4166&ter_idt=c0ab16a49d4b4d44c7af4ce830d52184",
       "s": 9,
       "tier": "must_see",
       "urg": "limited_run",
@@ -6145,16 +6533,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Smolar's acclaimed stage adaptation of Édouard Louis's raw autobiographical novel on class, masculinity, and queer exile.",
       "why": "One of STUDIO's sharpest contemporary repertoire hits—tender, furious, and remarkably unsentimental.",
       "perf": [
         [
           "2027-01-22",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4166&ter_idt=c0ab16a49d4b4d44c7af4ce830d52184"
         ],
         [
           "2027-01-24",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4167&ter_idt=ca7d26512086c939b1da98ec2dc30584"
         ]
       ],
       "run": null,
@@ -6172,8 +6563,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/kosmiczny-dom-s29897",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/kosmiczny-dom/",
+      "tk": "https://trwarszawa.pl/program/kosmiczny-dom/",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -6181,6 +6572,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Sensory music-theatre and performance work created for TR Warszawa by Venice Biennale Golden Lion winner Lina Lapelytė.",
       "why": "A rare, boundary-blurring Warsaw commission from a major international artist—equally magnetic for art and theatre crowds.",
       "perf": [
@@ -6222,6 +6614,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Piotr Ratajczak's brisk, gripping ensemble staging of Reginald Rose's classic courtroom jury drama.",
       "why": "Sharp ensemble acting turns familiar material into a tense, thoroughly absorbing evening at Współczesny.",
       "perf": [
@@ -6268,6 +6661,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Augustynowicz's stark, razor-sharp staging of Gombrowicz's grotesque tragedy about silence and cruelty at court.",
       "why": "One of the strongest serious productions in Ateneum's current repertoire, coolly dissecting social hypocrisy.",
       "perf": [
@@ -6309,6 +6703,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish staging of the smash pop-concert musical casting Henry VIII's six wives as a fierce contemporary girl group.",
       "why": "Razor-slick choreography and powerhouse vocals make this Syrena's hottest, most electric musical ticket.",
       "perf": [
@@ -6358,6 +6753,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Birthday celebration honoring Polish jazz-fusion violin pioneer Michał Urbaniak at Jassmine.",
       "why": "Sentimental but genuinely celebratory tribute to a cornerstone figure of Polish electric jazz.",
       "perf": [
@@ -6387,6 +6783,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Opening night of the Łańcuch Festival with NOSPR, Paweł Kapuła, and Julian Paprocki.",
       "why": "Flagship contemporary-classical festival opener uniting Poland's premier radio orchestra.",
       "perf": [
@@ -6418,6 +6815,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Bittersweet, ironic comedy-drama about legacy and aging artists, directed by Krystyna Janda at Teatr Polonia.",
       "why": "Polished middlebrow chamber theatre geared mostly toward devoted fans of veteran Polish stage stars.",
       "perf": [
@@ -6451,6 +6849,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Ensemble stage production directed by Wojciech Kościelniak at the National Theatre Academy's showcase stage.",
       "why": "An intriguing radar pick for spotting Warsaw's next generation of actors under a veteran director's eye.",
       "perf": [
@@ -6487,6 +6886,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Mariusz Malec's accessible, crowd-pleasing adaptation of Witold Gombrowicz's absurdist anti-novel at Och-Teatr.",
       "why": "Lively and literate enough for an easy night out, though milder than Teatr Dramatyczny's competing take.",
       "perf": [
@@ -6520,6 +6920,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Éric-Emmanuel Schmitt's taut psychological two-hander between a reclusive Nobel author and a journalist, directed by Artur Tyszkiewicz.",
       "why": "Solid, actor-driven chamber drama worth a quiet weekday night if you follow Polish stage dialogue.",
       "perf": [
@@ -6561,6 +6962,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Extraordinary centenary concert marking 100 years of the Chopin Competition at its historic home.",
       "why": "A once-in-a-century Warsaw musical milestone at Filharmonia Narodowa that will draw global demand.",
       "perf": [
@@ -6590,6 +6992,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Magdalena Miklasz's inventive, kinetic take on Gombrowicz's classic satire of social masks and immaturity.",
       "why": "Bolder and weirder than Och-Teatr's parallel staging—the better Warsaw pick for Gombrowicz fans.",
       "perf": [
@@ -6626,6 +7029,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Monteverdi's early Baroque opera staged with movement direction by acclaimed Polish choreographer Robert Bondara.",
       "why": "An intimate, musically rich single-night Baroque staging—strong visual storytelling even if subtitles are Polish-only.",
       "perf": [
@@ -6652,8 +7056,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/mizantrop-s27527",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,426,mizantrop.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6351",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -6661,20 +7065,24 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Molière's caustic portrait of polite society hypocrisy in a crisp, classical National Theatre staging by Jan Englert.",
       "why": "High-craft, traditionally handsome repertory theatre showcasing the National Theatre ensemble's polish.",
       "perf": [
         [
           "2027-01-23",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6351"
         ],
         [
           "2027-01-24",
-          "17:00"
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6352"
         ],
         [
           "2027-01-26",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6353"
         ]
       ],
       "run": null,
@@ -6702,6 +7110,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Large-scale contemporary staging by acclaimed director Paweł Miśkiewicz at Teatr Dramatyczny.",
       "why": "Miśkiewicz's distinct theatrical voice gives this limited run real weight for serious theatregoers.",
       "perf": [
@@ -6738,6 +7147,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Yasmina Reza's razor-sharp four-hander dismantling polite bourgeois civility.",
       "why": "A crisp, perennial boulevard sellout with punchy pacing, if still strictly commercial polish.",
       "perf": [
@@ -6775,6 +7185,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Marta Miłoszewska directs a dark-comedy take on fame and obsession at Teatr Komedia.",
       "why": "Sharper than typical Komedia fare, worth browsing on a free night if you speak Polish.",
       "perf": [
@@ -6797,6 +7208,39 @@
       ]
     },
     {
+      "k": "la fanciulla del west|studio teatrgaleria",
+      "t": "La Fanciulla del West",
+      "c": "opera",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/aktualnosci/the-met-live-in-hd-2026-27-bilety-i-karnety/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4140&ter_idt=1bd0df93835865e065daf1b48e116631",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "One-night presentation of Puccini's dramatic Western-set opera at Studio Teatrgaleria.",
+      "why": "Appealing rare pick for opera fans, though a single-date venue slot rather than a full house production.",
+      "perf": [
+        [
+          "2027-01-23",
+          "18:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4140&ter_idt=1bd0df93835865e065daf1b48e116631"
+        ]
+      ],
+      "run": null,
+      "lang": "pl-sub",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-23"
+      ]
+    },
+    {
       "k": "metro afganistan|teatr wspolczesny",
       "t": "Metro Afganistan",
       "c": "theatre",
@@ -6811,6 +7255,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish stage piece directed by Maciej Białoruski at Teatr Współczesny.",
       "why": "Solid literary-minded repertoire at a respected Warsaw actors' stage, strictly for Polish speakers.",
       "perf": [
@@ -6847,6 +7292,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-off special evening concert at Filharmonia Narodowa following the Chopin centenary night.",
       "why": "Filharmonia reserves the 'extraordinary' billing for marquee dates—watch closely for the full lineup.",
       "perf": [
@@ -6867,8 +7313,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/u-mnie-wszystko-w-porzadku-s30334",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/u-mnie-wszystko-w-porzadku/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3968&ter_idt=2af6f95144ac13f560138bb640464456",
       "s": 8,
       "tier": "worth_it",
       "urg": "one_night",
@@ -6876,12 +7322,14 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-date staging by playful avant-garde director Cezary Tomaszewski at STUDIO teatrgaleria.",
       "why": "Tomaszewski's sharp, witty formal intelligence makes this one-off Studio night well worth grabbing.",
       "perf": [
         [
           "2027-01-24",
-          "16:30"
+          "16:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3968&ter_idt=2af6f95144ac13f560138bb640464456"
         ]
       ],
       "run": null,
@@ -6907,6 +7355,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Klub Stodoła's recurring vinyl record swap paired with a vintage analog camera and photography market.",
       "why": "A reliably fun Sunday browse for crate-diggers and film shooters, and fully accessible without Polish.",
       "perf": [
@@ -6936,6 +7385,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Veteran Kraków quintet New Bone plays polished modern acoustic jazz for the Jazz po Polsku series.",
       "why": "Tight, dependable craft from seasoned pros, though unlikely to knock seasoned jazz fans out of their chairs.",
       "perf": [
@@ -6965,6 +7415,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Chamber biographical drama about Goebbels' secretary, directed by Grzegorz Małecki at Teatr Polonia.",
       "why": "A gripping acting vehicle and chilling historical portrait, even if the staging stays conventional.",
       "perf": [
@@ -6989,8 +7440,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/ewelina-placze-s16781",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/ewelina-placze-2/",
+      "tk": "https://trwarszawa.pl/program/ewelina-placze-2/",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -6998,6 +7449,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Karasińska's celebrated minimalist meta-theatre hit at TR Warszawa (English surtitles on select dates).",
       "why": "A landmark of contemporary Polish theatre—razor-sharp, hilarious, rare, and genuinely unmissable.",
       "perf": [
@@ -7034,6 +7486,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Brian Friel's chamber piece imagining Chekhov's characters decades later, directed by Bogdan Michalik.",
       "why": "Literary, finely acted two-hander at Teatr Współczesny—appealing but quiet repertoire.",
       "perf": [
@@ -7070,6 +7523,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Two-date chamber music series at Filharmonia Narodowa.",
       "why": "Intimate, high-craft alternative to the main hall, though best judged once exact repertoire drops.",
       "perf": [
@@ -7103,6 +7557,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Brad Fraser's gritty 1990s urban drama, directed by Jarosław Tumidajski at Teatr Collegium Nobilium.",
       "why": "Punchy academy staging of a sharp modern classic; intriguing way to see emerging Warsaw talent.",
       "perf": [
@@ -7144,6 +7599,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Civic-minded contemporary stage project directed by Wojciech Faruga at Teatr Dramatyczny.",
       "why": "Thoughtful programming from Dramatyczny's leadership, better suited to curious locals than flagship-seekers.",
       "perf": [
@@ -7176,8 +7632,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/inne-rozkosze-s29432",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,438,inne_rozkosze.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6340",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -7185,16 +7641,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Adaptation of Jerzy Pilch's darkly comic novel, directed by Jacek Głomb at Teatr Narodowy.",
       "why": "Wry literary material in the hands of a top National Theatre ensemble makes for a rewarding night.",
       "perf": [
         [
           "2027-01-27",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6340"
         ],
         [
           "2027-01-28",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6341"
         ]
       ],
       "run": null,
@@ -7212,8 +7671,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/lisa-s30784",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/lisa",
+      "tk": "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4459&idt=ee904a50815b24e1178f42979b719454&d=3&idw=424",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -7221,20 +7680,39 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary socially engaged stage piece directed by Wiktor Rubin at Teatr Powszechny.",
       "why": "Rubin reliably provokes sharp debate at Warsaw's boldest progressive theatre.",
       "perf": [
         [
           "2027-01-27",
-          "19:30"
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4459&idt=ee904a50815b24e1178f42979b719454&d=3&idw=424"
         ],
         [
           "2027-01-28",
-          "19:30"
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4460&idt=0dd79f0971e19419f9b1933f2a826595&d=3&idw=424"
         ],
         [
           "2027-01-31",
-          "18:00"
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4461&idt=c9300c9c3a173c1d2d06d92786112623&d=3&idw=424"
+        ],
+        [
+          "2027-02-02",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4462&idt=111852f454cf8f0a5278727e19b26526&d=3&idw=424"
+        ],
+        [
+          "2027-02-03",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4463&idt=3448ec2bd027760a635b331e18f18765&d=3&idw=424"
+        ],
+        [
+          "2027-02-04",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/nienumerowane.html?id=4464&idt=5b602bedf0e078c98f157797efb06644&d=3&idw=424"
         ]
       ],
       "run": null,
@@ -7242,9 +7720,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-27",
-        "2027-01-28",
-        "2027-01-31"
+        "2027-02-02",
+        "2027-02-03",
+        "2027-02-04"
       ]
     },
     {
@@ -7262,6 +7740,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Contemporary Polish staging by rising director Jan Jeliński at Teatr Dramatyczny.",
       "why": "Promising young-generation director worth keeping on your radar across two limited dates.",
       "perf": [
@@ -7289,8 +7768,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/hamlet-s29807",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,441,hamlet.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6361",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -7298,24 +7777,38 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jan Englert's major staging of Shakespeare's tragedy at Warsaw's flagship Teatr Narodowy.",
       "why": "A landmark event of the season and one of Warsaw's toughest tickets; Polish only, no surtitles.",
       "perf": [
         [
           "2027-01-28",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6361"
         ],
         [
           "2027-01-29",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6362"
         ],
         [
           "2027-01-30",
-          "19:00"
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6363"
         ],
         [
           "2027-01-31",
           "17:00"
+        ],
+        [
+          "2027-02-02",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6379"
+        ],
+        [
+          "2027-02-03",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6380"
         ]
       ],
       "run": null,
@@ -7323,10 +7816,8 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-28",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31"
+        "2027-02-02",
+        "2027-02-03"
       ]
     },
     {
@@ -7344,6 +7835,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Monteverdi's founding Baroque opera staged in an intimate production by Warszawska Opera Kameralna.",
       "why": "Rare chance to hear early opera's masterwork in a tight two-date run; great for non-Polish speakers.",
       "perf": [
@@ -7380,6 +7872,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Bold contemporary take on Bolesław Prus's classic Warsaw novel by Mikita Iłynczyk at Teatr Dramatyczny.",
       "why": "Iłynczyk's biting political lens revitalizes Warsaw's defining novel—a standout local theatre pick.",
       "perf": [
@@ -7426,6 +7919,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Norwegian powerhouse Møster! fuses heavy jazz, psych rock, and raw experimental energy.",
       "why": "Electrifying musicianship that blurs genre walls, ideal for fans of loud adventurous playing.",
       "perf": [
@@ -7455,6 +7949,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jacek Mikołajczyk directs the Pulitzer-winning Broadway rock musical at Teatr Syrena.",
       "why": "One of Warsaw's sharpest, most emotionally ambitious musicals—rarely staged with this seriousness.",
       "perf": [
@@ -7509,6 +8004,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Agnieszka Płoszajska directs a stage take on Julian Tuwim's biting poem at Warsaw Chamber Opera.",
       "why": "Sharp literary satire with musical flair, though heavily tied to Polish verse and wordplay.",
       "perf": [
@@ -7555,6 +8051,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "A contemporary theatrical piece directed by Joanna Drozda at Teatr Żydowski.",
       "why": "Drozda's irreverent, cabaret-inflected sensibility makes it an intriguing offbeat local pick.",
       "perf": [
@@ -7601,6 +8098,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Accomplished Polish trumpeter Jerzy Małek fronts an international quartet for contemporary jazz.",
       "why": "Respectable, well-played trumpet-led jazz that makes for a pleasant club evening without feeling urgent.",
       "perf": [
@@ -7630,6 +8128,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "A Polish-language drama at Krystyna Janda's Och-Teatr with nine scheduled dates.",
       "why": "Solid mainstream repertoire with steady crowd appeal, though not an essential theatrical landmark.",
       "perf": [
@@ -7691,6 +8190,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "A stage production directed by veteran Maciej Englert at Teatr Współczesny.",
       "why": "Reliable, actor-driven repertoire from a seasoned house, though less urgent than top premieres.",
       "perf": [
@@ -7722,6 +8222,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Igor Gorzkowski's intimate staging of Leopold Tyrmand's postwar Warsaw novel at Teatr Ochoty.",
       "why": "Smart literary theatre steeped in local lore, rewarding for Polish speakers on a quiet night.",
       "perf": [
@@ -7763,6 +8264,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Dubstep pioneer and Deep Medi boss Mala plays Jasna 1 alongside Dobrawka, Hermeneia, and Praga Express.",
       "why": "A rare, unmissable Warsaw booking for a true UK bass legend on one of the city's best sound systems.",
       "perf": [
@@ -7792,6 +8294,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Director Anna Wieczur revisits Wyspiański's monumental Polish classic on the main stage of Teatr Polski.",
       "why": "Ambitious, sharply crafted repertoire staging at a historic Warsaw house, rewarding for Polish speakers.",
       "perf": [
@@ -7833,6 +8336,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-night orchestral programme pairing Brahms and Elgar at Teatr Wielki.",
       "why": "Sumptuous late-Romantic pairing in the grand house for one night only, fully accessible with no language barrier.",
       "perf": [
@@ -7863,6 +8367,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Boundary-pushing Polish pianist Piotr Orzechowski leads his Technē Trio into modernist chamber jazz.",
       "why": "Few Polish pianists think as boldly as Orzechowski; expect bracing, intellectually alive playing.",
       "perf": [
@@ -7883,8 +8388,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/stara-kobieta-wysiaduje-s28826",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/stara-kobieta-wysiaduje/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4172&ter_idt=fc5afad5cf3fbc2aba03b8e603d63663",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -7892,16 +8397,29 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Irena Jun brings Tadeusz Różewicz's landmark absurdist play to STUDIO teatrgaleria for two nights.",
       "why": "A commanding classic production from a veteran Polish stage icon at a premier modernist venue.",
       "perf": [
         [
           "2027-01-29",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4172&ter_idt=fc5afad5cf3fbc2aba03b8e603d63663"
         ],
         [
           "2027-01-30",
-          "17:00"
+          "17:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4171&ter_idt=b9bdb93cda79e923f70276a5e9334726"
+        ],
+        [
+          "2027-03-13",
+          "17:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4240&ter_idt=932eda534c057e768082a768dd462695"
+        ],
+        [
+          "2027-03-14",
+          "17:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4241&ter_idt=cff01d188e2e07743823bd73d3c67108"
         ]
       ],
       "run": null,
@@ -7909,8 +8427,8 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-29",
-        "2027-01-30"
+        "2027-03-13",
+        "2027-03-14"
       ]
     },
     {
@@ -7928,6 +8446,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Boundary-pushing director Magda Szpecht stages a new piece at independent hub Komuna Warszawa.",
       "why": "Sharp, inventive contemporary performance from one of Poland's most exciting younger directors.",
       "perf": [
@@ -7960,8 +8479,8 @@
       "c": "theatre",
       "v": "TR Warszawa",
       "p": "",
-      "u": "https://e-teatr.pl/trzask-prask-s30127",
-      "tk": "https://trwarszawa.pl/program/",
+      "u": "https://trwarszawa.pl/program/trzask-prask/",
+      "tk": "https://trwarszawa.pl/program/trzask-prask/",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -7969,6 +8488,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krzysztof Zygucki's contemporary production at flagship progressive venue TR Warszawa.",
       "why": "Adventurous new-wave theatre at one of the city's sharpest stages—worth seeking out.",
       "perf": [
@@ -8010,6 +8530,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Artur Tyszkiewicz directs Hanoch Levin's bittersweet tragicomedy about aging, longing, and unrequited love.",
       "why": "Strong ensemble work and mordant Levin wit make this one of Ateneum's sharpest repertoire draws.",
       "perf": [
@@ -8042,8 +8563,8 @@
       "c": "theatre",
       "v": "Teatr Powszechny",
       "p": "",
-      "u": "https://e-teatr.pl/zly-s31575",
-      "tk": "https://powszechny.com/pl/repertuar",
+      "u": "https://powszechny.com/pl/spektakle/zly_",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4443&idt=af40f8d4d08f9ca4354dd55ca1254826&d=3&idw=432",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -8051,16 +8572,34 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krzysztof Garbaczewski adapts Leopold Tyrmand's cult Warsaw noir novel at Teatr Powszechny.",
       "why": "Bold, visually charged director meets quintessential Warsaw mythology over just two dates.",
       "perf": [
         [
           "2027-01-29",
-          "19:00"
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4443&idt=af40f8d4d08f9ca4354dd55ca1254826&d=3&idw=432"
         ],
         [
           "2027-01-30",
-          "17:00"
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4444&idt=5eb3f19da61b38c5cfa52affb4572622&d=3&idw=432"
+        ],
+        [
+          "2027-02-05",
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4445&idt=379d322165812218fb620ecd54396238&d=3&idw=432"
+        ],
+        [
+          "2027-02-06",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4446&idt=7e9782b281bc942fe607f27bc1753723&d=3&idw=432"
+        ],
+        [
+          "2027-02-07",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4447&idt=02f1da8d0627d4c6bcc90b222f059252&d=3&idw=432"
         ]
       ],
       "run": null,
@@ -8068,8 +8607,9 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-29",
-        "2027-01-30"
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07"
       ]
     },
     {
@@ -8087,6 +8627,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Marek Kalita directs Gabriela Zapolska's classic bourgeois satire at Teatr Komedia.",
       "why": "A stronger literary choice than usual Komedia fare, worth catching if you enjoy sharp Polish classics.",
       "perf": [
@@ -8127,6 +8668,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krystyna Janda's autobiographical one-woman show at Teatr Polonia.",
       "why": "A warm, magnetic star turn by a Polish icon, though more personal nostalgia than cutting-edge theatre.",
       "perf": [
@@ -8158,6 +8700,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Sold-out autobiographical anniversary monologue performed by Teatr Polonia founder Krystyna Janda.",
       "why": "Notable cultural event for Janda devotees, though strictly Polish-language and already sold out.",
       "perf": [
@@ -8187,6 +8730,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish staging of the hit indie-folk stage musical about two Dublin musicians, directed by Wojciech Kępczyński.",
       "why": "Warm, well-performed actor-musician crowd-pleaser, though now a familiar long-running rerun.",
       "perf": [
@@ -8232,6 +8776,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Energetic young Polish indie-rock band playing a headline club date at Stodoła.",
       "why": "A lively, honest guitar gig worth catching if you're tracking Poland's newer alt-rock circuit.",
       "perf": [
@@ -8252,8 +8797,8 @@
       "c": "theatre",
       "v": "STUDIO teatrgaleria",
       "p": "",
-      "u": "https://e-teatr.pl/bowie-w-warszawie-s26129",
-      "tk": "https://teatrstudio.pl/pl/teatr/repertuar/",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/bowie-w-warszawie/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4202&ter_idt=98f0d3d096270eee2a13979467a88453",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -8261,16 +8806,19 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Marcin Liber directs Dorota Masłowska's razor-sharp 1970s Warsaw noir spun around David Bowie's legendary stopover.",
       "why": "A flagship STUDIO teatrgaleria hit—wickedly funny, stylish, and essential contemporary Warsaw theatre.",
       "perf": [
         [
           "2027-01-30",
-          "19:00"
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4202&ter_idt=98f0d3d096270eee2a13979467a88453"
         ],
         [
           "2027-01-31",
-          "16:00"
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4204&ter_idt=c80a23fc247c10ee777a0ceab3e64911"
         ],
         [
           "2027-01-31",
@@ -8301,6 +8849,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Anna Augustynowicz stages Eliza Kącka's celebrated, deeply personal book on motherhood and neurodivergence.",
       "why": "One of Warsaw's sharpest recent literary-to-stage adaptations, pairing fierce precision with emotional weight.",
       "perf": [
@@ -8337,6 +8886,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Hypnotic techno showcase bringing Setaoc Mass and Phara's collaborative Seconds project with Anika Kunst and MKO.",
       "why": "Focused, high-caliber European techno booking tailored for purists rather than festival tourists.",
       "perf": [
@@ -8366,6 +8916,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "American glam-metal and post-hardcore veterans bring their theatrical rock tour to Warsaw.",
       "why": "Big-chorus nostalgia for emo-rock devotees; tightly staged, though hardly essential outside the fanbase.",
       "perf": [
@@ -8395,6 +8946,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Maria Seweryn directs a brisk contemporary dramedy on the reliable boulevard stage of Teatr Polonia.",
       "why": "Competent, crowd-pleasing Polonia fare—fine for a casual evening, rarely surprising.",
       "perf": [
@@ -8436,6 +8988,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Agata Biziuk's musical-biographical portrait of Warsaw icon Kalina Jędrusik at Praga's Teatr Rampa.",
       "why": "Breezy, affectionate tribute with local cultural charm—a pleasant free-night option for Polish speakers.",
       "perf": [
@@ -8472,6 +9025,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "British jazz-fusion quartet Knats blends taut modern grooves with wry, electric-tinged improvisation.",
       "why": "Fresh, punchy UK energy that works well for younger crowds wanting groove over solemn jazz tradition.",
       "perf": [
@@ -8501,6 +9055,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Teatr Wielki's classic fairy-tale staging of Cinderella on Warsaw's grandest stage.",
       "why": "Polished and accessible for English speakers, though it leans lighter and more traditional than flagship picks.",
       "perf": [
@@ -8541,6 +9096,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 12:00–20:00",
+      "free": "Free Thu",
       "what": "Centennial showcase pairing Alina Szapocznikow's pioneering sculptures and drawings with new works by Nairy Baghramian.",
       "why": "Warsaw's museum event of the season, uniting two ferocious sculptural innovators across generations.",
       "perf": [],
@@ -8568,6 +9124,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Critically acclaimed TDE rapper Isaiah Rashad performs a rare Warsaw headline show.",
       "why": "One of the finest moody, melodic voices in modern hip-hop in a room small enough to feel genuinely electric.",
       "perf": [
@@ -8597,6 +9154,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 12:00–20:00",
+      "free": "Free Thu",
       "what": "Five-decade survey of British-American conceptualist Susan Hiller excavating the margins of everyday experience.",
       "why": "A rare Warsaw institutional retrospective of a towering postwar artist; unmissable for contemporary art fans.",
       "perf": [],
@@ -8624,6 +9182,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Jazz po Polsku showcase featuring Hér, blending contemporary improvisation with subtle folk atmospheres.",
       "why": "Pretty, restrained chamber-jazz textures—nice discovery fare rather than a headline event.",
       "perf": [
@@ -8644,8 +9203,8 @@
       "c": "theatre",
       "v": "Teatr Narodowy",
       "p": "",
-      "u": "https://e-teatr.pl/ostry-dyzur-poetycki-s4550",
-      "tk": "https://www.narodowy.pl/repertuar,kalendarium.html",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,93,ostry_dyzur_poetycki.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6376",
       "s": 7,
       "tier": "radar",
       "urg": "one_night",
@@ -8653,12 +9212,14 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Teatr Narodowy actors prescribe and perform Polish poems live in an intimate literary salon format.",
       "why": "Charming one-off diversion for devoted Polish speakers, though niche and lightweight.",
       "perf": [
         [
           "2027-01-31",
-          "12:00"
+          "12:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6376"
         ]
       ],
       "run": null,
@@ -8684,6 +9245,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-date evening concert at Filharmonia Narodowa.",
       "why": "Decent midweek classical option to keep on the radar until program details are confirmed.",
       "perf": [
@@ -8713,6 +9275,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Rising Slovak-born pop artist Adéla brings her glossy, edgy alt-pop live show to Stodoła.",
       "why": "One to keep on the radar if you follow buzzworthy new European pop before venues scale up.",
       "perf": [
@@ -8742,6 +9305,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Kuba Więcek's hip-hop/jazz outfit Hoshii joins Polish rapper Gruby Mielzky for a live crossover set.",
       "why": "One of Warsaw's most exciting genre collisions; Polish rap limits non-speakers, yet the live band cooks.",
       "perf": [
@@ -8771,6 +9335,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Edward Albee's blistering domestic drama of marital warfare and late-night illusions.",
       "why": "A towering modern classic and one of the sharpest dramatic nights on Polonia's bill.",
       "perf": [
@@ -8804,6 +9369,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Classic three-act Petipa ballet after Cervantes in the house's 2014 production.",
       "why": "Lively, crowd-pleasing classical rerun across nine dates—good light escapism, hardly urgent.",
       "perf": [
@@ -8874,6 +9440,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Major Nowy Teatr stage premiere directed by acclaimed filmmaker Jan Komasa.",
       "why": "One of the season's sharpest new-work events at Warsaw's leading contemporary playhouse.",
       "perf": [
@@ -8915,6 +9482,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night contemporary performance by Sergey Shabohin and Igor Shugaleev invoking the 1518 dancing plague.",
       "why": "Inventive, politically charged staging from acclaimed independent artists; well worth a single-date detour.",
       "perf": [
@@ -8945,6 +9513,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Rare opera performed in original Kashubian with Polish subtitles at Teatr Wielki.",
       "why": "Bold, unusual cultural curiosity on the national stage, limited to just two performances.",
       "perf": [
@@ -8960,10 +9529,67 @@
         ]
       ],
       "run": null,
-      "lang": "pl-sub",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "charyzmatyczne przedsiebiorstwo samorozwoju|studio teatrgaleria",
+      "t": "Charyzmatyczne Przedsiębiorstwo Samorozwoju",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/charyzmatyczne-przedsiebiorstwo-samorozwoju/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4207&ter_idt=9b89eb3d8d80a435c00907f81bb10361",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Five-date contemporary satire at Studio Teatrgaleria skewering self-help culture.",
+      "why": "Promising extended run at an adventurous stage, best suited to Polish speakers.",
+      "perf": [
+        [
+          "2027-02-05",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4207&ter_idt=9b89eb3d8d80a435c00907f81bb10361"
+        ],
+        [
+          "2027-02-06",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4191&ter_idt=1e1766af14f4b1a2e1f886b09bc61815"
+        ],
+        [
+          "2027-02-07",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4192&ter_idt=2b1449f45e0891c66fdfcdd412685592"
+        ],
+        [
+          "2027-02-13",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4193&ter_idt=9fd806c67f50bb3ce2cd0e8c7b798020"
+        ],
+        [
+          "2027-02-14",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4194&ter_idt=4425588bc774804ffc8960ed71d35624"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-13",
+        "2027-02-14"
+      ]
     },
     {
       "k": "smolna ueberrest|smolna 38",
@@ -8980,6 +9606,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Hard techno basement session at Smolna 38 featuring German producer and DJ Ueberrest.",
       "why": "Dependable, pounding mid-tier European booking without reaching must-see event status.",
       "perf": [
@@ -9011,6 +9638,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish trumpeter Piotr Schmidt's quintet hosts veteran percussionist Mino Cinelu for a special collaboration.",
       "why": "Cinelu's Miles Davis/Weather Report pedigree lifts a solid Polish lineup into genuinely intriguing territory.",
       "perf": [
@@ -9040,6 +9668,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Henry Purcell's baroque semi-opera loosely based on Shakespeare, performed by Polska Opera Królewska.",
       "why": "Period-instrument elegance in an intimate setting makes this a rewarding, English-sung night with Polish surtitles.",
       "perf": [
@@ -9076,6 +9705,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Italian symphonic power-metal veterans Rhapsody of Fire headline a multi-band European package tour.",
       "why": "Solid, bombastic value for genre lifers, though a standard touring bill rather than a Warsaw cultural event.",
       "perf": [
@@ -9089,6 +9719,84 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "tchnienie|teatr narodowy",
+      "t": "Tchnienie",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,340,tchnienie.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6413",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Intimate chamber play in Teatr Narodowy's contemporary repertoire.",
+      "why": "Solid small-stage acting for Polish speakers, though less essential than the house's major events.",
+      "perf": [
+        [
+          "2027-02-06",
+          "19:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6413"
+        ],
+        [
+          "2027-02-07",
+          "17:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6414"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-06",
+        "2027-02-07"
+      ]
+    },
+    {
+      "k": "the employees|studio teatrgaleria",
+      "t": "The Employees",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/the-employees/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4174&ter_idt=5aa5696e84246afdb34f68d9f6837561",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "fast_sellout",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Łukasz Twarkowski's acclaimed sci-fi stage adaptation of Olga Ravn's novel at Studio Teatrgaleria.",
+      "why": "Hypnotic, internationally celebrated theatrical sensation and an essential Warsaw ticket.",
+      "perf": [
+        [
+          "2027-02-07",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4174&ter_idt=5aa5696e84246afdb34f68d9f6837561"
+        ],
+        [
+          "2027-02-09",
+          "19:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4173&ter_idt=5f4c4f9aedbac97a49dcbbfba4f66355"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-07",
+        "2027-02-09"
+      ]
     },
     {
       "k": "prawie wszystko aneta grzeszykowska|csw zamek ujazdowski",
@@ -9105,6 +9813,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
       "what": "Major CSW Zamek Ujazdowski survey of acclaimed Polish artist Aneta Grzeszykowska's uncanny, body-centered works.",
       "why": "Easily CSW's headline ticket; her dark, razor-sharp visual wit hits hard in any language.",
       "perf": [],
@@ -9132,6 +9841,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Emerging Warsaw saxophonist Cyryl Lewczuk leads his quartet through fresh modern-jazz originals.",
       "why": "Good chance to spot a promising local voice early, though still finding its unmistakable signature.",
       "perf": [
@@ -9161,6 +9871,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Evening piano recital series in Filharmonia Narodowa's acoustic hall, spanning three scheduled dates.",
       "why": "Reliable setting for keyboard lovers, though the listing omits the soloist's name—check the lineup before committing.",
       "perf": [
@@ -9198,6 +9909,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "One-night birthday concert by Warsaw's flagship orchestra Sinfonia Varsovia.",
       "why": "Special celebratory date with a top ensemble at Teatr Wielki—already sold out, worth hunting returns.",
       "perf": [
@@ -9214,6 +9926,45 @@
       "new_dates": []
     },
     {
+      "k": "baron munchhausen dla doroslych|teatr narodowy",
+      "t": "Baron Münchhausen dla dorosłych",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,418,baron_mnchhausen_dla_doroslych.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6397",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Satirical adult stage riff on the classic Baron Münchhausen tall tales at Teatr Narodowy.",
+      "why": "Witty literary ensemble fare if you speak Polish, though traditional in style.",
+      "perf": [
+        [
+          "2027-02-09",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6397"
+        ],
+        [
+          "2027-02-10",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6398"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-09",
+        "2027-02-10"
+      ]
+    },
+    {
       "k": "editors|klub stodola",
       "t": "Editors",
       "c": "music",
@@ -9228,6 +9979,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "British post-punk and indie-rock mainstays Editors return with Tom Smith's brooding anthems.",
       "why": "They tour Europe often, yet remain a consistently commanding live act that hits hard in Stodoła.",
       "perf": [
@@ -9257,6 +10009,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night concert programme at Teatr Wielki.",
       "why": "Intriguing single-date outing with minimal published detail; check the full billing before committing.",
       "perf": [
@@ -9273,6 +10026,63 @@
       "new_dates": []
     },
     {
+      "k": "hamlet|teatr powszechny",
+      "t": "Hamlet",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/hamlet_",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4469&idt=fc938f23ae17529f70d582e192105411&d=3&idw=429",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Shakespeare's tragedy staged on the repertoire of socially engaged civic theatre Teatr Powszechny.",
+      "why": "Strong anchor piece at one of Warsaw's sharper public houses, worth planning around if you speak Polish.",
+      "perf": [
+        [
+          "2027-02-11",
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4469&idt=fc938f23ae17529f70d582e192105411&d=3&idw=429"
+        ],
+        [
+          "2027-02-12",
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4470&idt=e0639a090b295bfbbde8c47806944954&d=3&idw=429"
+        ],
+        [
+          "2027-02-13",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4471&idt=87370cb167cc676fc423b08231198344&d=3&idw=429"
+        ],
+        [
+          "2027-02-14",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4472&idt=bbf097d5da9177524b14d00919a97613&d=3&idw=429"
+        ],
+        [
+          "2027-02-16",
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4473&idt=3d84239147915e35321a9140a3a15844&d=3&idw=429"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-16"
+      ]
+    },
+    {
       "k": "czule slowka|teatr polonia",
       "t": "Czułe słówka (Terms of Endearment)",
       "c": "theatre",
@@ -9287,6 +10097,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Stage adaptation of the mother-daughter dramedy made famous by the Oscar-winning film.",
       "why": "Well-crafted sentimental boulevard fare for Polish speakers seeking an easy, moving night out.",
       "perf": [
@@ -9316,6 +10127,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Szymanowski and Iwaszkiewicz's three-act masterpiece, sung in Polish with English subtitles.",
       "why": "The pinnacle of 20th-century Polish opera on its home stage, made essential by English surtitles.",
       "perf": [
@@ -9361,6 +10173,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night drum & bass lineup featuring Andy C & Tonn Piper, Hedex & Eksman, Kanine, and 1991.",
       "why": "A rarely stacked Warsaw bill pairing a D&B legend with three major UK club headliners.",
       "perf": [
@@ -9378,6 +10191,96 @@
       ]
     },
     {
+      "k": "bezmatek|teatr powszechny",
+      "t": "Bezmatek",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/bezmatek",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4474&idt=74362e5dee1cb415556d55f770d66111&d=3&idw=426",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of Mira Marcinów's acclaimed novel on grief and a raw mother-daughter bond.",
+      "why": "Sharp, literary Polish theatre with strong dramatic weight, though no English subtitles are listed.",
+      "perf": [
+        [
+          "2027-02-12",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4474&idt=74362e5dee1cb415556d55f770d66111&d=3&idw=426"
+        ],
+        [
+          "2027-02-13",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4475&idt=04a798466b5e23c765ab60ab3ae77587&d=3&idw=426"
+        ],
+        [
+          "2027-02-14",
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4483&idt=d7a4d2c8be1f14b061a5f76588093445&d=3&idw=426"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ]
+    },
+    {
+      "k": "requiem dla snu|studio teatrgaleria",
+      "t": "Requiem dla snu (Requiem for a Dream)",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/requiem-dla-snu/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4175&ter_idt=af10f5c5ebefb8d6b58a66387ce24873",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of Hubert Selby Jr.'s bleak, visceral drama of addiction at Studio Teatrgaleria.",
+      "why": "Intense, confrontational adaptation well suited to fans of bold modern staging.",
+      "perf": [
+        [
+          "2027-02-12",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4175&ter_idt=af10f5c5ebefb8d6b58a66387ce24873"
+        ],
+        [
+          "2027-02-13",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4176&ter_idt=47a58bef5da5b5cbb0af24735a446571"
+        ],
+        [
+          "2027-02-14",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4177&ter_idt=884a072770558b3876143a915bb23431"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ]
+    },
+    {
       "k": "czule slowka|och teatr",
       "t": "Czułe słówka (Terms of Endearment)",
       "c": "theatre",
@@ -9392,6 +10295,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Och-Teatr dates for the stage adaptation of the bittersweet mother-daughter dramedy.",
       "why": "Reliable, crowd-pleasing melodrama for Polish speakers, best treated as a casual backup option.",
       "perf": [
@@ -9425,6 +10329,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Warsaw groove collective Daltonists serves warm, dub-and-afro-inflected instrumental jazz jams.",
       "why": "Reliably fun live rhythm section for a relaxed night out, even if light on long-term surprise.",
       "perf": [
@@ -9454,6 +10359,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Ukrainian pop star and choreographer Monatik headlines a high-energy dance-pop production.",
       "why": "Slick arena-grade pop entertainment with a devoted local crowd, even if musically firmly mainstream.",
       "perf": [
@@ -9483,6 +10389,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "German hard-techno powerhouse Klangkuenstler returns to SEKTOR 6D for a marquee EXIST warehouse event.",
       "why": "One of Europe's biggest electronic headliners in a high-impact venue—guaranteed fast sellout.",
       "perf": [
@@ -9514,6 +10421,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Dramatic vocal evening of Claudio Monteverdi's eighth book of madrigals by Polska Opera Królewska.",
       "why": "A rare one-night chance to hear Monteverdi's fiery, theatrical madrigals performed with period craft.",
       "perf": [
@@ -9545,6 +10453,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "British drummer Richard Spaven brings his quartet's crisp broken-beat and contemporary nu-jazz rhythms.",
       "why": "A masterclass in modern pocket drumming from a sought-after UK sideman leading his own sharp band.",
       "perf": [
@@ -9574,6 +10483,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Italian hard-techno heavy hitter Alignment takes over Smolna 38's basement for a peak-time set.",
       "why": "A major international hard-techno draw bringing big-room intensity to a sweaty club setting.",
       "perf": [
@@ -9605,6 +10515,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 12:00–20:00",
+      "free": "Free Thu",
       "what": "Solo photography exhibition probing visibility and exclusion among marginalized communities.",
       "why": "A flagship Zachęta showcase from an acclaimed international photographer; essential for all visitors.",
       "perf": [],
@@ -9632,6 +10543,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Late seating of Poland's premier jazz vocalist Aga Zaryan delivering classic standards in an intimate club setting.",
       "why": "Impeccable phrasing and warmth in the right atmosphere—an ideal English-friendly Warsaw jazz date.",
       "perf": [
@@ -9661,6 +10573,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Verdi's dark political drama in three acts and prologue, Italian with Polish subtitles.",
       "why": "Brooding, less-performed Verdi that rewards attentive listeners; note Polish-only subtitles listed.",
       "perf": [
@@ -9696,7 +10609,7 @@
         ]
       ],
       "run": null,
-      "lang": "pl-sub",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
@@ -9718,6 +10631,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Early seating of Poland's leading jazz vocalist Aga Zaryan performing an intimate set of standards and ballads.",
       "why": "Classy singing in an easy early slot, though the 20:30 seating better suits the mood.",
       "perf": [
@@ -9747,6 +10661,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Guest chamber recital featuring opera soloists from the Croatian National Theatre in Zagreb.",
       "why": "Polite international exchange with solid vocal chops, though more for dedicated opera buffs than general audiences.",
       "perf": [
@@ -9778,6 +10693,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Blue Note jazz guitar virtuoso Julian Lage brings his extraordinary phrasing and interplay to Warsaw.",
       "why": "A rare chance to hear one of the greatest living guitarists live — effortlessly virtuosic and unmissable.",
       "perf": [
@@ -9807,6 +10723,7 @@
       "so": true,
       "tk_st": "sold_out",
       "hrs": "",
+      "free": "",
       "what": "Yasmina Reza's witty three-hander on modern art, ego, and male friendship.",
       "why": "Teatr 6. piętro's sharpest perennial crowd-pleaser and a tough ticket when dates drop.",
       "perf": [
@@ -9820,6 +10737,57 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "czekajac na godota|teatr narodowy",
+      "t": "Czekając na Godota (Waiting for Godot)",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,429,czekajac_na_godota.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6418",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Teatr Narodowy's staging of Samuel Beckett's landmark absurdist classic.",
+      "why": "Authoritative take on a canonical text that rewards a night on the National Theatre stage.",
+      "perf": [
+        [
+          "2027-02-17",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6418"
+        ],
+        [
+          "2027-02-18",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6419"
+        ],
+        [
+          "2027-02-19",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6420"
+        ],
+        [
+          "2027-02-20",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6421"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ]
     },
     {
       "k": "oren ambarchi johan berthling andreas werliin ghosted|pardon to tu",
@@ -9836,6 +10804,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Australian guitarist Oren Ambarchi joins two Swedish masters for electroacoustic trio Ghosted.",
       "why": "Hypnotic, finely sculpted pulse-jazz and one of the sharpest avant-garde bills this season.",
       "perf": [
@@ -9853,6 +10822,103 @@
       ]
     },
     {
+      "k": "skrucha|tr warszawa",
+      "t": "Skrucha",
+      "c": "theatre",
+      "v": "TR Warszawa",
+      "p": "",
+      "u": "https://trwarszawa.pl/program/skrucha/",
+      "tk": "https://trwarszawa.pl/program/skrucha/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary Polish production running across five dates at TR Warszawa.",
+      "why": "Substantial main-run pick at one of Warsaw's sharpest contemporary stages.",
+      "perf": [
+        [
+          "2027-02-18",
+          "19:00"
+        ],
+        [
+          "2027-02-19",
+          "19:00"
+        ],
+        [
+          "2027-02-20",
+          "19:00"
+        ],
+        [
+          "2027-02-21",
+          "17:00"
+        ],
+        [
+          "2027-02-24",
+          "16:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-02-24"
+      ]
+    },
+    {
+      "k": "adrenalina|teatr powszechny",
+      "t": "Adrenalina",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/adrenalina",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4484&idt=613d5ed7a9f667703d3b456681f74569&d=3&idw=430",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary Polish-language repertoire drama presented at Teatr Powszechny.",
+      "why": "Solid mid-tier house option for Polish-speaking theatregoers, though not an essential standout.",
+      "perf": [
+        [
+          "2027-02-18",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4484&idt=613d5ed7a9f667703d3b456681f74569&d=3&idw=430"
+        ],
+        [
+          "2027-02-20",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4485&idt=a7a2217a4c858cc62b72930a47a53130&d=3&idw=430"
+        ],
+        [
+          "2027-02-21",
+          "19:30",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4486&idt=25f653d951ea8d103b8d03a73aa16954&d=3&idw=430"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-18",
+        "2027-02-20",
+        "2027-02-21"
+      ]
+    },
+    {
       "k": "viva vivaldi|filharmonia narodowa",
       "t": "Viva Vivaldi",
       "c": "concert",
@@ -9867,6 +10933,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night Thursday evening program celebrating Antonio Vivaldi's baroque repertoire at Filharmonia Narodowa.",
       "why": "Pleasant, accessible classical night out, though a bit crowd-pleasing without a marquee soloist highlighted.",
       "perf": [
@@ -9896,6 +10963,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Fryderyk-winning Polish pianist Aga Derlak presents her personal, contemporary 'neurodivergent' project.",
       "why": "Emotionally direct, modern writing from one of Poland's most compelling jazz pianists.",
       "perf": [
@@ -9925,6 +10993,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Annual contemporary choreography showcase from Teatr Wielki's ballet house.",
       "why": "Consistently crisp look at emerging Polish dance voices—sharp, varied, and language-barrier free.",
       "perf": [
@@ -9970,6 +11039,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Morning open dress rehearsal offering a behind-the-scenes look at the Warsaw Philharmonic at work.",
       "why": "A neat, low-stakes daytime perk for curious music fans who don't mind pauses and conductor notes.",
       "perf": [
@@ -9983,6 +11053,51 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "przypadkowa smierc anarchisty|teatr powszechny",
+      "t": "Przypadkowa śmierć anarchisty (Accidental Death of an Anarchist)",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/przypadkowa-smierc-anarchisty",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4476&idt=dce4e684de90cf9bff7554c078627235&d=3&idw=398",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Dario Fo's biting political farce lampooning police abuses and institutional cover-ups.",
+      "why": "Smart satire well suited to Powszechny's ethos; a good free-night pick if you catch it in Polish.",
+      "perf": [
+        [
+          "2027-02-19",
+          "19:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4476&idt=dce4e684de90cf9bff7554c078627235&d=3&idw=398"
+        ],
+        [
+          "2027-02-20",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4477&idt=6e6101a4553939b06b8bbc7667644447&d=3&idw=398"
+        ],
+        [
+          "2027-02-21",
+          "17:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4478&idt=f75968babee483098e0f2880a7170666&d=3&idw=398"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21"
+      ]
     },
     {
       "k": "lady magnesia mieczyslaw wajnberg trouble in tahiti leonard bernstein|polska opera krolewska",
@@ -9999,6 +11114,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Premiere double bill pairing Weinberg's Lady Magnesia with Bernstein's Trouble in Tahiti.",
       "why": "Inspired, rarely staged 20th-century pairing that ranks among Warsaw's boldest opera premieres.",
       "perf": [
@@ -10022,6 +11138,45 @@
       "new_dates": []
     },
     {
+      "k": "piknik pod wiszaca skala nowa adaptacja sceniczna powiesci joan lindsay|teatr narodowy",
+      "t": "Piknik pod Wiszącą Skałą (Picnic at Hanging Rock)",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,409,piknik_pod_wiszaca_skala_nowa_adaptacja_sceniczna_powiesci_joan_lindsay.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6388",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "New stage adaptation of Joan Lindsay's haunting Australian mystery novel.",
+      "why": "Atmospheric literary adaptation at Warsaw's National Theatre; note Polish-only dialogue.",
+      "perf": [
+        [
+          "2027-02-20",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6388"
+        ],
+        [
+          "2027-02-21",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6389"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-20",
+        "2027-02-21"
+      ]
+    },
+    {
       "k": "laura anglade|jassmine",
       "t": "Laura Anglade",
       "c": "music",
@@ -10036,6 +11191,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "French-Canadian jazz vocalist Laura Anglade delivers poised, vintage-tinged phrasing and swing standards.",
       "why": "Tasteful, charming classicism for vocal-jazz lovers, even if it stays squarely inside familiar territory.",
       "perf": [
@@ -10049,6 +11205,45 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "piekny poczatek|studio teatrgaleria",
+      "t": "Piękny początek",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/piekny-poczatek/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4205&ter_idt=478419e17944d6605791ec1f99b75311",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Two-date contemporary repertoire production at Studio Teatrgaleria.",
+      "why": "Decent mid-tier house option, less urgent than Studio's bigger draws.",
+      "perf": [
+        [
+          "2027-02-20",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4205&ter_idt=478419e17944d6605791ec1f99b75311"
+        ],
+        [
+          "2027-02-21",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4206&ter_idt=880fb1a3ac07c03058650b3148a92667"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-20",
+        "2027-02-21"
+      ]
     },
     {
       "k": "bach wodecki polska muzyka filmowa|filharmonia narodowa",
@@ -10065,6 +11260,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Sunday evening crossover concert pairing Bach and Zbigniew Wodecki tributes with classic Polish film scores.",
       "why": "Warm nostalgia for local audiences, though firmly in light gala territory rather than high-art programming.",
       "perf": [
@@ -10078,6 +11274,45 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "ulani|teatr narodowy",
+      "t": "Ułani",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,299,ulani.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6405",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Jarosław Marek Rymkiewicz's grotesque verse satire skewering Polish romantic myths.",
+      "why": "Smart historical comedy best appreciated by Polish speakers who know the national canon.",
+      "perf": [
+        [
+          "2027-02-21",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6405"
+        ],
+        [
+          "2027-02-23",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6406"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-21",
+        "2027-02-23"
+      ]
     },
     {
       "k": "handlarze gumek|teatr 6 pietro",
@@ -10094,6 +11329,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Hanoch Levin's darkly comic, absurd Israeli chamber play about loneliness and transaction.",
       "why": "Far richer, stranger writing than standard boulevard fare; a smart pick on this stage.",
       "perf": [
@@ -10127,6 +11363,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish jazz-hip-hop quartet Błoto plays a tribute set honoring late beatmaker J Dilla.",
       "why": "Tight live chops and guaranteed crowd energy, though a tribute night rather than original repertoire.",
       "perf": [
@@ -10156,6 +11393,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Classic Polish verse comedy of feuding neighbors by Aleksander Fredro at Och-Teatr.",
       "why": "Dependable, breezy boulevard staging of a Polish canon staple if you speak the language.",
       "perf": [
@@ -10189,6 +11427,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Indonesian retro-soul trio on Big Crown Records bringing warm vintage grooves to Jassmine.",
       "why": "Stylish, easy-going international booking that makes for a fun night out without breaking new ground.",
       "perf": [
@@ -10218,6 +11457,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "16-scene opera adapted from Grzegorz Piątek's book on Warsaw, with English subtitles.",
       "why": "Landmark contemporary opera about the city's very DNA, unmissable for both locals and English-speaking expats.",
       "perf": [
@@ -10249,6 +11489,180 @@
       "new_dates": []
     },
     {
+      "k": "termopile polskie|teatr narodowy",
+      "t": "Termopile polskie",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,450,termopile_polskie.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6390",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "fast_sellout",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Monumental Teatr Narodowy staging of Tadeusz Miciński's visionary drama, with English and Ukrainian surtitles.",
+      "why": "Flagship National Theatre event and a rare major Polish production open to English speakers.",
+      "perf": [
+        [
+          "2027-02-25",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6390"
+        ],
+        [
+          "2027-02-26",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6391"
+        ],
+        [
+          "2027-02-27",
+          "19:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6392"
+        ],
+        [
+          "2027-02-28",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6393"
+        ]
+      ],
+      "run": null,
+      "lang": "pl-en-sub",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-25",
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ]
+    },
+    {
+      "k": "maria sklodowska curie doswiadczenie|teatr powszechny",
+      "t": "Maria Skłodowska-Curie. Doświadczenie",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/maria-sklodowska-curie-doswiadczenie_",
+      "tk": "https://powszechny.com/pl/spektakle/maria-sklodowska-curie-doswiadczenie_",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "coming_soon",
+      "hrs": "",
+      "free": "",
+      "what": "Biographical stage piece exploring the life, science, and legacy of Marie Skłodowska-Curie.",
+      "why": "Thoughtful, approachable fare with an educational streak, landing comfortably on the radar rather than must-see.",
+      "perf": [
+        [
+          "2027-02-25",
+          "13:00"
+        ],
+        [
+          "2027-02-25",
+          "19:30"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-25"
+      ]
+    },
+    {
+      "k": "love me tender|tr warszawa",
+      "t": "Love Me Tender",
+      "c": "theatre",
+      "v": "TR Warszawa",
+      "p": "",
+      "u": "https://trwarszawa.pl/program/love-me-tender-2/",
+      "tk": "https://trwarszawa.pl/program/love-me-tender-2/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of Constance Debré's razor-sharp novel about reinvention, desire, and custody.",
+      "why": "Bracing, contemporary queer drama playing directly to TR Warszawa's strengths.",
+      "perf": [
+        [
+          "2027-02-26",
+          "19:00"
+        ],
+        [
+          "2027-02-27",
+          "19:00"
+        ],
+        [
+          "2027-02-28",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ]
+    },
+    {
+      "k": "niewyczerpany zart|teatr narodowy",
+      "t": "Niewyczerpany żart (Infinite Jest)",
+      "c": "theatre",
+      "v": "Teatr Narodowy",
+      "p": "",
+      "u": "https://www.narodowy.pl/repertuar,spektakle,451,niewyczerpany_zart.html",
+      "tk": "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6407",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Ambitious stage adaptation of David Foster Wallace's cult maximalist novel.",
+      "why": "Bold, heavyweight literary gamble at the National Theatre; dense going without strong Polish.",
+      "perf": [
+        [
+          "2027-02-26",
+          "18:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6407"
+        ],
+        [
+          "2027-02-27",
+          "18:30",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6408"
+        ],
+        [
+          "2027-02-28",
+          "17:00",
+          "https://bilety.narodowy.pl/rezerwacja/numerowane.html?id=6409"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ]
+    },
+    {
       "k": "uczta|nowy teatr",
       "t": "Uczta (The Symposium)",
       "c": "theatre",
@@ -10263,6 +11677,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Krzysztof Garbaczewski adapts Plato's Symposium into a bold, visually charged stage piece.",
       "why": "Adventurous ensemble theatre with strong design; a rewarding one-night return to Nowy Teatr.",
       "perf": [
@@ -10293,6 +11708,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Recital dedicated to Polish vocal art songs by Polska Opera Królewska.",
       "why": "Refined treat for vocal aficionados, though less accessible for non-Polish speakers.",
       "perf": [
@@ -10322,6 +11738,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Gothic narrative ballet adapted from Bram Stoker's novel by Paweł Chynowski.",
       "why": "High-drama theatrical spectacle at full national-house scale with zero language barrier.",
       "perf": [
@@ -10382,6 +11799,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Acclaimed Polish rapper Szczyl stages two Warsaw live shows built around his new material.",
       "why": "One of Poland's sharpest, most distinctive young hip-hop voices; strong pick if you follow Polish rap.",
       "perf": [
@@ -10401,6 +11819,45 @@
       "new_dates": []
     },
     {
+      "k": "oriana fallaci|studio teatrgaleria",
+      "t": "Oriana Fallaci",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/oriana-fallaci/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4197&ter_idt=9f18c237ebd464f6ceb604a5f7959341",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Intimate monodrama portrait of the fearless Italian journalist and war correspondent.",
+      "why": "Focused, respected Polish-language solo show; a solid pick for biography fans.",
+      "perf": [
+        [
+          "2027-02-27",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4197&ter_idt=9f18c237ebd464f6ceb604a5f7959341"
+        ],
+        [
+          "2027-02-28",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4198&ter_idt=6ee9c7e26bf6b33f3179e155ce326841"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ]
+    },
+    {
       "k": "the ballet of nations europejskie inspiracje tancem francuskim|polska opera krolewska",
       "t": "The Ballet of Nations (French Dance Inspirations)",
       "c": "dance",
@@ -10415,6 +11872,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Program exploring European Baroque music and movement inspired by French court dance.",
       "why": "Charming, tightly focused period evening best suited to early-music fans.",
       "perf": [
@@ -10444,6 +11902,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
       "what": "Solo exhibition at CSW Zamek Ujazdowski by established Polish sculptor and video artist Anna Baumgart.",
       "why": "Baumgart consistently delivers incisive, visually arresting work; one of the safest bets at CSW.",
       "perf": [],
@@ -10471,6 +11930,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
       "what": "Solo exhibition by Róża Litwa at CSW Zamek Ujazdowski.",
       "why": "Pleasant gallery add-on during a park stroll, though not a city-wide priority.",
       "perf": [],
@@ -10498,6 +11958,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Site-specific participatory performance inviting active audience involvement at Teatr Wielki.",
       "why": "Adventurous offbeat format for locals, though Polish-led participation narrows the appeal.",
       "perf": [
@@ -10523,7 +11984,7 @@
         ]
       ],
       "run": null,
-      "lang": "pl",
+      "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
@@ -10543,6 +12004,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Polish rock icon Edyta Bartosiewicz performs in an intimate, stripped-back format at Jassmine.",
       "why": "Seeing an arena-level songwriter this close up is a rarity and a near-certain fast sellout.",
       "perf": [
@@ -10572,6 +12034,7 @@
       "so": false,
       "tk_st": "coming_soon",
       "hrs": "",
+      "free": "",
       "what": "Chamber opera blending comedy and drama, co-produced by Teatr Wielki and the Polish History Museum.",
       "why": "Fresh regional storytelling in a rare institutional co-production; worth catching during its brief three-date premiere run.",
       "perf": [
@@ -10612,6 +12075,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Recital by Poland's iconic vocalist of literary sung poetry (poezja śpiewana).",
       "why": "A respected Polish legend, though heavily lyric-bound and a familiar Warsaw booking.",
       "perf": [
@@ -10641,6 +12105,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Staged chamber piece inspired by Madama Butterfly at Teatr Wielki – Opera Narodowa.",
       "why": "An intriguing smaller-scale spin on Puccini, though sparse program details keep it firmly in browse territory.",
       "perf": [
@@ -10676,6 +12141,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Hungarian fusion trio blending cosmic jazz improvisation with dusty hip-hop beats.",
       "why": "Reliable, groovy club night, though they tour Europe frequently enough to feel less urgent.",
       "perf": [
@@ -10705,6 +12171,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Solo concert from one of Poland's leading contemporary mainstream pop vocalists.",
       "why": "Polished radio-friendly pop with solid production, aimed squarely at a Polish crowd.",
       "perf": [
@@ -10734,6 +12201,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Saxophonist Maciej Obara teams up with Scandinavian jazz heavyweights for a quartet session.",
       "why": "A formidable Polish-Nordic supergroup uniting sharp lyricism and muscular rhythm playing.",
       "perf": [
@@ -10763,6 +12231,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Pianist Sylvie Courvoisier leads her all-star sextet with Fennesz, Wooley, Gress, Wollesen, and Waits.",
       "why": "An astonishing improvised-music lineup making a long-awaited Pardon, To Tu debut—pure event booking.",
       "perf": [
@@ -10794,6 +12263,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Rising American jazz vocalist Gabrielle Cavassa plays two intimate club nights.",
       "why": "Rich phrasing and serious Blue Note pedigree make this a rewarding stop for vocal-jazz fans.",
       "perf": [
@@ -10827,6 +12297,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-night orchestral concert inspired by One Thousand and One Nights at Filharmonia Narodowa.",
       "why": "Evocative, lush symphonic repertoire performed by a flagship venue—well worth locking in a Thursday evening.",
       "perf": [
@@ -10856,6 +12327,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Cult Kraków post-punk and poetry-rock band fronted by poet Marcin Świetlicki.",
       "why": "Unmistakably wry, atmospheric Polish alt-rock royalty, though lyrics won't translate live.",
       "perf": [
@@ -10885,6 +12357,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Single-night recital by globally celebrated Polish countertenor Jakub Józef Orliński at Teatr Wielki.",
       "why": "A marquee homecoming for one of opera's biggest international stars—book the instant tickets drop.",
       "perf": [
@@ -10915,6 +12388,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Grammy-nominated Chilean tenor saxophonist Melissa Aldana brings her band to Warsaw.",
       "why": "One of contemporary jazz’s commanding voices in a tiny room—a standout single-date booking.",
       "perf": [
@@ -10944,6 +12418,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Revered British trio blending sleek indie-pop, disco nostalgia, and cinematic electronics.",
       "why": "A rare Warsaw stop for a classy, influential UK cult favorite well worth planning around.",
       "perf": [
@@ -10972,7 +12447,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "MSN exhibition reassessing prolific postwar painter Edward Dwurnik through the lens of pride and shame.",
       "why": "Essential, unsentimental look at an iconic chronicler of Poland's chaotic modern history.",
       "perf": [],
@@ -10999,7 +12475,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Solo exhibition at MSN by rising Polish painter Patryk Różycki centered on transformation.",
       "why": "Różycki's raw, class-conscious painting has made him one of the sharpest young voices in Polish art right now.",
       "perf": [],
@@ -11027,6 +12504,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 10:00–18:00, Fri to 20:00",
+      "free": "Free Tue (perm.)",
       "what": "Thematic National Museum in Warsaw exhibition exploring real and imagined creatures across art history.",
       "why": "An accessible, atmospheric browse best paired with MNW's permanent galleries.",
       "perf": [],
@@ -11053,7 +12531,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Group exhibition at MSN surveying contemporary sculptural practice amid instability and upheaval.",
       "why": "An intriguing thematic detour for sculpture enthusiasts, best folded into a wider MSN visit.",
       "perf": [],
@@ -11081,6 +12560,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Intimate indie-folk and alt-pop live set from the acclaimed American singer-songwriter.",
       "why": "Sharp songwriting and soaring vocals make this one of Stodoła's hottest young international draws.",
       "perf": [
@@ -11109,7 +12589,8 @@
       "top": false,
       "so": false,
       "tk_st": "available",
-      "hrs": "Tue–Sun from 11:00, closed Mon",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
       "what": "Major MSN exhibition dedicated to pioneering Austrian feminist performance and media artist Valie Export.",
       "why": "A rare Warsaw chance to encounter an avant-garde legend's radical body of work up close.",
       "perf": [],
@@ -11121,6 +12602,43 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "batty bwoy|tr warszawa",
+      "t": "Batty Bwoy",
+      "c": "dance",
+      "v": "TR Warszawa",
+      "p": "",
+      "u": "https://trwarszawa.pl/program/batty-bwoy/",
+      "tk": "https://trwarszawa.pl/program/batty-bwoy/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Two-night run of Harald Beharie's provocative, movement-driven solo performance at TR Warszawa.",
+      "why": "Acclaimed, raw international work blending dance and camp myth over just two dates.",
+      "perf": [
+        [
+          "2027-03-16",
+          "19:00"
+        ],
+        [
+          "2027-03-17",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-16",
+        "2027-03-17"
+      ]
     },
     {
       "k": "klangphonics|klub stodola",
@@ -11137,6 +12655,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "German trio performing live-band techno and melodic house with acoustic drums and guitar.",
       "why": "A tight, kinetic bridge between club culture and live instrumentation with zero language barrier.",
       "perf": [
@@ -11166,6 +12685,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Emerging young trumpeter Skylar Tang leads a one-night set at Jassmine.",
       "why": "Promising new-generation talent worth catching on a free night, though still building her profile.",
       "perf": [
@@ -11195,6 +12715,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Canadian neo-classical pianist and composer Jean-Michel Blais plays an intimate club show.",
       "why": "Cinematic, tactile piano writing that hits much harder up close than in a large concert hall.",
       "perf": [
@@ -11224,6 +12745,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Double bill of two acclaimed Swedish retro hard-rock and blues-psych bands.",
       "why": "A loud, swaggering riff-heavy night for genre fans, if a bit niche for general audiences.",
       "perf": [
@@ -11253,6 +12775,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Gdańsk quartet fusing avant-jazz, trip-hop, and psych-rock into widescreen grooves.",
       "why": "One of the most exciting instrumental bands in Poland right now—sharp and fully English-friendly.",
       "perf": [
@@ -11282,6 +12805,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Two-part ballet production on the Polish National Ballet calendar at Teatr Wielki.",
       "why": "Strong, language-free evening of staged dance from Warsaw's flagship company.",
       "perf": [
@@ -11327,6 +12851,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Two-act opera in German adapted from Thomas Mann with a libretto by Małgorzata Sikorska-Miszczuk.",
       "why": "A powerhouse Nowy Teatr and Teatr Wielki co-production uniting Warsaw's sharpest theatre and opera forces.",
       "perf": [
@@ -11367,6 +12892,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Father-and-sons Polish supergroup uniting Wojciech Waglewski with Fisz and Emade.",
       "why": "Consistently smart, groovy cross-generational songwriting, even if they visit Warsaw fairly often.",
       "perf": [
@@ -11396,6 +12922,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Young Polish experimental act Product May Contain brings its boundary-blurring set to Jassmine.",
       "why": "Intriguing local discovery if you want to sample Warsaw’s newer left-field scene.",
       "perf": [
@@ -11425,6 +12952,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 10:00–18:00, Fri to 20:00",
+      "free": "Free Tue (perm.)",
       "what": "Eighteenth edition of MNW's photography cabinet celebrating 19th-century Warsaw pioneer Konrad Brandel.",
       "why": "Crisp, rewarding historical gem revealing both early camera innovation and vanished Warsaw street life.",
       "perf": [],
@@ -11436,6 +12964,48 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "kiedy stopnieje snieg|tr warszawa",
+      "t": "Kiedy stopnieje śnieg",
+      "c": "theatre",
+      "v": "TR Warszawa",
+      "p": "",
+      "u": "https://trwarszawa.pl/program/kiedy-stopnieje-snieg/",
+      "tk": "https://trwarszawa.pl/program/kiedy-stopnieje-snieg/",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Acclaimed contemporary Polish family drama directed by Katarzyna Minkowska at TR Warszawa.",
+      "why": "One of Warsaw's standout modern theatre hits—tender, incisive, and deeply resonant.",
+      "perf": [
+        [
+          "2027-03-23",
+          "19:00"
+        ],
+        [
+          "2027-03-24",
+          "19:00"
+        ],
+        [
+          "2027-03-25",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-23",
+        "2027-03-24",
+        "2027-03-25"
+      ]
     },
     {
       "k": "glos ludzki another silence oczekiwanie|teatr wielki opera narodowa",
@@ -11452,6 +13022,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Staged modernist bill pairing Poulenc's La Voix humaine and Schoenberg's Erwartung with Another Silence.",
       "why": "Bold psychological 20th-century repertoire performed in original languages with Polish and English surtitles.",
       "perf": [
@@ -11489,6 +13060,7 @@
       "so": false,
       "tk_st": "coming_soon",
       "hrs": "",
+      "free": "",
       "what": "One-night concert devoted to Giuseppe Verdi at Teatr Wielki – Opera Narodowa.",
       "why": "Reliable Verdi repertoire, though with no billed soloists or program notes it sits on the radar rather than must-see list.",
       "perf": [
@@ -11519,6 +13091,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
       "what": "Conceptually framed ecological exhibition at CSW Zamek Ujazdowski.",
       "why": "An ambitious title in a handsome castle setting, though CSW's thematic shows can be uneven.",
       "perf": [],
@@ -11546,6 +13119,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Grammy-winning LA pianist and beatmaker Kiefer performs live at Jassmine.",
       "why": "Effortless bridge between jazz harmony and Stones Throw beats, with huge club appeal.",
       "perf": [
@@ -11577,6 +13151,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Flagship Polish contemporary jazz quintet known for high-voltage, punk-infused live sets.",
       "why": "Routinely electric musicianship and easy access for international listeners.",
       "perf": [
@@ -11608,6 +13183,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Solo folk-pop outing from the vocalist and pianist of Polish hitmakers Kwiat Jabłoni.",
       "why": "Pleasant, earnest Polish pop that plays it very safe.",
       "perf": [
@@ -11639,6 +13215,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "One-night gala marking the 80th birthday of legendary violinist Konstanty Andrzej Kulka with Wieniawski, Lipiński, and Williams.",
       "why": "A genuine Warsaw milestone honoring a towering figure of Polish violin mastery—unmissable for classical fans.",
       "perf": [
@@ -11670,6 +13247,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Long-running Polish folk-rock band celebrated for poetic lyrics and classic song covers.",
       "why": "Warm, dependable craft, though heavily Polish-language and a routine Warsaw date.",
       "perf": [
@@ -11701,6 +13279,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Special A/V warehouse show with Funk Tribu, Afem Syko b2b Supergloss, ØTTA, Serafina, and local guests.",
       "why": "A major touring trance-techno production with strong supporting names tailored for a big room.",
       "perf": [
@@ -11732,6 +13311,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Fast-paced hard-techno and trance night in Smolna's basement headlined by rising international DJ Fumi.",
       "why": "Solid pick for high-BPM fans on a free night, though a rung below the season's marquee bookings.",
       "perf": [
@@ -11763,6 +13343,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Boundary-pushing New York avant-pop artist fusing harp, electronics, and operatic vocals.",
       "why": "A rare, thrillingly singular booking at the sharp edge of contemporary experimental pop.",
       "perf": [
@@ -11794,6 +13375,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Storied British collective blending nu-jazz, downtempo electronics, and orchestral sweep.",
       "why": "A lush, spine-tingling live spectacle and an easy standout on Warsaw's concert calendar.",
       "perf": [
@@ -11825,6 +13407,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "Solo live-electronic set from Polish producer Kuba Tracz, formerly of Bass Astral x Igo.",
       "why": "Crowd-pleasing melodic club energy, though a fairly familiar fixture on local bills.",
       "perf": [
@@ -11856,6 +13439,7 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
+      "free": "",
       "what": "French soul and folk vocalist touring a theatrical new concept show.",
       "why": "Rich, husky vocals make for a classy evening out, even if the arrangements lean safe.",
       "perf": [

@@ -184,6 +184,12 @@ details.row[open] > .sum .mored{display:none}
 .ttl{display:block;font-family:var(--display);font-weight:600;font-size:19.5px;line-height:1.25;letter-spacing:-.008em;text-wrap:balance}
 .meta{display:block;color:var(--ink2);font-size:13.5px;margin-top:3px}
 .meta b{color:var(--ink);font-weight:600;display:inline-block}
+.free-txt{color:var(--ok)!important}
+.shared-banner{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin-top:12px;padding:10px 14px;border:1px solid var(--save);background:var(--save-bg);border-radius:12px;font-size:13.5px}
+.shared-banner strong{color:var(--save)}
+.shared-actions{display:flex;gap:7px;margin-left:auto;flex-wrap:wrap}
+.shared-actions .iconbtn{min-height:30px;padding:0 11px;font-size:12.5px}
+.shared-actions .iconbtn.pri{background:var(--ink);border-color:var(--ink);color:var(--page)}
 .what{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.42;margin-top:4px}
 details.row[open] .what,article.row .what{display:block;overflow:visible}
 .more{padding:0 16px 15px calc(var(--wcol) + var(--cgap) + 2px);max-width:calc(70ch + var(--wcol) + var(--cgap) + 24px)}
@@ -358,11 +364,20 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
       <button class="tbtn" type="button" id="togNew" aria-pressed="false">✨ New</button>
       <button class="tbtn" type="button" id="togAvail" aria-pressed="false">🎟️ Available</button>
       <button class="tbtn saved-pill" type="button" id="togSaved" aria-pressed="false" hidden>♥ Saved (0)</button>
+      <button class="tbtn" type="button" id="shareSavedBtn" hidden>Share shortlist</button>
       <select class="venue-sel" id="venueSel" aria-label="Filter by venue"><option value="">All venues</option></select>
       <input class="search-in" id="searchIn" type="search" placeholder="Search title, venue, artist…" aria-label="Search events">
       <button class="clear-btn" id="clearBtn" type="button" hidden>Reset</button>
     </div>
   </section>
+
+  <div class="shared-banner" id="sharedBanner" hidden>
+    <span><strong id="sharedLabel">Shared shortlist</strong></span>
+    <span class="shared-actions">
+      <button class="iconbtn pri" type="button" id="saveSharedAllBtn">Save all to mine</button>
+      <button class="iconbtn" type="button" id="exitSharedBtn">Browse full radar</button>
+    </span>
+  </div>
 
   <div class="meta-row">
     <div id="summaryBar"></div>
@@ -451,7 +466,7 @@ const NEXT7_END=addD(T,6);
 const CAL_OPEN_WEEKS=5, LEAD_N=6, TOP=9;
 
 let D=null, ALL=[], ORIG={}, SAVED=new Set();
-const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,venue:"",q:"",calAll:false};
+const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,sharedKeys:[],venue:"",q:"",calAll:false};
 
 // Toast notification
 let toastTimer=null;
@@ -574,18 +589,26 @@ function persistSaved(){
   state.onlyAvail=p.get("avail")==="1";
   state.venue=p.get("v")||"";
   state.q=p.get("q")||"";
+  const sv=p.get("saved")||"";
+  if(sv){
+    state.sharedKeys=[...new Set(sv.split(",").map(s=>s.trim()).filter(Boolean))];
+  }
 })();
 
 function syncUrl(){
   const p=new URLSearchParams();
-  if(state.qtier!=="curated") p.set("qtier",state.qtier);
-  if(state.type!=="all") p.set("c",state.type);
-  if(state.lang!=="all") p.set("lang",state.lang);
-  if(state.when!=="all") p.set("when",state.when);
-  if(state.onlyNew) p.set("new","1");
-  if(state.onlyAvail) p.set("avail","1");
-  if(state.venue) p.set("v",state.venue);
-  if(state.q.trim()) p.set("q",state.q.trim());
+  if(state.sharedKeys.length){
+    p.set("saved",state.sharedKeys.join(","));
+  }else{
+    if(state.qtier!=="curated") p.set("qtier",state.qtier);
+    if(state.type!=="all") p.set("c",state.type);
+    if(state.lang!=="all") p.set("lang",state.lang);
+    if(state.when!=="all") p.set("when",state.when);
+    if(state.onlyNew) p.set("new","1");
+    if(state.onlyAvail) p.set("avail","1");
+    if(state.venue) p.set("v",state.venue);
+    if(state.q.trim()) p.set("q",state.q.trim());
+  }
   const qs=p.toString();
   history.replaceState(null,"",qs?location.pathname+"?"+qs:location.pathname);
   try{ localStorage.setItem("wcr-qtier",state.qtier); localStorage.setItem("wcr-type",state.type); localStorage.setItem("wcr-lang",state.lang); }catch(_){}
@@ -618,6 +641,7 @@ const matchesWhen=p=>{
   return p.perf.some(x=>x[0]>=wr[0]&&x[0]<=wr[1]);
 };
 const baseMatch=p=>{
+  if(state.sharedKeys.length) return state.sharedKeys.includes(p.k);
   if(state.onlySaved&&!SAVED.has(p.k)) return false;
   if(!tierMatch(p)) return false;
   if(state.type!=="all"&&p.c!==state.type) return false;
@@ -637,6 +661,12 @@ const shown=()=>ofType().filter(p=>state.lang==="all"||lgroup(p)===state.lang);
 const openOn=(p,d)=>p.run&&(p.run[0]||T)<=d&&p.run[1]>=d;
 const star=p=>p.s>=TOP?`<span class="star" role="img" aria-label="Must-see">★</span> `:"";
 
+function listenUrl(p){
+  if(p.c!=="music"&&p.c!=="club"&&p.c!=="concert") return "";
+  let q=(p.t||"").replace(/\([^)]*\)/g,"").replace(/^(?:NYE[^:]*:|Live:|Koncert:|Concert:|Premiera:?)\s*/i,"").trim();
+  if(q.length>60) q=q.slice(0,60).trim();
+  return q.length>=2?"https://open.spotify.com/search/"+encodeURIComponent(q):"";
+}
 function calLink(p,d,tm){
   const ymd=d.replace(/-/g,""); let dates;
   if(/^\d{1,2}:\d{2}$/.test(tm||"")){ const [h,m]=tm.split(":").map(Number); dates=ymd+"T"+pad(h)+pad(m)+"00/"+ymd+"T"+pad(Math.min(h+2,23))+pad(m)+"00"; }
@@ -689,9 +719,11 @@ function row(p,d,tm,o){
   const rawTk=(perfMatch&&perfMatch[2])?perfMatch[2]:p.tk;
   const tix=rawTk&&rawTk!==p.u?rawTk:"";
   const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(vShort(p.v)+", Warszawa");
+  const listen=listenUrl(p);
   const A=(u,l,c)=>`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`;
   const L=[tix?A(tix,"Tickets","pri"):"",
     p.u?A(p.u,tix?"Event page":"Event page & tickets",tix?"":"pri"):"",
+    listen?A(listen,"Listen ↗"):"",
     p.v?A(maps,"Map"):"",
     (!p.run&&d)?A(calLink(p,d,tm),"Add to calendar"):""].filter(Boolean).join("");
   const saved=SAVED.has(p.k);
@@ -701,7 +733,7 @@ function row(p,d,tm,o){
   const head=`${when(p,d,tm,o.inDay)}<span class="main">
     <span class="lbls">${pills.join("")}</span>
     <span class="ttl">${esc(p.t)}</span>
-    <span class="meta">${esc(p.v||"Warsaw")}${pr?` · <b>${esc(pr)}</b>`:""}${p.run&&p.hrs?` · ${esc(p.hrs)}`:""}</span>
+    <span class="meta">${esc(p.v||"Warsaw")}${pr?` · <b>${esc(pr)}</b>`:""}${p.run&&p.hrs?` · ${esc(p.hrs)}`:""}${p.free?` · <b class="free-txt">${esc(p.free)}</b>`:""}</span>
     ${p.what?`<span class="what">${esc(p.what)}</span>`:""}
     ${o.open?"":`<span class="mored">Details & tickets</span>`}
   </span>${saveBtn}`;
@@ -901,7 +933,15 @@ function renderControls(){
   savedBtn.hidden=SAVED.size===0&&!state.onlySaved;
   savedBtn.textContent=`♥ Saved (${SAVED.size})`;
   savedBtn.setAttribute("aria-pressed",String(state.onlySaved));
+  document.getElementById("shareSavedBtn").hidden=SAVED.size===0;
   document.getElementById("savedPollBtn").hidden=SAVED.size===0;
+
+  const sb=document.getElementById("sharedBanner");
+  if(sb){
+    const matchedCnt=state.sharedKeys.length?ALL.filter(p=>state.sharedKeys.includes(p.k)).length:0;
+    sb.hidden=state.sharedKeys.length===0;
+    if(!sb.hidden) document.getElementById("sharedLabel").textContent=`Shared shortlist · ${matchedCnt} ${matchedCnt===1?"pick":"picks"}`;
+  }
 
   const venues=[...new Set(ALL.map(p=>p.v).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pl"));
   const sel=document.getElementById("venueSel");
@@ -991,8 +1031,43 @@ document.getElementById("searchIn").addEventListener("input",e=>{
 });
 document.getElementById("clearBtn").addEventListener("click",()=>{
   if(!D) return;
-  Object.assign(state,{qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,venue:"",q:""});
+  Object.assign(state,{qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,sharedKeys:[],venue:"",q:""});
   update();
+});
+document.getElementById("saveSharedAllBtn").addEventListener("click",()=>{
+  if(!D||!state.sharedKeys.length) return;
+  let added=0;
+  state.sharedKeys.forEach(k=>{ if(!SAVED.has(k)){ SAVED.add(k); added++; } });
+  persistSaved();
+  state.sharedKeys=[];
+  state.onlySaved=true;
+  update();
+  showToast(added?`Added ${added} ${added===1?"pick":"picks"} to your shortlist`:"Already in your shortlist");
+});
+document.getElementById("exitSharedBtn").addEventListener("click",()=>{
+  if(!D) return;
+  state.sharedKeys=[];
+  update();
+});
+async function shareUrl(url, title, text, btn, origLabel){
+  if(navigator.share){
+    try{
+      await navigator.share({title,text,url});
+      return;
+    }catch(err){
+      if(err&&err.name==="AbortError") return;
+    }
+  }
+  const done=()=>{
+    if(btn){ btn.textContent="Copied!"; setTimeout(()=>{ btn.textContent=origLabel; },1600); }
+    showToast("Link copied");
+  };
+  try{ navigator.clipboard.writeText(url).then(done,()=>{ prompt("Copy this link:",url); }); }catch(_){ prompt("Copy this link:",url); }
+}
+document.getElementById("shareSavedBtn").addEventListener("click",()=>{
+  if(!SAVED.size) return;
+  const url=`${location.origin}${location.pathname}?saved=${encodeURIComponent([...SAVED].join(","))}`;
+  shareUrl(url,"Warsaw Culture shortlist",`${SAVED.size} curated Warsaw picks to check out.`,document.getElementById("shareSavedBtn"),"Share shortlist");
 });
 document.getElementById("main").addEventListener("click",e=>{
   const sb=e.target.closest("[data-save]");
@@ -1001,26 +1076,12 @@ document.getElementById("main").addEventListener("click",e=>{
   const l=e.target.closest("[data-l]"); if(l){ state.lang=l.dataset.l; update(); return; }
   if(e.target.id==="calMore"||e.target.id==="calLess"){ state.calAll=e.target.id==="calMore"; render(); }
 });
-document.getElementById("shareBtn").addEventListener("click",async()=>{
-  const url=location.href, btn=document.getElementById("shareBtn");
-  if(navigator.share){
-    try{
-      await navigator.share({
-        title:"Warsaw Culture Radar",
-        text:"Curated Warsaw theatre, opera, ballet, concerts, jazz, club & exhibitions.",
-        url
-      });
-      return;
-    }catch(err){
-      if(err&&err.name==="AbortError") return;
-    }
-  }
-  const done=()=>{
-    btn.textContent="Copied!";
-    showToast("Link copied");
-    setTimeout(()=>{ btn.textContent="Share"; },1600);
-  };
-  try{ navigator.clipboard.writeText(url).then(done,()=>{ prompt("Copy this link:",url); }); }catch(_){ prompt("Copy this link:",url); }
+document.getElementById("shareBtn").addEventListener("click",()=>{
+  const isShortlist=state.onlySaved&&SAVED.size>0;
+  const url=isShortlist?`${location.origin}${location.pathname}?saved=${encodeURIComponent([...SAVED].join(","))}`:location.href;
+  const title=isShortlist?"Warsaw Culture shortlist":"Warsaw Culture Radar";
+  const text=isShortlist?`${SAVED.size} curated Warsaw picks to check out.`:"Curated Warsaw theatre, opera, ballet, concerts, jazz, club & exhibitions.";
+  shareUrl(url,title,text,document.getElementById("shareBtn"),"Share");
 });
 
 function copyPoll(lines, label){
