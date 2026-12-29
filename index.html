@@ -149,6 +149,8 @@ details.row[open] .what,article.row .what{display:block;overflow:visible}
 .why{display:block;font-size:14px;line-height:1.42;color:var(--ink2);font-style:italic}
 .dts{display:block;color:var(--ink2);font-size:13px;margin-top:7px;font-variant-numeric:tabular-nums}
 .dts b{color:var(--ink);font-weight:600}
+.dts a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.dts a:hover{color:var(--ink)}
 .links{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
 .links a{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border:1px solid var(--hairline);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);background:var(--surface)}
 .links a:hover{background:var(--wash);text-decoration:none}
@@ -531,8 +533,10 @@ function row(p,d,tm,o){
   }
 
   const others=p.run?[]:p.perf.filter(x=>x[0]!==d);
-  const dates=others.length?`<span class="dts"><b>Also on:</b> ${others.slice(0,8).map(x=>esc(day(x[0]))+(x[1]?" "+esc(x[1]):"")).join(" · ")}${others.length>8?" · +"+(others.length-8)+" more":""}</span>`:"";
-  const tix=p.tk&&p.tk!==p.u?p.tk:"";
+  const dates=others.length?`<span class="dts"><b>Also on:</b> ${others.slice(0,8).map(x=>{const lbl=esc(day(x[0]))+(x[1]?" "+esc(x[1]):"");return x[2]?`<a href="${esc(x[2])}" target="_blank" rel="noopener" title="Tickets for ${esc(day(x[0]))}">${lbl}</a>`:lbl;}).join(" · ")}${others.length>8?" · +"+(others.length-8)+" more":""}</span>`:"";
+  const perfMatch=(!p.run&&d)?(p.perf.find(x=>x[0]===d&&(!tm||!x[1]||x[1]===tm))||p.perf.find(x=>x[0]===d)):null;
+  const rawTk=(perfMatch&&perfMatch[2])?perfMatch[2]:p.tk;
+  const tix=rawTk&&rawTk!==p.u?rawTk:"";
   const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(vShort(p.v)+", Warszawa");
   const A=(u,l,c)=>`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`;
   const L=[tix?A(tix,"Tickets","pri"):"",

@@ -1,6 +1,6 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T14:24:31Z",
+  "built_at": "2026-12-29T14:33:42Z",
   "weeks": 16,
   "sources_ok": 21,
   "sources_total": 21,
@@ -21,8 +21,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/23-i-pol-godziny-s30818",
-      "tk": "https://wspolczesny.pl",
+      "u": "https://wspolczesny.pl/spektakle/23-i-pol-godziny/",
+      "tk": "https://wspolczesny.pl/spektakle/23-i-pol-godziny/",
       "s": 8,
       "tier": "worth_it",
       "urg": "fast_sellout",
@@ -347,7 +347,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/ciemny-grylaz-s28753",
+      "u": "https://www.ochteatr.com.pl/event-data/4651/ciemny-grylaz-2023-12-07-15-59-09-174",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/957303",
       "s": 7,
       "tier": "radar",
@@ -475,7 +475,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/zapetlona-s31163",
+      "u": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/957326",
       "s": 7,
       "tier": "radar",
@@ -520,8 +520,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/bracia-lehman-s31135",
-      "tk": "https://wspolczesny.pl",
+      "u": "https://wspolczesny.pl/spektakle/bracia-lehman/",
+      "tk": "https://wspolczesny.pl/spektakle/bracia-lehman/",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -584,7 +584,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/co-po-grace-s30996",
+      "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1002526",
       "s": 7,
       "tier": "radar",
@@ -629,7 +629,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/klub-kawalerow-s30878",
+      "u": "https://www.ochteatr.com.pl/event-data/4962/klub-kawalerow-2025-10-23",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1002529",
       "s": 7,
       "tier": "radar",
@@ -926,7 +926,7 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/pacyfisci-s31134",
+      "u": "https://wspolczesny.pl/spektakle/pacyfisci/",
       "tk": "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
@@ -940,7 +940,8 @@
       "perf": [
         [
           "2026-12-31",
-          "17:30"
+          "17:30",
+          "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2026-12-31",
@@ -1024,7 +1025,8 @@
       "perf": [
         [
           "2026-12-31",
-          "20:00"
+          "20:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/"
         ]
       ],
       "run": null,
@@ -1161,7 +1163,8 @@
       "perf": [
         [
           "2026-12-31",
-          "20:00"
+          "20:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3157&idt=2684281dfb1335a1b6c68f414e325826"
         ]
       ],
       "run": null,
@@ -1349,7 +1352,7 @@
       "c": "opera",
       "v": "Teatr Wielki – Opera Narodowa",
       "p": "",
-      "u": "https://e-teatr.pl/tosca-s22556",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/tosca/",
       "tk": "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-02_19-00/",
       "s": 8,
       "tier": "worth_it",
@@ -1363,19 +1366,23 @@
       "perf": [
         [
           "2027-01-02",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-02_19-00/"
         ],
         [
           "2027-01-08",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-08_19-00/"
         ],
         [
           "2027-01-10",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-10_18-00/"
         ],
         [
           "2027-01-16",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-16_19-00/"
         ]
       ],
       "run": null,
@@ -1426,7 +1433,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/Zar-s30362",
+      "u": "https://www.teatrpolonia.pl/event-data/4938/zar-2025-06-12",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1023154",
       "s": 8,
       "tier": "worth_it",
@@ -1523,7 +1530,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/lily-s24166",
+      "u": "https://www.ochteatr.com.pl/event-data/3882/lily",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985842",
       "s": 7,
       "tier": "radar",
@@ -1655,7 +1662,8 @@
       "perf": [
         [
           "2027-01-03",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/koncert-noworoczny/termin/2027-01-03_18-00/"
         ]
       ],
       "run": null,
@@ -1699,7 +1707,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/na-rauszu-s28496",
+      "u": "https://www.teatrpolonia.pl/event-data/4586/na-rauszu-2023-10-11-17-49-17-114",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/988399",
       "s": 7,
       "tier": "radar",
@@ -1922,7 +1930,7 @@
       "c": "theatre",
       "v": "Nowy Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382",
+      "u": "https://nowyteatr.org/pl/kalendarz/trzy-epizody-z-zycia-rodziny-epizod-1",
       "tk": "https://bilety.nowyteatr.org/nienumerowane.html?id=3141&idt=51ce51ebae7dafac9ba0e17995245524",
       "s": 9,
       "tier": "must_see",
@@ -1936,11 +1944,13 @@
       "perf": [
         [
           "2027-01-07",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3141&idt=51ce51ebae7dafac9ba0e17995245524"
         ],
         [
           "2027-01-08",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3142&idt=325416dd6fd760860538612b45513309"
         ],
         [
           "2027-01-09",
@@ -1966,7 +1976,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/matka-s30183",
+      "u": "https://www.teatrpolonia.pl/event-data/4891/matka-2025-01-20",
       "tk": "https://www.teatrpolonia.pl/event-data/4891/matka-2025-01-20",
       "s": 8,
       "tier": "worth_it",
@@ -3012,7 +3022,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/reniferek-s31672",
+      "u": "https://www.teatrpolonia.pl/event-data/5130/reniferek",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/991078",
       "s": 8,
       "tier": "worth_it",
@@ -3456,7 +3466,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/prapremiera-dreszczowca-s16207",
+      "u": "https://www.ochteatr.com.pl/event-data/2156/prapremiera-dreszczowca",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985839",
       "s": 7,
       "tier": "radar",
@@ -3650,7 +3660,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/bal-w-operze-s31438",
+      "u": "https://www.teatrpolonia.pl/event-data/5118/bal-w-operze",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/988404",
       "s": 7,
       "tier": "radar",
@@ -3705,15 +3715,18 @@
       "perf": [
         [
           "2027-01-13",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3145&idt=d88f7bfb3eb32844a6a0f4d7d7f69106"
         ],
         [
           "2027-01-14",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3146&idt=7cfda395228aabaa37b16b490de98395"
         ],
         [
           "2027-01-15",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3147&idt=ed197831ff33c1e3d10d951b18a21161"
         ]
       ],
       "run": null,
@@ -3728,7 +3741,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/stowarzyszenie-umarlych-poetow-s22600",
+      "u": "https://www.ochteatr.com.pl/event-data/3502/stowarzyszenie-umarlych-poetow",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985843",
       "s": 7,
       "tier": "radar",
@@ -4357,7 +4370,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/biala-bluzka-s10028",
+      "u": "https://www.ochteatr.com.pl/event-data/1339/biala-bluzka",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985847",
       "s": 7,
       "tier": "radar",
@@ -4721,7 +4734,7 @@
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
-      "u": "https://e-teatr.pl/le-nozze-di-figaro-s31327",
+      "u": "https://operakrolewska.pl/repetoire/le-nozze-di-figaro-wolfgang-amadeus-mozart-16012027/",
       "tk": "https://operakrolewska.pl/repetoire/le-nozze-di-figaro-wolfgang-amadeus-mozart-16012027/",
       "s": 8,
       "tier": "worth_it",
@@ -4757,7 +4770,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/pogo-s28047",
+      "u": "https://www.teatrpolonia.pl/event-data/4482/pogo-2023-04-18",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/991081",
       "s": 8,
       "tier": "worth_it",
@@ -4937,7 +4950,7 @@
       "c": "opera",
       "v": "Teatr Wielki – Opera Narodowa",
       "p": "",
-      "u": "https://e-teatr.pl/katia-kabanowa-s31841",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/",
       "tk": "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-17_18-00/",
       "s": 9,
       "tier": "must_see",
@@ -4951,23 +4964,28 @@
       "perf": [
         [
           "2027-01-17",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-17_18-00/"
         ],
         [
           "2027-01-20",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-20_19-00/"
         ],
         [
           "2027-01-24",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-24_18-00/"
         ],
         [
           "2027-01-27",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-27_19-00/"
         ],
         [
           "2027-01-30",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-30_19-00/"
         ]
       ],
       "run": null,
@@ -5011,7 +5029,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/koniec-czerwonego-czlowieka-s29375",
+      "u": "https://www.ochteatr.com.pl/event-data/4839/koniec-czerwonego-czlowieka-2024-08-09",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1003197",
       "s": 8,
       "tier": "worth_it",
@@ -5104,7 +5122,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/maz-i-zona-s26922",
+      "u": "https://www.teatrpolonia.pl/event-data/4255/maz-i-zona",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/988429",
       "s": 7,
       "tier": "radar",
@@ -5145,7 +5163,7 @@
       "c": "theatre",
       "v": "Nowy Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/elizabeth-costello-s28681",
+      "u": "https://nowyteatr.org/pl/kalendarz/elizabeth-costello-siedem-wykladow-i-piec-bajek-z-moralem",
       "tk": "https://bilety.nowyteatr.org/numerowane.html?id=3148&idt=8db09d4e7363771c63e6d960f7c51996",
       "s": 10,
       "tier": "must_see",
@@ -5159,15 +5177,18 @@
       "perf": [
         [
           "2027-01-19",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3148&idt=8db09d4e7363771c63e6d960f7c51996"
         ],
         [
           "2027-01-20",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3149&idt=8263f14d2ce84b90995e9bb0d2324761"
         ],
         [
           "2027-01-21",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3150&idt=254c1d544d6de8af4044d8324c653004"
         ]
       ],
       "run": null,
@@ -5489,7 +5510,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/ozenek-s26711",
+      "u": "https://www.ochteatr.com.pl/event-data/4184/ozenek-2021-11-08",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985894",
       "s": 7,
       "tier": "radar",
@@ -5534,7 +5555,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/shirley-valentine-s3040",
+      "u": "https://www.teatrpolonia.pl/event-data/1309/shirley-valentine",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/991054",
       "s": 7,
       "tier": "radar",
@@ -5563,7 +5584,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/sztuka-wywiadu-s29574",
+      "u": "https://www.teatrpolonia.pl/event-data/4840/sztuka-wywiadu-2024-08-09",
       "tk": "https://www.teatrpolonia.pl/event-data/4840/sztuka-wywiadu-2024-08-09",
       "s": 7,
       "tier": "radar",
@@ -5748,7 +5769,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/sloneczni-chlopcy-s26483",
+      "u": "https://www.ochteatr.com.pl/event-data/4169/sloneczni-chlopcy-2021-09-10",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985898",
       "s": 7,
       "tier": "radar",
@@ -5856,8 +5877,8 @@
       "c": "theatre",
       "v": "Nowy Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/piesni-piekarzy-polskich-s30603",
-      "tk": "https://nowyteatr.org/pl/kalendarz/piesni-piekarzy-polskich",
+      "u": "https://nowyteatr.org/pl/kalendarz/piesni-piekarzy-polskich",
+      "tk": "https://bilety.nowyteatr.org/nienumerowane.html?id=3153&idt=769790cdd4ca7d70d6f8fc6b40823641",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -5874,7 +5895,8 @@
         ],
         [
           "2027-01-21",
-          "20:30"
+          "20:30",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3153&idt=769790cdd4ca7d70d6f8fc6b40823641"
         ],
         [
           "2027-01-23",
@@ -5905,7 +5927,7 @@
       "c": "opera",
       "v": "Teatr Wielki – Opera Narodowa",
       "p": "",
-      "u": "https://e-teatr.pl/rigoletto-arch-s24472",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/",
       "tk": "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-21_19-00/",
       "s": 8,
       "tier": "worth_it",
@@ -5919,23 +5941,28 @@
       "perf": [
         [
           "2027-01-21",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-21_19-00/"
         ],
         [
           "2027-01-23",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-23_19-00/"
         ],
         [
           "2027-01-26",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-26_19-00/"
         ],
         [
           "2027-01-28",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-28_19-00/"
         ],
         [
           "2027-01-31",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-31_18-00/"
         ]
       ],
       "run": null,
@@ -6382,7 +6409,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/aleja-zasluzonych-s25010",
+      "u": "https://www.teatrpolonia.pl/event-data/4063/aleja-zasluzonych-2020-09-18",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/991053",
       "s": 7,
       "tier": "radar",
@@ -6451,7 +6478,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/ferdydurke-s29658",
+      "u": "https://www.ochteatr.com.pl/event-data/4848/ferdydurke-2024-10-24",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/985901",
       "s": 7,
       "tier": "radar",
@@ -6590,7 +6617,7 @@
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
-      "u": "https://e-teatr.pl/il-ritorno-d-ulisse-in-patria-s31657",
+      "u": "https://operakrolewska.pl/repetoire/il-ritorno-dulisse-in-patria-claudio-monteverdi-23012027/",
       "tk": "https://operakrolewska.pl/repetoire/il-ritorno-dulisse-in-patria-claudio-monteverdi-23012027/",
       "s": 8,
       "tier": "worth_it",
@@ -6929,7 +6956,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/Zycie-pani-pomsel-s27175",
+      "u": "https://www.teatrpolonia.pl/event-data/4314/niemieckie-zycie-2022-05-31",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1016304",
       "s": 7,
       "tier": "radar",
@@ -7594,7 +7621,7 @@
       "c": "theatre",
       "v": "Och-Teatr",
       "p": "",
-      "u": "https://e-teatr.pl/oskarzony-s31826",
+      "u": "https://www.ochteatr.com.pl/event-data/5131/oskarzony",
       "tk": "https://www.ochteatr.com.pl/event-data/5131/oskarzony",
       "s": 7,
       "tier": "radar",
@@ -7811,7 +7838,8 @@
       "perf": [
         [
           "2027-01-29",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/johannes-brahms-edward-elgar/termin/2027-01-29_19-00/"
         ]
       ],
       "run": null,
@@ -8358,7 +8386,7 @@
       "c": "theatre",
       "v": "Teatr Polonia",
       "p": "",
-      "u": "https://e-teatr.pl/glowa-w-piasek-s27910",
+      "u": "https://www.teatrpolonia.pl/event-data/4447/glowa-w-piasek-2023-02-09",
       "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/988436",
       "s": 7,
       "tier": "radar",
@@ -8781,39 +8809,48 @@
       "perf": [
         [
           "2027-02-04",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-04_19-00/"
         ],
         [
           "2027-02-05",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-05_19-00/"
         ],
         [
           "2027-02-06",
-          "12:00"
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-06_12-00/"
         ],
         [
           "2027-02-06",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-06_19-00/"
         ],
         [
           "2027-02-07",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-07_18-00/"
         ],
         [
           "2027-02-13",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-13_19-00/"
         ],
         [
           "2027-02-16",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-16_19-00/"
         ],
         [
           "2027-02-18",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-18_19-00/"
         ],
         [
           "2027-02-20",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-20_19-00/"
         ]
       ],
       "run": null,
@@ -8883,7 +8920,8 @@
       "perf": [
         [
           "2027-02-05",
-          "19:00"
+          "19:00",
+          "https://bilety.nowyteatr.org/nienumerowane.html?id=3173&idt=db426311a15976f508d2f90a18a03565"
         ]
       ],
       "run": null,
@@ -8912,11 +8950,13 @@
       "perf": [
         [
           "2027-02-05",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/wolo-bosko/termin/2027-02-05_18-00/"
         ],
         [
           "2027-02-07",
-          "17:00"
+          "17:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/wolo-bosko/termin/2027-02-07_17-00/"
         ]
       ],
       "run": null,
@@ -9163,7 +9203,8 @@
       "perf": [
         [
           "2027-02-08",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/sinfonia-varsovia-koncert-urodzinowy/termin/2027-02-08_19-00/"
         ]
       ],
       "run": null,
@@ -9221,7 +9262,8 @@
       "perf": [
         [
           "2027-02-10",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/jedwab-i-ciern/termin/2027-02-10_19-00/"
         ]
       ],
       "run": null,
@@ -9279,19 +9321,23 @@
       "perf": [
         [
           "2027-02-12",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-02-12_19-00/"
         ],
         [
           "2027-02-19",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-02-19_19-00/"
         ],
         [
           "2027-02-21",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-02-21_18-00/"
         ],
         [
           "2027-03-11",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-03-11_19-00/"
         ]
       ],
       "run": null,
@@ -9620,27 +9666,33 @@
       "perf": [
         [
           "2027-02-14",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-02-14_18-00/"
         ],
         [
           "2027-02-17",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-02-17_19-00/"
         ],
         [
           "2027-03-12",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-12_19-00/"
         ],
         [
           "2027-03-14",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-14_18-00/"
         ],
         [
           "2027-03-21",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-21_18-00/"
         ],
         [
           "2027-03-30",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-30_19-00/"
         ]
       ],
       "run": null,
@@ -9878,19 +9930,23 @@
       "perf": [
         [
           "2027-02-19",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/kreacje-19/termin/2027-02-19_18-00/"
         ],
         [
           "2027-02-21",
-          "12:00"
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/kreacje-19/termin/2027-02-21_12-00/"
         ],
         [
           "2027-02-21",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/kreacje-19/termin/2027-02-21_19-00/"
         ],
         [
           "2027-02-23",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/kreacje-19/termin/2027-02-23_19-00/"
         ]
       ],
       "run": null,
@@ -10167,19 +10223,23 @@
       "perf": [
         [
           "2027-02-25",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-02-25_19-00/"
         ],
         [
           "2027-03-04",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-04_19-00/"
         ],
         [
           "2027-03-05",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-05_19-00/"
         ],
         [
           "2027-03-07",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-07_18-00/"
         ]
       ],
       "run": null,
@@ -10208,7 +10268,8 @@
       "perf": [
         [
           "2027-02-26",
-          "18:00"
+          "18:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3170&idt=da0893d52546baa1d62080b45d851482"
         ]
       ],
       "run": null,
@@ -10266,31 +10327,38 @@
       "perf": [
         [
           "2027-02-27",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-02-27_19-00/"
         ],
         [
           "2027-02-28",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-02-28_18-00/"
         ],
         [
           "2027-03-02",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-02_19-00/"
         ],
         [
           "2027-03-03",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-03_19-00/"
         ],
         [
           "2027-03-06",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-06_19-00/"
         ],
         [
           "2027-03-09",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-09_19-00/"
         ],
         [
           "2027-03-10",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-10_19-00/"
         ]
       ],
       "run": null,
@@ -10435,19 +10503,23 @@
       "perf": [
         [
           "2027-03-02",
-          "14:00"
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-03-02_14-00/"
         ],
         [
           "2027-03-03",
-          "14:00"
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-03-03_14-00/"
         ],
         [
           "2027-03-04",
-          "14:00"
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-03-04_14-00/"
         ],
         [
           "2027-03-05",
-          "14:00"
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-03-05_14-00/"
         ]
       ],
       "run": null,
@@ -10505,15 +10577,18 @@
       "perf": [
         [
           "2027-03-04",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-04_19-00/"
         ],
         [
           "2027-03-05",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-05_19-00/"
         ],
         [
           "2027-03-07",
-          "18:00"
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-07_18-00/"
         ]
       ],
       "run": null,
@@ -10571,11 +10646,13 @@
       "perf": [
         [
           "2027-03-06",
-          "12:00"
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/butterfly-w-krainie-cieni/termin/2027-03-06_12-00/"
         ],
         [
           "2027-03-07",
-          "12:00"
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/butterfly-w-krainie-cieni/termin/2027-03-07_12-00/"
         ]
       ],
       "run": null,
@@ -10813,7 +10890,8 @@
       "perf": [
         [
           "2027-03-13",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/jakub-jozef-orlinski-wielkie-glosy/termin/2027-03-13_19-00/"
         ]
       ],
       "run": null,
@@ -11209,19 +11287,23 @@
       "perf": [
         [
           "2027-03-18",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-18_19-00/"
         ],
         [
           "2027-03-19",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-19_19-00/"
         ],
         [
           "2027-03-20",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-20_19-00/"
         ],
         [
           "2027-03-21",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-21_19-00/"
         ]
       ],
       "run": null,
@@ -11250,15 +11332,18 @@
       "perf": [
         [
           "2027-03-19",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-19_19-00/"
         ],
         [
           "2027-03-20",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-20_19-00/"
         ],
         [
           "2027-03-21",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-21_19-00/"
         ]
       ],
       "run": null,
@@ -11372,11 +11457,13 @@
       "perf": [
         [
           "2027-03-25",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-25_19-00/"
         ],
         [
           "2027-03-31",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-31_19-00/"
         ]
       ],
       "run": null,
@@ -11407,7 +11494,8 @@
       "perf": [
         [
           "2027-03-26",
-          "19:00"
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/giuseppe-verdi/termin/2027-03-26_19-00/"
         ]
       ],
       "run": null,
