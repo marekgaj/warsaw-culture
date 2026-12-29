@@ -15,6 +15,7 @@
   --gold:#8f6a00; --gold-bg:#f4e7bd; --gold-ink:#4f3a00;
   --soon:#9a4d00; --soon-bg:rgba(217,119,6,.12); --soon-ink:#8a4300;
   --new:#0b6bcb; --new-bg:rgba(11,107,203,.11); --new-ink:#0b4f94;
+  --save:#be123c; --save-bg:rgba(190,18,60,.1);
   --theatre:#b92c44; --opera:#7b3fb8; --ballet:#b83a76; --dance:#a8520f; --concert:#1f66c1;
   --exhibition:#17794e; --opening:#0e7780; --music:#3d5a99; --club:#6d28d9;
   --display:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
@@ -29,6 +30,7 @@
   --gold:#e9c46a; --gold-bg:rgba(233,196,106,.17); --gold-ink:#f0d48a;
   --soon:#f59e0b; --soon-bg:rgba(245,158,11,.18); --soon-ink:#fcd34d;
   --new:#6ba8f2; --new-bg:rgba(107,168,242,.16); --new-ink:#a9cffb;
+  --save:#fb7185; --save-bg:rgba(251,113,133,.16);
   --theatre:#e8677b; --opera:#a577e0; --ballet:#e57aab; --dance:#f09a55; --concert:#6ba8f2;
   --exhibition:#3fb883; --opening:#3fbcc6; --music:#9db4ee; --club:#a78bfa;
 }}
@@ -40,12 +42,14 @@
   --gold:#e9c46a; --gold-bg:rgba(233,196,106,.17); --gold-ink:#f0d48a;
   --soon:#f59e0b; --soon-bg:rgba(245,158,11,.18); --soon-ink:#fcd34d;
   --new:#6ba8f2; --new-bg:rgba(107,168,242,.16); --new-ink:#a9cffb;
+  --save:#fb7185; --save-bg:rgba(251,113,133,.16);
   --theatre:#e8677b; --opera:#a577e0; --ballet:#e57aab; --dance:#f09a55; --concert:#6ba8f2;
   --exhibition:#3fb883; --opening:#3fbcc6; --music:#9db4ee; --club:#a78bfa;
 }
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;padding:0;background:var(--page);color:var(--ink);font:15px/1.45 var(--body)}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:var(--gutter);padding-block:26px 64px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:var(--gutter);padding-block:24px 64px}
 button,select,input{font:inherit;color:inherit}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -56,38 +60,50 @@ a:hover{text-decoration:underline}
 .c-music{--c:var(--music)}.c-club{--c:var(--club)}
 
 /* masthead */
-.hdr{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;padding-bottom:12px;border-bottom:3px solid var(--ink);position:relative}
+.hdr{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;padding-bottom:11px;border-bottom:3px solid var(--ink);position:relative}
 .hdr::after{content:"";position:absolute;left:0;right:0;bottom:-6px;border-bottom:1px solid var(--ink)}
-h1{font-family:var(--display);font-weight:700;font-size:36px;line-height:1.05;margin:0;letter-spacing:-.012em}
-.stamp{color:var(--muted);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
-.hdr-right{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hdr-title{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;min-width:0}
+h1{font-family:var(--display);font-weight:700;font-size:34px;line-height:1.05;margin:0;letter-spacing:-.012em}
+.stamp{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.hdr-right{margin-left:auto;display:flex;gap:6px;align-items:center;flex-shrink:0}
 .iconbtn{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
 .iconbtn:hover{background:var(--wash)}
-.subhead{margin:14px 0 0;color:var(--ink2);font-size:14.5px;max-width:74ch}
+.subhead{margin:12px 0 0;color:var(--ink2);font-size:14px;max-width:74ch}
 
 /* filters */
-.bar{margin:12px 0 0;padding:14px 0;border-top:1px solid var(--grid);border-bottom:1px solid var(--grid);display:grid;gap:10px}
-.fgrp{display:grid;grid-template-columns:86px minmax(0,1fr);gap:6px 10px;align-items:center}
-.flab{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.types{display:flex;flex-wrap:wrap;gap:6px}
-.types button,.tbtn{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink2);font-size:13.5px;font-weight:600;white-space:nowrap;cursor:pointer}
-.types button:hover,.tbtn:hover{background:var(--wash)}
+.bar{margin:12px 0 0;padding:12px 0;border-top:1px solid var(--grid);border-bottom:1px solid var(--grid);display:grid;gap:9px}
+.bar-primary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.types{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.types button,.tbtn,.fmore-btn{height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+@media (hover: hover){
+  .types button:hover,.tbtn:hover,.fmore-btn:hover{background:var(--wash)}
+  summary.sum:hover{background:var(--wash)}
+}
 .types button[aria-pressed="true"],.tbtn[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--page)}
-.tier-pills button[data-q="must_see"][aria-pressed="true"]{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
-.row.is-must{border-left:3px solid var(--gold);padding-left:10px;margin-left:-10px}
-.lead .row.is-must{margin-left:-14px;padding-left:14px}
-.flag.must{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
-.flag.soon{border-color:var(--soon);background:var(--soon-bg);color:var(--soon-ink)}
-.flag.urg{border-color:var(--accent);color:var(--accent)}
-.qcnt{opacity:.72;font-weight:500;margin-left:3px;font-variant-numeric:tabular-nums}
-.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.search-in,.venue-sel{height:36px;line-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink);font-size:13.5px}
-.search-in{min-width:210px;flex:1 1 210px;max-width:340px}
-.venue-sel{max-width:260px;cursor:pointer}
-.clear-btn{border:0;background:none;color:var(--link);font-size:13px;font-weight:600;cursor:pointer;padding:4px 6px}
-.summary-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:13px;color:var(--muted)}
+.tier-pills{display:inline-flex;gap:0;border:1px solid var(--hairline);border-radius:999px;padding:2px;background:var(--surface);flex-wrap:nowrap}
+.tier-pills button{height:30px;padding:0 11px;border:0;background:transparent;border-radius:999px;font-size:13px;font-weight:600;color:var(--ink2);white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:3px}
+.tier-pills button[aria-pressed="true"]{background:var(--ink);color:var(--page)}
+.tier-pills button[data-q="must_see"][aria-pressed="true"]{background:var(--gold-bg);color:var(--gold-ink)}
+.tbtn.saved-pill[aria-pressed="true"]{border-color:var(--save);background:var(--save-bg);color:var(--save)}
+.qcnt{opacity:.72;font-weight:500;font-variant-numeric:tabular-nums}
+.fmore-btn{display:none;margin-left:auto}
+.fmore-btn.active{border-color:var(--ink);color:var(--ink)}
 
-h2{font-family:var(--display);font-style:italic;font-weight:500;font-size:24px;line-height:1.15;margin:34px 0 4px}
+.bar-secondary{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding-top:8px;border-top:1px dashed var(--grid)}
+.when-pills{display:inline-flex;gap:6px;flex-wrap:wrap;align-items:center}
+.search-in,.venue-sel{height:34px;line-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink);font-size:13px}
+.search-in{min-width:190px;flex:1 1 190px;max-width:290px}
+.venue-sel{max-width:230px;cursor:pointer}
+.clear-btn{border:0;background:none;color:var(--link);font-size:13px;font-weight:600;cursor:pointer;padding:4px 6px}
+
+/* summary + section jump nav */
+.meta-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px;color:var(--muted)}
+.jump-nav{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.jump-nav a{font-size:12.5px;font-weight:600;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.jump-nav a:hover{color:var(--link);text-decoration:underline}
+.jump-sep{color:var(--grid);user-select:none}
+
+h2{font-family:var(--display);font-style:italic;font-weight:500;font-size:24px;line-height:1.15;margin:30px 0 4px;scroll-margin-top:14px}
 h2 .star{font-style:normal;font-size:.8em}
 .note{color:var(--muted);font-size:13.5px;margin:0 0 10px}
 .lnk{border:0;background:none;padding:0;color:var(--link);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
@@ -95,49 +111,57 @@ h2 .star{font-style:normal;font-size:.8em}
 
 /* rows */
 .list{border-top:1px solid var(--grid)}
-.row{display:block;border-bottom:1px solid var(--grid)}
-.sum{display:grid;grid-template-columns:var(--wcol) minmax(0,1fr);gap:0 var(--cgap);align-items:start;padding:12px 4px 12px 2px;list-style:none;cursor:pointer}
+.row{display:block;border-bottom:1px solid var(--grid);position:relative}
+.row.is-must{border-left:3px solid var(--gold);padding-left:10px}
+.row.is-so{opacity:.72}
+.sum{display:grid;grid-template-columns:var(--wcol) minmax(0,1fr) 34px;gap:0 var(--cgap);align-items:start;padding:12px 4px 12px 2px;list-style:none;cursor:pointer}
 .sum::-webkit-details-marker{display:none}
-summary.sum:hover{background:var(--wash)}
 article.row .sum{cursor:default}
-.mored{display:inline-flex;align-items:center;gap:7px;margin-top:7px;font-size:13.5px;font-weight:600;color:var(--link)}
-.mored::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+.savebtn{width:32px;height:32px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:17px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;margin-top:-2px}
+@media (hover: hover){ .savebtn:hover{background:var(--wash);color:var(--save)} }
+.savebtn[aria-pressed="true"]{color:var(--save);background:var(--save-bg)}
+.mored{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:600;color:var(--link)}
+.mored::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px}
 details.row[open] > .sum .mored{display:none}
-.when{display:flex;flex-direction:column;line-height:1.22;font-variant-numeric:tabular-nums;padding-top:1px}
-.when b{font-size:14.5px;font-weight:700}
+.when{display:flex;flex-direction:column;line-height:1.22;font-variant-numeric:tabular-nums;padding-top:1px;min-width:0}
+.when b{font-size:14px;font-weight:700}
 .when b.now{color:var(--accent)}
-.when span{font-size:13.5px;color:var(--ink2);font-weight:600}
-.when i{font-style:normal;font-size:13px;color:var(--muted)}
+.when span{font-size:13px;color:var(--ink2);font-weight:600}
+.when i{font-style:normal;font-size:12.5px;color:var(--muted)}
 .main{display:block;min-width:0;max-width:70ch}
-.lbls{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin-bottom:3px}
+.lbls{display:flex;flex-wrap:wrap;gap:3px 7px;align-items:center;margin-bottom:3px}
 .kind{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
-.lang{font-size:12.5px;color:var(--ink2)}
+.lang{font-size:12px;color:var(--ink2)}
 .lang.ok{color:var(--ok);font-weight:600}
 .score-pill{font-size:11px;font-weight:700;padding:0 6px;border-radius:999px;background:var(--gold-bg);color:var(--gold-ink)}
 .flag{border:1px solid var(--crit);color:var(--crit);border-radius:999px;padding:0 7px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
-.flag.so{border-color:var(--ink2);color:var(--ink2)}
+.flag.so{border-color:var(--crit);color:var(--crit);background:transparent}
+.flag.must{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
+.flag.soon{border-color:var(--soon);background:var(--soon-bg);color:var(--soon-ink)}
+.flag.urg{border-color:var(--accent);color:var(--accent)}
 .flag.new{border-color:var(--new);background:var(--new-bg);color:var(--new-ink)}
 .ttl{display:block;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.22;text-wrap:balance}
-.meta{display:block;color:var(--ink2);font-size:14px;margin-top:3px}
+.meta{display:block;color:var(--ink2);font-size:13.5px;margin-top:3px}
 .meta b{color:var(--ink);font-weight:600;display:inline-block}
-.what{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;line-height:1.42;margin-top:4px}
+.what{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.42;margin-top:4px}
 details.row[open] .what,article.row .what{display:block;overflow:visible}
-.more{padding:0 22px 16px calc(var(--wcol) + var(--cgap) + 2px);max-width:calc(70ch + var(--wcol) + var(--cgap) + 24px)}
-.why{display:block;font-size:14.5px;line-height:1.42;color:var(--ink2);font-style:italic}
-.dts{display:block;color:var(--ink2);font-size:13.5px;margin-top:7px;font-variant-numeric:tabular-nums}
+.more{padding:0 16px 15px calc(var(--wcol) + var(--cgap) + 2px);max-width:calc(70ch + var(--wcol) + var(--cgap) + 24px)}
+.why{display:block;font-size:14px;line-height:1.42;color:var(--ink2);font-style:italic}
+.dts{display:block;color:var(--ink2);font-size:13px;margin-top:7px;font-variant-numeric:tabular-nums}
 .dts b{color:var(--ink);font-weight:600}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.links a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--hairline);border-radius:999px;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--surface)}
+.links{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.links a{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border:1px solid var(--hairline);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);background:var(--surface)}
 .links a:hover{background:var(--wash);text-decoration:none}
 .links a.pri{background:var(--ink);border-color:var(--ink);color:var(--page)}
 .links a.pri:hover{opacity:.86}
 
 /* boxed highlights */
-.lead{background:var(--surface);border:1px solid var(--hairline);border-radius:14px;padding:2px 14px 4px;margin-top:4px}
+.lead{background:var(--surface);border:1px solid var(--hairline);border-radius:14px;padding:2px 14px 4px;margin-top:4px;overflow:hidden}
 .lead.drops{border-color:var(--new);background:linear-gradient(180deg,var(--new-bg) 0%,var(--surface) 44px)}
 .lead .list{border-top:0}
 .lead .row:last-child{border-bottom:0}
-.morebtn{margin:6px 0 8px;width:100%;min-height:42px;border:1px dashed var(--hairline);background:transparent;border-radius:9px;color:var(--ink2);font-size:14px;font-weight:600;cursor:pointer}
+.lead .row.is-must{margin-left:0;padding-left:10px}
+.morebtn{margin:6px 0 8px;width:100%;min-height:40px;border:1px dashed var(--hairline);background:transparent;border-radius:9px;color:var(--ink2);font-size:13.5px;font-weight:600;cursor:pointer}
 .morebtn:hover{background:var(--wash)}
 
 /* calendar */
@@ -148,7 +172,7 @@ details.row[open] .what,article.row .what{display:block;overflow:visible}
 .mlabel:first-child{padding-top:0}
 .day{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:74px;min-width:0;margin:0;border:0;border-top:1px solid var(--grid);padding:4px 4px 6px;font-size:12px;text-align:left;background:none;border-radius:0}
 .day[data-day]{cursor:pointer}
-.day[data-day]:hover{background:var(--wash)}
+@media (hover: hover){ .day[data-day]:hover{background:var(--wash)} }
 .day .n{color:var(--muted);font-size:12px;margin-bottom:3px;font-variant-numeric:tabular-nums}
 .day[data-day] .n{color:var(--ink2)}
 .day.today .n b{background:var(--ink);color:var(--page);border-radius:4px;padding:0 5px}
@@ -158,10 +182,10 @@ details.row[open] .what,article.row .what{display:block;overflow:visible}
 .ccount{display:none}
 
 /* weeks */
-.wk{margin-top:22px}
+.wk{margin-top:20px}
 .wk h3{font-size:16px;font-weight:700;margin:0 0 8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .wk h3 span{font-size:13.5px;color:var(--muted);font-weight:400}
-details.fold{margin-top:8px;border:1px solid var(--hairline);border-radius:12px;background:var(--surface)}
+details.fold{margin-top:8px;border:1px solid var(--hairline);border-radius:12px;background:var(--surface);overflow:hidden}
 details.fold > summary{list-style:none;cursor:pointer;padding:12px 42px 12px 14px;position:relative}
 details.fold > summary::-webkit-details-marker{display:none}
 details.fold > summary::after{content:"";position:absolute;right:18px;top:18px;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
@@ -170,90 +194,121 @@ details.fold > summary b{display:block;font-size:15px}
 details.fold > summary span{display:block;color:var(--ink2);font-size:13.5px;margin-top:1px}
 details.fold .inner{padding:0 12px 2px}
 details.fold .inner .row:last-child{border-bottom:0}
-.later-note{margin:28px 0 0;color:var(--muted);font-size:13.5px}
+.later-note{margin:24px 0 0;color:var(--muted);font-size:13.5px}
 .empty{color:var(--muted);font-size:14.5px;font-style:italic;margin-top:20px}
 
 /* day dialog */
-dialog{border:1px solid var(--hairline);padding:0;background:var(--page);color:var(--ink);border-radius:14px;width:min(740px,calc(100% - 24px));max-width:none;max-height:86vh;overflow-y:auto;box-shadow:0 18px 60px rgba(0,0,0,.42)}
-dialog::backdrop{background:rgba(0,0,0,.5)}
-.dhead{position:sticky;top:0;z-index:1;background:var(--page);padding:12px 8px 10px 16px;border-bottom:1px solid var(--grid);display:flex;align-items:baseline;gap:12px}
+dialog{border:1px solid var(--hairline);padding:0;background:var(--page);color:var(--ink);border-radius:14px;width:min(740px,calc(100% - 24px));max-width:none;max-height:86vh;overflow-y:auto;box-shadow:0 22px 64px rgba(0,0,0,.55)}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.dhead{position:sticky;top:0;z-index:2;background:var(--page);padding:12px 8px 10px 16px;border-bottom:1px solid var(--grid);display:flex;align-items:baseline;gap:12px}
 .dhead h3{margin:0;font-family:var(--display);font-weight:600;font-size:21px}
 .dhead .dsub{color:var(--muted);font-size:13.5px}
 .dclose{align-self:center;margin-left:auto;border:0;background:transparent;color:var(--ink2);font-size:26px;line-height:1;cursor:pointer;border-radius:8px;min-width:44px;min-height:44px}
 .dclose:hover{background:var(--wash);color:var(--ink)}
-.dbody{padding:0 14px 8px}
+.dbody{padding:0 14px 10px}
 .dbody .list{border-top:0}
 .dbody .row:last-child{border-bottom:0}
 .dsec{padding:16px 2px 6px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;border-bottom:1px solid var(--grid)}
 
-footer{margin-top:42px;color:var(--muted);font-size:13.5px;display:grid;gap:10px;border-top:1px solid var(--grid);padding-top:16px;max-width:74ch}
-footer .fr{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.pbtn{border:1px solid var(--hairline);background:var(--surface);border-radius:8px;min-height:38px;padding:0 13px;font-size:13.5px;font-weight:600;cursor:pointer;color:var(--ink2)}
+footer{margin-top:40px;color:var(--muted);font-size:13.5px;display:grid;gap:10px;border-top:1px solid var(--grid);padding-top:16px;max-width:74ch}
+footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
+.pbtn{border:1px solid var(--hairline);background:var(--surface);border-radius:8px;min-height:38px;padding:0 13px;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink2)}
 .pbtn:hover{background:var(--wash)}
 #pollOut{width:100%;min-height:110px;font:12.5px/1.5 ui-monospace,Menlo,monospace;background:var(--surface);color:var(--ink);border:1px solid var(--hairline);border-radius:8px;padding:10px}
 
 @media (max-width:640px){
-  :root{--gutter:16px;--wcol:60px;--cgap:10px}
-  .wrap{padding-block:16px 60px}
-  h1{font-size:29px}
-  .hdr-right{margin-left:0}
-  .fgrp{grid-template-columns:minmax(0,1fr)}
-  h2{font-size:22px;margin-top:28px}
-  .ttl{font-size:18px}
-  .more{padding-right:6px}
+  :root{--gutter:14px;--wcol:58px;--cgap:8px}
+  .wrap{padding-block:14px 56px}
+  .hdr{gap:6px 10px;padding-bottom:9px}
+  h1{font-size:24px}
+  .stamp{font-size:10.5px}
+  .iconbtn{min-height:30px;padding:0 9px;font-size:12px}
+  .subhead{display:none}
+  .bar{margin:10px 0 0;padding:10px 0;gap:8px}
+  .bar-primary{gap:7px;flex-wrap:nowrap;align-items:center}
+  .tier-pills{flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tier-pills::-webkit-scrollbar{display:none}
+  .tier-pills button{padding:0 9px;font-size:12px;height:28px;flex:0 0 auto}
+  .fmore-btn{display:inline-flex;flex:0 0 auto;height:32px;padding:0 10px;font-size:12px}
+  .cat-rail{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;margin-inline:-2px;padding-inline:2px}
+  .cat-rail::-webkit-scrollbar{display:none}
+  .cat-rail button{flex:0 0 auto;height:32px;padding:0 10px;font-size:12.5px}
+  .bar-secondary{display:none}
+  .bar.filters-open .bar-secondary{display:flex}
+  .search-in,.venue-sel{max-width:none;width:100%;flex:1 1 100%}
+  .meta-row{margin-top:8px;font-size:12px;gap:4px 10px}
+  h2{font-size:21px;margin-top:22px}
+  .ttl{font-size:17px}
+  .sum{grid-template-columns:var(--wcol) minmax(0,1fr) 30px;padding:10px 2px}
+  .when b{font-size:13px}
+  .when span{font-size:12px}
+  .when i{font-size:11.5px}
+  .savebtn{width:28px;height:28px;font-size:15px}
+  .more{padding:0 6px 13px 4px;max-width:none}
+  .row.is-must{padding-left:8px}
   .lead{padding-inline:10px}
-  .search-in,.venue-sel{max-width:none;width:100%}
-  .cal{padding:10px 8px}
-  .dow div{font-size:10.5px;padding:0 2px 4px;text-align:center}
+  .lead .row.is-must{padding-left:8px;margin-left:0}
+  .cal{padding:10px 6px}
+  .dow div{font-size:10px;padding:0 2px 4px;text-align:center}
   .mlabel{padding-inline:6px}
-  .day{min-height:50px;padding:5px 2px;text-align:center;align-items:center}
-  .day .n{margin-bottom:4px;font-size:13px}
+  .day{min-height:48px;padding:5px 2px;text-align:center;align-items:center}
+  .day .n{margin-bottom:4px;font-size:12.5px}
   .day.today .n b{border-radius:999px;padding:0 6px}
   .chip,.cmore{display:none}
   .ccount{display:inline-block;min-width:22px;padding:1px 6px;border-radius:999px;background:var(--wash);color:var(--ink2);font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
   .ccount.top{background:var(--gold-bg);color:var(--gold-ink)}
-  dialog{max-height:92vh;width:calc(100% - 16px)}
+  dialog{max-height:92vh;width:calc(100% - 14px)}
   .dbody{padding-inline:10px}
 }
-@media (prefers-reduced-motion:reduce){ details.fold > summary::after{transition:none} }
+@media (prefers-reduced-motion:reduce){ details.fold > summary::after{transition:none} html{scroll-behavior:auto} }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="hdr">
-    <h1>Warsaw Culture Radar</h1>
-    <span class="stamp" id="stamp">Loading…</span>
+  <header class="hdr" id="top">
+    <div class="hdr-title">
+      <h1>Warsaw Culture Radar</h1>
+      <span class="stamp" id="stamp">Loading…</span>
+    </div>
     <div class="hdr-right">
-      <button class="iconbtn" id="shareBtn" type="button">Share view</button>
+      <button class="iconbtn" id="shareBtn" type="button">Share</button>
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle color theme">Theme</button>
     </div>
   </header>
-  <p class="subhead">Theatre, opera, ballet, classical concerts, jazz, electronic nights, and exhibitions across Warsaw — refreshed twice daily to catch new ticket drops early.</p>
+  <p class="subhead">Theatre, opera, ballet, concerts, jazz, electronic nights, and exhibitions across Warsaw — refreshed twice daily to catch early ticket drops.</p>
 
-  <section class="bar" aria-label="Filters">
-    <div class="fgrp"><span class="flab" id="fl0">Curation</span><nav class="types tier-pills" id="qtiers" aria-labelledby="fl0"></nav></div>
-    <div class="fgrp"><span class="flab" id="fl1">Show</span><nav class="types" id="types" aria-labelledby="fl1"></nav></div>
-    <div class="fgrp"><span class="flab" id="fl2">Language</span><nav class="types" id="langs" aria-labelledby="fl2"></nav></div>
-    <div class="fgrp">
-      <span class="flab">Refine</span>
-      <div class="controls">
-        <button class="tbtn" type="button" id="togNew" aria-pressed="false">✨ New drops</button>
-        <button class="tbtn" type="button" id="togAvail" aria-pressed="false">🎟️ Available only</button>
-        <select class="venue-sel" id="venueSel" aria-label="Filter by venue"><option value="">All venues</option></select>
-        <input class="search-in" id="searchIn" type="search" placeholder="Search title, venue, artist…" aria-label="Search events">
-        <button class="clear-btn" id="clearBtn" type="button" hidden>Reset</button>
-      </div>
+  <section class="bar" id="filterBar" aria-label="Filters">
+    <div class="bar-primary">
+      <nav class="tier-pills" id="qtiers" aria-label="Curation level"></nav>
+      <button class="fmore-btn" id="fmoreBtn" type="button" aria-expanded="false" aria-controls="barSecondary">Filters ▾</button>
+    </div>
+    <nav class="types cat-rail" id="types" aria-label="Category"></nav>
+    <div class="bar-secondary" id="barSecondary">
+      <div class="when-pills" id="whenPills" aria-label="Time window"></div>
+      <nav class="types" id="langs" aria-label="Language"></nav>
+      <button class="tbtn" type="button" id="togNew" aria-pressed="false">✨ New</button>
+      <button class="tbtn" type="button" id="togAvail" aria-pressed="false">🎟️ Available</button>
+      <button class="tbtn saved-pill" type="button" id="togSaved" aria-pressed="false" hidden>♥ Saved (0)</button>
+      <select class="venue-sel" id="venueSel" aria-label="Filter by venue"><option value="">All venues</option></select>
+      <input class="search-in" id="searchIn" type="search" placeholder="Search title, venue, artist…" aria-label="Search events">
+      <button class="clear-btn" id="clearBtn" type="button" hidden>Reset</button>
     </div>
   </section>
-  <div class="summary-bar" id="summaryBar"></div>
+
+  <div class="meta-row">
+    <div id="summaryBar"></div>
+    <nav class="jump-nav" id="jumpNav" aria-label="Jump to section"></nav>
+  </div>
 
   <main id="main"><p class="empty">Loading the programme…</p></main>
 
   <footer>
-    <div id="footMeta">Curated twice daily directly from Warsaw theatres, opera houses, concert halls, clubs, and museums. <span class="star">★</span> marks 9–10/10 highlights. Times and availability come from venue pages and can change — sold out means sold out at last check, so returns may still appear.</div>
+    <div id="footMeta">Curated twice daily directly from Warsaw theatres, opera houses, concert halls, clubs, and museums. <span class="star">★</span> marks 9–10/10 must-see highlights. Sold out means sold out at last check — returns may still appear.</div>
     <div class="fr">
       <button class="pbtn" id="pollBtn" type="button">Copy next two weeks as a WhatsApp poll</button>
+      <button class="pbtn" id="savedPollBtn" type="button" hidden>Copy saved shortlist for WhatsApp</button>
       <span id="pollMsg" role="status"></span>
+      <a href="#top" style="margin-left:auto;font-size:13px;font-weight:600">↑ Back to top</a>
     </div>
     <textarea id="pollOut" hidden readonly aria-label="Poll options"></textarea>
   </footer>
@@ -277,24 +332,28 @@ const TYPES=[
 const KIND={theatre:"Theatre",opera:"Opera",ballet:"Ballet",dance:"Dance",concert:"Concert",music:"Jazz & Live",club:"Club",exhibition:"Exhibition",opening:"Opening"};
 const LANG={
   pl:["In Polish","pl"],
-  "pl-sub":["Polish subtitles only","pl"],
-  "en-sub":["English subtitles","en"],
-  "pl-en-sub":["Polish & English subtitles","en"],
-  en:["Sung in English","en"],
+  "pl-sub":["Polish subs","pl"],
+  "en-sub":["EN subs","en"],
+  "pl-en-sub":["PL & EN subs","en"],
+  en:["In English","en"],
   "en-spoken":["In English","en"],
   none:["No language needed","en"],
-  de:["Sung in German",""],
-  "pl-cap":["Polish subtitles",""],
+  de:["German",""],
+  "pl-cap":["Polish subs",""],
   "pl-film":["Polish film","pl"]
 };
-const LANGS=[["all","Any language"],["en","English-friendly"],["pl","In Polish"]];
-const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const LANGS=[["all","Any lang"],["en","EN-friendly"],["pl","Polish"]];
+const WHENS=[["all","All dates"],["weekend","This weekend"],["7d","Next 7 days"]];
+const QTIERS=[["must_see","🔥 Must-see"],["curated","⭐ Curated"],["all","All 7+"]];
+const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], DOW_SHORT=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTH=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const pad=n=>String(n).padStart(2,"0");
 const fmt=x=>x.getFullYear()+"-"+pad(x.getMonth()+1)+"-"+pad(x.getDate());
 const pd=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d);};
 const addD=(s,n)=>{const x=pd(s);x.setDate(x.getDate()+n);return fmt(x);};
 const T=fmt(new Date());
+const isMobile=()=>window.matchMedia("(max-width:640px)").matches;
 const dleft=s=>Math.round((pd(s)-pd(T))/864e5);
 const day=s=>{const x=pd(s);return DOW[x.getDay()]+" "+x.getDate()+" "+MON[x.getMonth()];};
 const dm=s=>{const x=pd(s);return x.getDate()+" "+MON[x.getMonth()];};
@@ -304,17 +363,20 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;"
 const vShort=v=>(v||"").split(" · ")[0].split(/,|\s[–—-]\s/)[0].replace(/\s+im\.\s.*$/,"").trim();
 const price=p=>{if(!p)return"";if(/\bfree\b/i.test(p)||/^0(?:\.0+)?\s*(?:usd|pln|zł|eur)?$/i.test(p.trim()))return"Free";return/\d/.test(p)?p:"";};
 const MON0=(()=>{const x=pd(T);x.setDate(x.getDate()-((x.getDay()+6)%7));return fmt(x);})();
+const WEEKEND_RANGE=(()=>{
+  const dow=pd(T).getDay(); // 0=Sun..6=Sat
+  if(dow===0) return [T,T];
+  if(dow===6) return [T,addD(T,1)];
+  if(dow===5) return [T,addD(T,2)];
+  return [addD(T,5-dow),addD(T,7-dow)];
+})();
+const NEXT7_END=addD(T,6);
 const CAL_OPEN_WEEKS=5, LEAD_N=6, TOP=9;
 
-let D=null, ALL=[], ORIG={};
-const QTIERS=[
-  ["must_see","🔥 Must-see"],
-  ["curated","⭐ Curated 8+"],
-  ["all","All 7+"]
-];
-const state={qtier:"curated",type:"all",lang:"all",onlyNew:false,onlyAvail:false,venue:"",q:"",calAll:false};
+let D=null, ALL=[], ORIG={}, SAVED=new Set();
+const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,venue:"",q:"",calAll:false};
 
-// Read initial theme
+// Theme
 (function initTheme(){
   try{
     const th=localStorage.getItem("wcr-theme");
@@ -329,7 +391,18 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
   try{ localStorage.setItem("wcr-theme",next); }catch(_){}
 });
 
-// Load filters from URL query params first, then localStorage
+// Saved shortlist
+(function loadSaved(){
+  try{
+    const raw=JSON.parse(localStorage.getItem("wcr-saved")||"[]");
+    if(Array.isArray(raw)) SAVED=new Set(raw);
+  }catch(_){}
+})();
+function persistSaved(){
+  try{ localStorage.setItem("wcr-saved",JSON.stringify([...SAVED])); }catch(_){}
+}
+
+// Filters from URL query params first, then localStorage
 (function readInitialFilters(){
   const p=new URLSearchParams(location.search);
   try{
@@ -342,6 +415,8 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
     state.lang=p.get("lang")||"all";
   }
   if(!QTIERS.some(([k])=>k===state.qtier)) state.qtier="curated";
+  const wh=p.get("when")||"all";
+  state.when=WHENS.some(([k])=>k===wh)?wh:"all";
   state.onlyNew=p.get("new")==="1";
   state.onlyAvail=p.get("avail")==="1";
   state.venue=p.get("v")||"";
@@ -353,6 +428,7 @@ function syncUrl(){
   if(state.qtier!=="curated") p.set("qtier",state.qtier);
   if(state.type!=="all") p.set("c",state.type);
   if(state.lang!=="all") p.set("lang",state.lang);
+  if(state.when!=="all") p.set("when",state.when);
   if(state.onlyNew) p.set("new","1");
   if(state.onlyAvail) p.set("avail","1");
   if(state.venue) p.set("v",state.venue);
@@ -366,13 +442,33 @@ const lgroup=p=>(LANG[p.lang]||["",""])[1];
 const isNewDrop=p=>Boolean(p.is_new||(p.new_dates&&p.new_dates.length));
 const isMustSee=p=>p.tier==="must_see"||p.s>=TOP;
 const tierMatch=p=>{
+  if(state.onlySaved) return true;
   if(state.qtier==="must_see") return isMustSee(p);
   if(state.qtier==="curated") return p.s>=8;
   return true;
 };
+const whenRange=()=>{
+  if(state.when==="weekend") return WEEKEND_RANGE;
+  if(state.when==="7d") return [T,NEXT7_END];
+  return null;
+};
+const perfInRange=p=>{
+  const wr=whenRange();
+  if(!wr) return p.perf;
+  if(p.run) return [];
+  return p.perf.filter(x=>x[0]>=wr[0]&&x[0]<=wr[1]);
+};
+const matchesWhen=p=>{
+  const wr=whenRange();
+  if(!wr) return true;
+  if(p.run){ return (p.run[0]||T)<=wr[1]&&p.run[1]>=wr[0]; }
+  return p.perf.some(x=>x[0]>=wr[0]&&x[0]<=wr[1]);
+};
 const baseMatch=p=>{
+  if(state.onlySaved&&!SAVED.has(p.k)) return false;
   if(!tierMatch(p)) return false;
   if(state.type!=="all"&&p.c!==state.type) return false;
+  if(!matchesWhen(p)) return false;
   if(state.onlyNew&&!isNewDrop(p)) return false;
   if(state.onlyAvail&&p.so) return false;
   if(state.venue&&p.v!==state.venue) return false;
@@ -386,7 +482,7 @@ const baseMatch=p=>{
 const ofType=()=>ALL.filter(baseMatch);
 const shown=()=>ofType().filter(p=>state.lang==="all"||lgroup(p)===state.lang);
 const openOn=(p,d)=>p.run&&(p.run[0]||T)<=d&&p.run[1]>=d;
-const star=p=>p.s>=TOP?`<span class="star" role="img" aria-label="Top pick">★</span> `:"";
+const star=p=>p.s>=TOP?`<span class="star" role="img" aria-label="Must-see">★</span> `:"";
 
 function calLink(p,d,tm){
   const ymd=d.replace(/-/g,""); let dates;
@@ -400,18 +496,40 @@ function when(p,d,tm,inDay){
     return `<span class="when"><b>${open?"Opens":"Open"}</b><span>${open?esc(dm(p.run[0])):"until "+esc(dmy(p.run[1]))}</span>${open?`<i>until ${esc(dmy(p.run[1]))}</i>`:""}</span>`;
   }
   if(inDay) return `<span class="when"><b>${tm?esc(tm):"Time"}</b>${tm?"":"<i>TBA</i>"}</span>`;
-  const n=dleft(d), top=n===0?"Today":n===1?"Tomorrow":DOW[pd(d).getDay()];
+  const n=dleft(d), top=n===0?"Today":n===1?(isMobile()?"Tmrw":"Tomorrow"):DOW_SHORT[pd(d).getDay()];
   return `<span class="when"><b${n<=0?' class="now"':""}>${top}</b><span>${esc(dm(d))}</span>${tm?`<i>${esc(tm)}</i>`:""}</span>`;
 }
 function row(p,d,tm,o){
   o=o||{};
   const pr=price(p.p);
-  let flag="";
-  if(p.run){ const left=dleft(p.run[1]); if(!(p.run[0]&&p.run[0]>T)&&left<=14) flag=left<=0?"last day":left===1?"closes tomorrow":"closes in "+left+" days"; }
-  else if(ORIG[p.k]>=3&&p.perf.length&&dleft(p.perf[p.perf.length-1][0])<=14) flag="last dates";
-  const newBadge=p.new_dates&&p.new_dates.length
-    ?`<span class="flag new">New dates</span>`
-    :(p.is_new&&!D._isBaseline?`<span class="flag new">New drop</span>`:"");
+  let closingFlag="";
+  if(p.run){ const left=dleft(p.run[1]); if(!(p.run[0]&&p.run[0]>T)&&left<=14) closingFlag=left<=0?"last day":left===1?"closes tomorrow":"closes in "+left+"d"; }
+  else if(ORIG[p.k]>=3&&p.perf.length&&dleft(p.perf[p.perf.length-1][0])<=14) closingFlag="last dates";
+
+  // Decluttered, non-contradictory badge hierarchy (max 2-3 high-signal pills!)
+  const lg=LANG[p.lang];
+  const must=isMustSee(p);
+  const pills=[`<span class="kind">${KIND[p.c]||""}</span>`];
+  if(must) pills.push(`<span class="flag must">🔥 Must-see · ${p.s}</span>`);
+  else if(p.s>=8) pills.push(`<span class="score-pill">${p.s}/10</span>`);
+  if(lg) pills.push(`<span class="lang${lg[1]==="en"?" ok":""}">${lg[0]}</span>`);
+
+  if(p.so){
+    pills.push(`<span class="flag so">Sold out</span>`);
+  }else if(p.tk_st==="coming_soon"){
+    pills.push(`<span class="flag soon">⏳ On sale soon</span>`);
+  }else if(closingFlag){
+    pills.push(`<span class="flag">${esc(closingFlag)}</span>`);
+  }else if(p.new_dates&&p.new_dates.length&&!D._isBaseline){
+    pills.push(`<span class="flag new">New dates</span>`);
+  }else if(p.is_new&&!D._isBaseline){
+    pills.push(`<span class="flag new">New drop</span>`);
+  }else if(p.urg==="fast_sellout"){
+    pills.push(`<span class="flag urg">⚡ Sells fast</span>`);
+  }else if(p.urg==="one_night"){
+    pills.push(`<span class="flag urg">1 night</span>`);
+  }
+
   const others=p.run?[]:p.perf.filter(x=>x[0]!==d);
   const dates=others.length?`<span class="dts"><b>Also on:</b> ${others.slice(0,8).map(x=>esc(day(x[0]))+(x[1]?" "+esc(x[1]):"")).join(" · ")}${others.length>8?" · +"+(others.length-8)+" more":""}</span>`:"";
   const tix=p.tk&&p.tk!==p.u?p.tk:"";
@@ -421,48 +539,53 @@ function row(p,d,tm,o){
     p.u?A(p.u,tix?"Event page":"Event page & tickets",tix?"":"pri"):"",
     p.v?A(maps,"Map"):"",
     (!p.run&&d)?A(calLink(p,d,tm),"Add to calendar"):""].filter(Boolean).join("");
-  const lg=LANG[p.lang];
-  const must=isMustSee(p);
-  const mustBadge=must?`<span class="flag must">🔥 Must-see · ${p.s}/10</span>`:(p.s>=8?`<span class="score-pill">${p.s}/10</span>`:"");
-  const tkBadge=p.tk_st==="coming_soon"?`<span class="flag soon">⏳ On sale soon</span>`:(p.so?`<span class="flag so">Sold out</span>`:"");
-  const urgBadge=p.urg==="fast_sellout"?`<span class="flag urg">⚡ Sells fast</span>`:(p.urg==="one_night"?`<span class="flag urg">1 night</span>`:(p.urg==="limited_run"?`<span class="flag urg">Limited</span>`:""));
-  const rowCls=`row c-${p.c}${must?" is-must":""}`;
+  const saved=SAVED.has(p.k);
+  const rowCls=`row c-${p.c}${must?" is-must":""}${p.so?" is-so":""}`;
+  const saveBtn=`<button class="savebtn" type="button" data-save="${esc(p.k)}" aria-pressed="${saved}" aria-label="${saved?"Remove from shortlist":"Save to shortlist"}" title="${saved?"Saved":"Save to shortlist"}">${saved?"♥":"♡"}</button>`;
+  // Avoid repeating ★ inside title when 🔥 Must-see pill already sits right above it.
   const head=`${when(p,d,tm,o.inDay)}<span class="main">
-    <span class="lbls"><span class="kind">${KIND[p.c]||""}</span>${mustBadge}${lg?`<span class="lang${lg[1]==="en"?" ok":""}">${lg[0]}</span>`:""}${urgBadge}${newBadge}${flag?`<span class="flag">${esc(flag)}</span>`:""}${tkBadge}</span>
-    <span class="ttl">${star(p)}${esc(p.t)}</span>
+    <span class="lbls">${pills.join("")}</span>
+    <span class="ttl">${esc(p.t)}</span>
     <span class="meta">${esc(p.v||"Warsaw")}${pr?` · <b>${esc(pr)}</b>`:""}${p.run&&p.hrs?` · ${esc(p.hrs)}`:""}</span>
     ${p.what?`<span class="what">${esc(p.what)}</span>`:""}
     ${o.open?"":`<span class="mored">Details & tickets</span>`}
-  </span>`;
+  </span>${saveBtn}`;
   const more=`<div class="more">${p.why?`<span class="why">${esc(p.why)}</span>`:""}${dates}${L?`<span class="links">${L}</span>`:""}</div>`;
   return o.open
     ?`<article class="${rowCls}"><div class="sum">${head}</div>${more}</article>`
     :`<details class="${rowCls}"><summary class="sum">${head}</summary>${more}</details>`;
 }
+
 function onDay(d){
   const nights=[], open=[];
   shown().forEach(p=>{
     if(p.run){ if(openOn(p,d)) open.push(p); return; }
-    const x=p.perf.find(x=>x[0]===d); if(x) nights.push({p,tm:x.tm||x[1]});
+    const x=p.perf.find(x=>x[0]===d); if(x) nights.push({p,tm:x[1]});
   });
   nights.sort((a,b)=>(a.tm||"99").localeCompare(b.tm||"99")||b.p.s-a.p.s);
   return {nights,open};
 }
-function lastDay(){ let l=T; ALL.forEach(p=>{ if(!p.run&&p.perf.length){ const e=p.perf[p.perf.length-1][0]; if(e>l) l=e; } }); return l; }
+function lastDay(){ let l=T; shown().forEach(p=>{ if(!p.run&&p.perf.length){ const e=p.perf[p.perf.length-1][0]; if(e>l) l=e; } }); return l; }
 
 function renderDrops(){
-  const list=shown().filter(p=>!D._isBaseline&&isNewDrop(p)&&!p.so).slice(0,8);
+  if(D._isBaseline||state.onlySaved) return "";
+  const list=shown().filter(p=>isNewDrop(p)&&!p.so).slice(0,8);
   if(!list.length) return "";
-  const cards=list.map(p=>p.run?row(p,null,"",{open:true}):row(p,p.perf[0][0],p.perf[0][1],{open:true})).join("");
-  return `<h2>Just dropped</h2><p class="note">Newly announced events and newly added dates in the last 72 hours — grab early tickets before they sell out.</p>
+  const cards=list.map(p=>{
+    const pr=p.run?null:perfInRange(p)[0]||p.perf[0];
+    return p.run?row(p,null,"",{open:true}):row(p,pr[0],pr[1],{open:true});
+  }).join("");
+  return `<h2 id="sec-drops">Just dropped</h2><p class="note">Newly announced events and added dates in the last 72 hours.</p>
     <div class="lead drops"><div class="list">${cards}</div></div>`;
 }
 
 const LEAD_KINDS=["opera","ballet","concert","music","club","theatre","exhibition"];
 function renderLead(){
+  if(state.type==="exhibition"||state.onlySaved) return "";
   const en=p=>lgroup(p)==="en"?0:1;
-  const soon=p=>p.run?p.run[1]:(p.perf[0]?p.perf[0][0]:"9999");
-  const next=p=>p.run?{p,d:null,tm:"",k:p.run[1]}:{p,d:p.perf[0][0],tm:p.perf[0][1],k:p.perf[0][0]};
+  const firstPerf=p=>perfInRange(p)[0]||p.perf[0];
+  const soon=p=>p.run?p.run[1]:(firstPerf(p)?firstPerf(p)[0]:"9999");
+  const next=p=>p.run?{p,d:null,tm:"",k:p.run[1]}:{p,d:firstPerf(p)[0],tm:firstPerf(p)[1],k:firstPerf(p)[0]};
   const pools=LEAD_KINDS.map(k=>shown().filter(p=>p.c===k&&!p.so&&!(p.run&&p.run[0]&&p.run[0]>T))
     .sort((a,b)=>b.s-a.s||en(a)-en(b)||soon(a).localeCompare(soon(b))));
   const pins=shown().filter(p=>p.top&&!p.so&&!(p.run&&p.run[0]&&p.run[0]>T)).slice(0,3);
@@ -478,11 +601,13 @@ function renderLead(){
   vis.sort((a,b)=>a.k.localeCompare(b.k)||(a.tm||"99").localeCompare(b.tm||"99"));
   const nEn=vis.filter(x=>lgroup(x.p)==="en").length;
   const leadNote=state.type==="all"?"Highlights across opera, ballet, concerts, jazz, club, theatre, and exhibitions.":"Top upcoming picks matching your current filter.";
-  return `<h2>Top picks</h2><p class="note">${leadNote}${nEn?` ${nEn===vis.length?"All are":nEn+" of "+vis.length+" are"} English-friendly.`:""}</p>
+  return `<h2 id="sec-top">Top picks</h2><p class="note">${leadNote}${nEn?` ${nEn===vis.length?"All are":nEn+" of "+vis.length+" are"} English-friendly.`:""}</p>
     <div class="lead"><div class="list">${vis.map(x=>row(x.p,x.d,x.tm,{open:true})).join("")}</div></div>`;
 }
 
 function renderCal(){
+  const dated=shown().filter(p=>!p.run&&p.perf.length);
+  if(!dated.length||state.when!=="all"||state.onlySaved) return "";
   const last=lastDay(), weeks=[]; for(let s=MON0;s<=last;s=addD(s,7)) weeks.push(s);
   if(!weeks.length) return "";
   const vis=state.calAll?weeks:weeks.slice(0,CAL_OPEN_WEEKS), hidden=weeks.length-vis.length;
@@ -493,68 +618,108 @@ function renderCal(){
     for(let i=0;i<7;i++){
       const d=addD(s,i), dd=pd(d), past=d<T, {nights}=past?{nights:[]}:onDay(d);
       const num=dd.getDate()===1?"1 "+MON[dd.getMonth()]:dd.getDate();
-      const tops=nights.filter(x=>x.p.s>=TOP).length;
-      const chips=nights.slice(0,3).map(x=>`<span class="chip c-${x.p.c}">${x.p.s>=TOP?`<span class="star" aria-hidden="true">★</span> `:""}${esc(x.p.t)}</span>`).join("")
+      const tops=nights.filter(x=>isMustSee(x.p)).length;
+      const chips=nights.slice(0,3).map(x=>`<span class="chip c-${x.p.c}">${isMustSee(x.p)?`<span class="star" aria-hidden="true">★</span> `:""}${esc(x.p.t)}</span>`).join("")
         +(nights.length>3?`<span class="cmore">+${nights.length-3} more</span>`:"")
         +`<span class="ccount${tops?" top":""}" aria-hidden="true">${tops?"★ ":""}${nights.length}</span>`;
       cells+=nights.length
-        ?`<button class="day${d===T?" today":""}" type="button" data-day="${d}" aria-label="${esc(day(d))}: ${nights.length} events${tops?", "+tops+" top":""}"><span class="n"><b>${num}</b></span>${chips}</button>`
+        ?`<button class="day${d===T?" today":""}" type="button" data-day="${d}" aria-label="${esc(day(d))}: ${nights.length} events${tops?", "+tops+" must-see":""}"><span class="n"><b>${num}</b></span>${chips}</button>`
         :`<div class="day${past?" past":""}${d===T?" today":""}"><span class="n"><b>${num}</b></span></div>`;
     }
   });
   const hidM=hidden?[...new Set(weeks.slice(CAL_OPEN_WEEKS).map(s=>MON[pd(addD(s,6)).getMonth()]))].join(" & "):"";
-  return `<h2>Calendar</h2><p class="note">Tap any day to see what's on. <span class="star" aria-hidden="true">★</span> marks a 9–10/10 pick.</p><div class="cal">
+  return `<h2 id="sec-cal">Calendar</h2><p class="note">Tap any day to see what's on. <span class="star" aria-hidden="true">★</span> marks a must-see pick.</p><div class="cal">
     <div class="dow"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
     <div class="days">${cells}</div>
     ${hidden?`<button class="morebtn" type="button" id="calMore">Show ${hidden} more weeks (${esc(hidM)})</button>`:(state.calAll&&weeks.length>CAL_OPEN_WEEKS?`<button class="morebtn" type="button" id="calLess">Show fewer weeks</button>`:"")}
   </div>`;
 }
 
-function renderWeeks(){
-  const list=shown(), last=lastDay();
-  let h="", noted=false, any=false;
-  for(let s=MON0,i=0;s<=last;s=addD(s,7),i++){
-    const e=addD(s,6);
-    const ps=list.filter(p=>!p.run&&p.perf.some(x=>x[0]>=s&&x[0]<=e))
-      .map(p=>({p,f:p.perf.find(x=>x[0]>=s&&x[0]<=e)}))
-      .sort((a,b)=>a.f[0].localeCompare(b.f[0])||(a.f[1]||"99").localeCompare(b.f[1]||"99")||b.p.s-a.p.s);
-    if(!ps.length) continue;
-    any=true;
-    const rng=range(i===0&&T>s?T:s,e), n=ps.length+" "+(ps.length===1?"event":"events");
-    const rows=`<div class="list">${ps.map(x=>row(x.p,x.f[0],x.f[1])).join("")}</div>`;
-    if(i<=1){
-      h+=`<section class="wk"><h3>${i===0?"This week":"Next week"} <span>${rng} · ${n}</span></h3>${rows}</section>`;
+function renderProgram(){
+  const list=shown();
+  const dated=list.filter(p=>!p.run&&p.perf.length);
+  const runs=list.filter(p=>p.run);
+  let out="";
+
+  if(dated.length){
+    const wr=whenRange();
+    if(wr||state.onlySaved){
+      const ps=dated.map(p=>{
+        const f=perfInRange(p)[0]||p.perf[0];
+        return {p,f};
+      }).sort((a,b)=>a.f[0].localeCompare(b.f[0])||(a.f[1]||"99").localeCompare(b.f[1]||"99")||b.p.s-a.p.s);
+      const heading=state.onlySaved?"Saved shortlist":(state.when==="weekend"?"This weekend":"Next 7 days");
+      const sub=wr?range(wr[0],wr[1])+" · ":"";
+      out+=`<h2 id="sec-weeks">${heading}</h2><p class="note">${sub}${ps.length} ${ps.length===1?"event":"events"}.</p><div class="list">${ps.map(x=>row(x.p,x.f[0],x.f[1])).join("")}</div>`;
     }else{
-      if(!noted){ h+=`<p class="later-note">Later weeks fill in automatically as venues drop new programmes. Tap a week to expand.</p>`; noted=true; }
-      const top=ps.slice().sort((a,b)=>b.p.s-a.p.s||a.f[0].localeCompare(b.f[0])).slice(0,3).map(x=>x.p.t);
-      h+=`<details class="fold"><summary><b>${rng} · ${n}</b><span>${top.map(esc).join(" · ")}${ps.length>3?" · +"+(ps.length-3)+" more":""}</span></summary><div class="inner">${rows}</div></details>`;
+      const last=lastDay();
+      let h="", noted=false;
+      for(let s=MON0,i=0;s<=last;s=addD(s,7),i++){
+        const e=addD(s,6);
+        const ps=dated.filter(p=>p.perf.some(x=>x[0]>=s&&x[0]<=e))
+          .map(p=>({p,f:p.perf.find(x=>x[0]>=s&&x[0]<=e)}))
+          .sort((a,b)=>a.f[0].localeCompare(b.f[0])||(a.f[1]||"99").localeCompare(b.f[1]||"99")||b.p.s-a.p.s);
+        if(!ps.length) continue;
+        const rng=range(i===0&&T>s?T:s,e), n=ps.length+" "+(ps.length===1?"event":"events");
+        const rows=`<div class="list">${ps.map(x=>row(x.p,x.f[0],x.f[1])).join("")}</div>`;
+        if(i<=1){
+          h+=`<section class="wk"><h3>${i===0?"This week":"Next week"} <span>${rng} · ${n}</span></h3>${rows}</section>`;
+        }else{
+          if(!noted){ h+=`<p class="later-note">Later weeks fill in automatically as venues drop new programmes. Tap a week to expand.</p>`; noted=true; }
+          const top=ps.slice().sort((a,b)=>b.p.s-a.p.s||a.f[0].localeCompare(b.f[0])).slice(0,3).map(x=>x.p.t);
+          h+=`<details class="fold"><summary><b>${rng} · ${n}</b><span>${top.map(esc).join(" · ")}${ps.length>3?" · +"+(ps.length-3)+" more":""}</span></summary><div class="inner">${rows}</div></details>`;
+        }
+      }
+      if(h) out+=`<h2 id="sec-weeks">Week by week</h2>`+h;
     }
   }
-  const runs=list.filter(p=>p.run), isOpen=p=>!(p.run[0]&&p.run[0]>T);
-  const now=runs.filter(isOpen).sort((a,b)=>a.run[1].localeCompare(b.run[1]));
-  const soon=runs.filter(p=>!isOpen(p)).sort((a,b)=>a.run[0].localeCompare(b.run[0]));
+
   if(runs.length){
-    any=true;
-    h+=`<h2>On now: exhibitions</h2><p class="note">Walk in any open day, closing soonest first.</p>`
+    const isOpen=p=>!(p.run[0]&&p.run[0]>T);
+    const now=runs.filter(isOpen).sort((a,b)=>a.run[1].localeCompare(b.run[1]));
+    const soon=runs.filter(p=>!isOpen(p)).sort((a,b)=>a.run[0].localeCompare(b.run[0]));
+    out+=`<h2 id="sec-exhib">On now: exhibitions</h2><p class="note">Walk in any open day, closing soonest first.</p>`
       +(now.length?`<div class="list">${now.map(p=>row(p,null,"")).join("")}</div>`:"")
       +(soon.length?`<section class="wk"><h3>Opening soon</h3><div class="list">${soon.map(p=>row(p,null,"")).join("")}</div></section>`:"");
   }
-  return any?`<h2>Week by week</h2>`+h:"";
+  return out;
 }
 
-function renderSummary(){
+function secondaryActiveCount(){
+  let n=0;
+  if(state.when!=="all") n++;
+  if(state.lang!=="all") n++;
+  if(state.onlyNew) n++;
+  if(state.onlyAvail) n++;
+  if(state.onlySaved) n++;
+  if(state.venue) n++;
+  if(state.q.trim()) n++;
+  return n;
+}
+
+function renderSummaryAndJump(){
   const cur=shown();
-  const hasFilter=state.qtier!=="curated"||state.type!=="all"||state.lang!=="all"||state.onlyNew||state.onlyAvail||Boolean(state.venue)||Boolean(state.q.trim());
+  const hasFilter=state.qtier!=="curated"||state.type!=="all"||secondaryActiveCount()>0;
   document.getElementById("clearBtn").hidden=!hasFilter;
-  const mustCnt=cur.filter(isMustSee).length;
+
+  const secCnt=secondaryActiveCount();
+  const fbtn=document.getElementById("fmoreBtn");
+  const isOpen=document.getElementById("filterBar").classList.contains("filters-open");
+  fbtn.textContent=`Filters${secCnt?` (${secCnt})`:""} ${isOpen?"▴":"▾"}`;
+  fbtn.classList.toggle("active",secCnt>0||isOpen);
+  fbtn.setAttribute("aria-expanded",String(isOpen));
+
   const availCnt=cur.filter(p=>!p.so).length;
-  const soonCnt=cur.filter(p=>p.tk_st==="coming_soon").length;
   const parts=[`${cur.length} ${cur.length===1?"event":"events"}`];
-  if(state.qtier!=="must_see"&&mustCnt) parts.push(`${mustCnt} must-see`);
-  if(!state.onlyAvail) parts.push(`${availCnt} available`);
-  if(soonCnt) parts.push(`${soonCnt} on sale soon`);
-  if(state.qtier!=="all"&&ALL.length>cur.length) parts.push(`${ALL.length} total in radar`);
-  document.getElementById("summaryBar").innerHTML=`<span>Showing ${parts.join(" · ")}</span><span>${D.sources_ok||0}/${D.sources_total||0} sources live</span>`;
+  if(!state.onlyAvail&&cur.length!==availCnt) parts.push(`${availCnt} available`);
+  document.getElementById("summaryBar").textContent=`Showing ${parts.join(" · ")} · ${D.sources_ok||0}/${D.sources_total||0} live`;
+
+  const jumps=[];
+  if(document.getElementById("sec-top")) jumps.push(`<a href="#sec-top">Top picks</a>`);
+  if(document.getElementById("sec-cal")) jumps.push(`<a href="#sec-cal">Calendar</a>`);
+  if(document.getElementById("sec-weeks")) jumps.push(`<a href="#sec-weeks">Weeks</a>`);
+  if(document.getElementById("sec-exhib")) jumps.push(`<a href="#sec-exhib">Exhibitions</a>`);
+  document.getElementById("jumpNav").innerHTML=jumps.join(`<span class="jump-sep">·</span>`);
 }
 
 function renderControls(){
@@ -564,16 +729,25 @@ function renderControls(){
     all:ALL.length
   };
   document.getElementById("qtiers").innerHTML=QTIERS
-    .map(([k,l])=>`<button type="button" data-q="${k}" aria-pressed="${k===state.qtier}">${l} <span class="qcnt">(${qCounts[k]})</span></button>`).join("");
+    .map(([k,l])=>`<button type="button" data-q="${k}" aria-pressed="${!state.onlySaved&&k===state.qtier}">${l} <span class="qcnt">${qCounts[k]}</span></button>`).join("");
   const have=new Set(ALL.map(p=>p.c));
   if(state.type!=="all"&&!have.has(state.type)) state.type="all";
   document.getElementById("types").innerHTML=TYPES.filter(([k])=>k==="all"||have.has(k))
     .map(([k,l])=>`<button type="button" data-t="${k}" aria-pressed="${k===state.type}">${l}</button>`).join("");
+  document.getElementById("whenPills").innerHTML=WHENS
+    .map(([k,l])=>`<button class="tbtn" type="button" data-w="${k}" aria-pressed="${k===state.when}">${l}</button>`).join("");
   if(!LANGS.some(([k])=>k===state.lang)) state.lang="all";
   document.getElementById("langs").innerHTML=LANGS
     .map(([k,l])=>`<button type="button" data-l="${k}" aria-pressed="${k===state.lang}">${l}</button>`).join("");
   document.getElementById("togNew").setAttribute("aria-pressed",String(state.onlyNew));
   document.getElementById("togAvail").setAttribute("aria-pressed",String(state.onlyAvail));
+
+  const savedBtn=document.getElementById("togSaved");
+  savedBtn.hidden=SAVED.size===0&&!state.onlySaved;
+  savedBtn.textContent=`♥ Saved (${SAVED.size})`;
+  savedBtn.setAttribute("aria-pressed",String(state.onlySaved));
+  document.getElementById("savedPollBtn").hidden=SAVED.size===0;
+
   const venues=[...new Set(ALL.map(p=>p.v).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pl"));
   const sel=document.getElementById("venueSel");
   sel.innerHTML=`<option value="">All venues (${venues.length})</option>`+venues.map(v=>`<option value="${esc(v)}"${v===state.venue?" selected":""}>${esc(v)}</option>`).join("");
@@ -582,13 +756,13 @@ function renderControls(){
 }
 
 function render(){
-  renderSummary();
-  const body=renderWeeks();
+  const body=renderProgram();
   const unl=state.lang==="all"?0:ofType().filter(p=>!lgroup(p)).length;
   const miss=unl?`<p class="note" style="margin-top:16px">${unl} more ${unl===1?"event has":"events have"} no language listed yet. <button class="lnk" type="button" data-l="all">Show every language</button></p>`:"";
   document.getElementById("main").innerHTML=body
     ?renderDrops()+renderLead()+renderCal()+body+miss
-    :`<p class="empty">Nothing matches these filters right now.</p>`+miss;
+    :`<p class="empty">Nothing matches these filters right now.${state.onlySaved?" Save a few events with ♡ to build your shortlist.":""}</p>`+miss;
+  renderSummaryAndJump();
 }
 
 function update(){ syncUrl(); renderControls(); render(); }
@@ -613,18 +787,43 @@ function openSpan(a,b,title){
 function openDay(d){ const n=dleft(d); openSpan(d,d,(n===0?"Today · ":n===1?"Tomorrow · ":"")+day(d)); }
 function shut(){ if(dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
 dlg.addEventListener("close",()=>{ document.documentElement.style.overflow=""; });
-dlg.addEventListener("click",e=>{ if(e.target===dlg||e.target.closest(".dclose")) shut(); });
+dlg.addEventListener("click",e=>{
+  const sb=e.target.closest("[data-save]");
+  if(sb){ e.preventDefault(); e.stopPropagation(); toggleSave(sb.dataset.save); return; }
+  if(e.target===dlg||e.target.closest(".dclose")) shut();
+});
+
+function toggleSave(key){
+  if(SAVED.has(key)) SAVED.delete(key); else SAVED.add(key);
+  persistSaved();
+  // Refresh all matching save buttons in place (including inside open modal)
+  document.querySelectorAll(`[data-save="${CSS.escape(key)}"]`).forEach(btn=>{
+    const on=SAVED.has(key);
+    btn.setAttribute("aria-pressed",String(on));
+    btn.textContent=on?"♥":"♡";
+    btn.setAttribute("aria-label",on?"Remove from shortlist":"Save to shortlist");
+  });
+  renderControls();
+  if(state.onlySaved) render();
+  else renderSummaryAndJump();
+}
 
 // wiring
+document.getElementById("fmoreBtn").addEventListener("click",()=>{
+  document.getElementById("filterBar").classList.toggle("filters-open");
+  renderSummaryAndJump();
+});
 document.querySelector(".bar").addEventListener("click",e=>{
   if(!D) return;
-  const q=e.target.closest("[data-q]"), t=e.target.closest("[data-t]"), l=e.target.closest("[data-l]");
-  if(q){ state.qtier=q.dataset.q; update(); }
+  const q=e.target.closest("[data-q]"), t=e.target.closest("[data-t]"), l=e.target.closest("[data-l]"), w=e.target.closest("[data-w]");
+  if(q){ state.qtier=q.dataset.q; state.onlySaved=false; update(); }
   else if(t){ state.type=t.dataset.t; update(); }
   else if(l){ state.lang=l.dataset.l; update(); }
+  else if(w){ state.when=w.dataset.w; update(); }
 });
 document.getElementById("togNew").addEventListener("click",()=>{ if(!D) return; state.onlyNew=!state.onlyNew; update(); });
 document.getElementById("togAvail").addEventListener("click",()=>{ if(!D) return; state.onlyAvail=!state.onlyAvail; update(); });
+document.getElementById("togSaved").addEventListener("click",()=>{ if(!D) return; state.onlySaved=!state.onlySaved; update(); });
 document.getElementById("venueSel").addEventListener("change",e=>{ if(!D) return; state.venue=e.target.value; update(); });
 let qTimer=null;
 document.getElementById("searchIn").addEventListener("input",e=>{
@@ -635,19 +834,30 @@ document.getElementById("searchIn").addEventListener("input",e=>{
 });
 document.getElementById("clearBtn").addEventListener("click",()=>{
   if(!D) return;
-  Object.assign(state,{qtier:"curated",type:"all",lang:"all",onlyNew:false,onlyAvail:false,venue:"",q:""});
+  Object.assign(state,{qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,venue:"",q:""});
   update();
 });
 document.getElementById("main").addEventListener("click",e=>{
+  const sb=e.target.closest("[data-save]");
+  if(sb){ e.preventDefault(); e.stopPropagation(); toggleSave(sb.dataset.save); return; }
   const d=e.target.closest("[data-day]"); if(d){ openDay(d.dataset.day); return; }
   const l=e.target.closest("[data-l]"); if(l){ state.lang=l.dataset.l; update(); return; }
   if(e.target.id==="calMore"||e.target.id==="calLess"){ state.calAll=e.target.id==="calMore"; render(); }
 });
 document.getElementById("shareBtn").addEventListener("click",()=>{
   const url=location.href, btn=document.getElementById("shareBtn");
-  const done=()=>{ btn.textContent="Link copied!"; setTimeout(()=>{ btn.textContent="Share view"; },1800); };
+  const done=()=>{ btn.textContent="Copied!"; setTimeout(()=>{ btn.textContent="Share"; },1600); };
   try{ navigator.clipboard.writeText(url).then(done,()=>{ prompt("Copy this link:",url); }); }catch(_){ prompt("Copy this link:",url); }
 });
+
+function copyPoll(lines, label){
+  const txt=lines.slice(0,12).join("\n");
+  const out=document.getElementById("pollOut"), msg=document.getElementById("pollMsg");
+  out.value=txt||"Nothing matching right now."; out.hidden=false;
+  const ok=()=>{ msg.textContent=`Copied ${Math.min(12,lines.length)} ${label} (WhatsApp limit: 12).`; };
+  const no=()=>{ out.focus(); out.select(); msg.textContent="Select all and copy."; };
+  try{ navigator.clipboard.writeText(txt).then(ok,no); }catch(_){ no(); }
+}
 document.getElementById("pollBtn").addEventListener("click",()=>{
   if(!D) return;
   const end=addD(MON0,13), seen=new Set(), lines=[];
@@ -655,12 +865,15 @@ document.getElementById("pollBtn").addEventListener("click",()=>{
     .sort((a,b)=>a.f[0].localeCompare(b.f[0])||b.p.s-a.p.s).forEach(x=>{
       if(!seen.has(x.p.k)){ seen.add(x.p.k); lines.push(x.p.t+" ("+vShort(x.p.v)+") · "+day(x.f[0])); }
     });
-  const txt=lines.slice(0,12).join("\n");
-  const out=document.getElementById("pollOut"), msg=document.getElementById("pollMsg");
-  out.value=txt||"Nothing matching in the next two weeks."; out.hidden=false;
-  const ok=()=>{ msg.textContent="Copied "+Math.min(12,lines.length)+" options (WhatsApp poll limit is 12)."; };
-  const no=()=>{ out.focus(); out.select(); msg.textContent="Select all and copy."; };
-  try{ navigator.clipboard.writeText(txt).then(ok,no); }catch(_){ no(); }
+  copyPoll(lines,"options");
+});
+document.getElementById("savedPollBtn").addEventListener("click",()=>{
+  if(!D) return;
+  const lines=ALL.filter(p=>SAVED.has(p.k)).map(p=>{
+    const whenTxt=p.run?"until "+dmy(p.run[1]):(p.perf[0]?day(p.perf[0][0]):"");
+    return p.t+" ("+vShort(p.v)+")"+(whenTxt?" · "+whenTxt:"");
+  });
+  copyPoll(lines,"saved picks");
 });
 
 // load data
@@ -670,7 +883,12 @@ fetch("picks.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.sta
   ALL=(D.picks||[])
     .map(p=>Object.assign({},p,{perf:(p.perf||[]).filter(x=>x[0]>=T)}))
     .filter(p=>p.run?p.run[1]>=T:p.perf.length>0);
-  // If >80% of items are marked is_new, this is a fresh baseline — avoid painting every row blue.
+  // Drop saved IDs that no longer exist in the radar
+  const validKeys=new Set(ALL.map(p=>p.k));
+  const before=SAVED.size;
+  SAVED.forEach(k=>{ if(!validKeys.has(k)) SAVED.delete(k); });
+  if(SAVED.size!==before) persistSaved();
+
   const newCnt=ALL.filter(p=>p.is_new).length;
   D._isBaseline=ALL.length>20&&(newCnt/ALL.length)>0.8;
   document.getElementById("stamp").textContent="Updated "+day(D.built);

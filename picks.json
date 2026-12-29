@@ -1,16 +1,16 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T14:01:17Z",
+  "built_at": "2026-12-29T14:24:31Z",
   "weeks": 16,
   "sources_ok": 21,
   "sources_total": 21,
   "default_tier": "curated",
   "stats": {
-    "total": 326,
-    "must_see": 50,
-    "curated_8plus": 176,
-    "top_picks": 50,
-    "new_drops": 326,
+    "total": 324,
+    "must_see": 48,
+    "curated_8plus": 173,
+    "top_picks": 48,
+    "new_drops": 324,
     "coming_soon": 2,
     "sold_out": 14
   },
@@ -1735,6 +1735,37 @@
       "new_dates": []
     },
     {
+      "k": "jasna 4 all|jasna 1",
+      "t": "Jasna 4 All: Allstars",
+      "c": "club",
+      "v": "Jasna 1",
+      "p": "",
+      "u": "https://jasna1.com/event/jasna-4-all-allstars/",
+      "tk": "https://jasna1.com/event/jasna-4-all-allstars/",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "what": "Local resident showcase at Jasna 1 featuring Tamaz, Marcuccio, SBTM, Kata (live), and Nøiseia.",
+      "why": "Solid homegrown electronic night on a great sound system, though lacking a standout international draw.",
+      "perf": [
+        [
+          "2027-01-05",
+          "23:00"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-29T14:14:22Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-05"
+      ]
+    },
+    {
       "k": "kto chce byc zydem|teatr wspolczesny",
       "t": "Kto chce być Żydem?",
       "c": "theatre",
@@ -1773,6 +1804,37 @@
         "2027-01-05",
         "2027-01-06",
         "2027-01-07"
+      ]
+    },
+    {
+      "k": "nye non stop day 6 carla roca|smolna 38",
+      "t": "NYE Non Stop Day 6: Carla Roca b2b WRK",
+      "c": "club",
+      "v": "Smolna 38",
+      "p": "",
+      "u": "https://smolna38.org/events/nye-non-stop-day-6",
+      "tk": "https://smolna38.org/events/nye-non-stop-day-6",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "what": "Multi-room Day 6 marathon party at Smolna 38 led by Polish techno veteran Carla Roca b2b WRK and locals.",
+      "why": "Dependable late-night techno across four rooms, but essentially a local lineup rather than a major booking.",
+      "perf": [
+        [
+          "2027-01-05",
+          "21:00"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-29T14:14:22Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-05"
       ]
     },
     {
@@ -2118,6 +2180,42 @@
       ]
     },
     {
+      "k": "a planety szaleja|teatr wspolczesny",
+      "t": "A planety szaleją... (A Tribute to Kora)",
+      "c": "theatre",
+      "v": "Teatr Współczesny",
+      "p": "",
+      "u": "https://e-teatr.pl/a-planety-szaleja-mlodzi-w-holdzie-korze-s23824",
+      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "what": "Staged concert-theatre tribute to Polish rock icon Kora (Maanam), directed by Anna Sroka-Hryń with young performers.",
+      "why": "Warmly received, tightly directed repertoire gem at Współczesny that rewards anyone curious about modern Polish music.",
+      "perf": [
+        [
+          "2027-01-08",
+          "20:00"
+        ],
+        [
+          "2027-01-09",
+          "20:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:14:22Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-08",
+        "2027-01-09"
+      ]
+    },
+    {
       "k": "bardzo dluga i powolna katastrofa tramwaju nr 26|tr warszawa",
       "t": "Bardzo długa i powolna katastrofa tramwaju nr 26",
       "c": "theatre",
@@ -2425,42 +2523,6 @@
         "2027-01-09",
         "2027-01-10",
         "2027-01-12"
-      ]
-    },
-    {
-      "k": "a planety szaleja mlodzi w holdzie korze|teatr wspolczesny",
-      "t": "A planety szaleją... (Young Artists in Tribute to Kora)",
-      "c": "theatre",
-      "v": "Teatr Współczesny",
-      "p": "",
-      "u": "https://e-teatr.pl/a-planety-szaleja-mlodzi-w-holdzie-korze-s23824",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "what": "Anna Sroka-Hryń leads a youthful theatrical concert honoring Polish rock icon Kora at Teatr Współczesny.",
-      "why": "Energetic tribute to a beloved Warsaw legend with only two dates—fun pick for music-theatre fans.",
-      "perf": [
-        [
-          "2027-01-08",
-          "20:00"
-        ],
-        [
-          "2027-01-09",
-          "20:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-08",
-        "2027-01-09"
       ]
     },
     {
@@ -3325,9 +3387,9 @@
       "new_dates": []
     },
     {
-      "k": "krzysztof cugowski z zespolem mistrzow wiek to tylko liczba zmiana terminu|klub stodola",
-      "t": "Krzysztof Cugowski & Zespół Mistrzów: Wiek to tylko liczba",
-      "c": "concert",
+      "k": "krzysztof cugowski z zespolem mistrzow wiek to tylko liczba|klub stodola",
+      "t": "Krzysztof Cugowski z Zespołem Mistrzów — Wiek to tylko liczba",
+      "c": "music",
       "v": "Klub Stodoła",
       "p": "",
       "u": "https://www.stodola.pl/koncerty/krzysztof-cugowski-z-zespolem-mistrzow-wiek-to-tylko-liczba-zmiana-terminu-137035.html",
@@ -3339,8 +3401,8 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
-      "what": "Rescheduled concert by veteran Polish rock vocalist Krzysztof Cugowski backed by his all-star band at Stodoła.",
-      "why": "A solid, nostalgic live-band option for classic Polish rock fans, though standard mainstream fare.",
+      "what": "Rescheduled solo concert by veteran Polish rock vocalist Krzysztof Cugowski (ex-Budka Suflera) and band.",
+      "why": "Reliable mainstream nostalgia for Polish rock fans at Stodoła, if hardly adventurous programming.",
       "perf": [
         [
           "2027-01-10",
@@ -3348,10 +3410,12 @@
         ]
       ],
       "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
+      "lang": "none",
+      "first_seen": "2026-12-29T14:14:22Z",
       "is_new": true,
-      "new_dates": []
+      "new_dates": [
+        "2027-01-10"
+      ]
     },
     {
       "k": "50 slow spektakl goscinny|teatr polonia",
@@ -4652,46 +4716,13 @@
       ]
     },
     {
-      "k": "le nozze di figaro wolfgang amadeus mozart|polska opera krolewska",
-      "t": "Le Nozze di Figaro (Mozart)",
-      "c": "opera",
-      "v": "Polska Opera Królewska",
-      "p": "",
-      "u": "https://operakrolewska.pl/repetoire/le-nozze-di-figaro-wolfgang-amadeus-mozart-16012027/",
-      "tk": "https://operakrolewska.pl/repetoire/le-nozze-di-figaro-wolfgang-amadeus-mozart-16012027/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "what": "Mozart's razor-sharp comic masterpiece presented by Polska Opera Królewska on two dates.",
-      "why": "Seeing Mozart inside the 18th-century Royal Theatre is pure Warsaw charm, even with Polish-only surtitles.",
-      "perf": [
-        [
-          "2027-01-16",
-          "19:00"
-        ],
-        [
-          "2027-01-17",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "le nozze di figaro|polska opera krolewska",
       "t": "Le Nozze di Figaro (The Marriage of Figaro)",
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
       "u": "https://e-teatr.pl/le-nozze-di-figaro-s31327",
-      "tk": "https://operakrolewska.pl/repertuar/",
+      "tk": "https://operakrolewska.pl/repetoire/le-nozze-di-figaro-wolfgang-amadeus-mozart-16012027/",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -5115,7 +5146,7 @@
       "v": "Nowy Teatr",
       "p": "",
       "u": "https://e-teatr.pl/elizabeth-costello-s28681",
-      "tk": "https://nowyteatr.org/pl/kalendarz",
+      "tk": "https://bilety.nowyteatr.org/numerowane.html?id=3148&idt=8db09d4e7363771c63e6d960f7c51996",
       "s": 10,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -5148,43 +5179,6 @@
         "2027-01-20",
         "2027-01-21"
       ]
-    },
-    {
-      "k": "elizabeth costello j m coetzee|nowy teatr",
-      "t": "Elizabeth Costello | J.M. Coetzee",
-      "c": "theatre",
-      "v": "Nowy Teatr",
-      "p": "",
-      "u": "https://nowyteatr.org/pl/kalendarz/elizabeth-costello-siedem-wykladow-i-piec-bajek-z-moralem",
-      "tk": "https://bilety.nowyteatr.org/numerowane.html?id=3148&idt=8db09d4e7363771c63e6d960f7c51996",
-      "s": 10,
-      "tier": "must_see",
-      "urg": "fast_sellout",
-      "top": true,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "what": "Krzysztof Warlikowski stages J.M. Coetzee's philosophical novel with Nowy Teatr's flagship ensemble.",
-      "why": "Once-a-season landmark from Poland's foremost director; essential even for English-speaking visitors.",
-      "perf": [
-        [
-          "2027-01-19",
-          "19:00"
-        ],
-        [
-          "2027-01-20",
-          "19:00"
-        ],
-        [
-          "2027-01-21",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl-en-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "jubileusz 25 lecia orkiestry kameralnej filharmonia|filharmonia narodowa",
@@ -5906,63 +5900,12 @@
       ]
     },
     {
-      "k": "rigoletto arch|teatr wielki opera narodowa",
-      "t": "Rigoletto",
-      "c": "opera",
-      "v": "Teatr Wielki – Opera Narodowa",
-      "p": "",
-      "u": "https://e-teatr.pl/rigoletto-arch-s24472",
-      "tk": "https://teatrwielki.pl/kalendarium/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "what": "Gilbert Deflo's classic production of Verdi's tragic opera at Teatr Wielki – Opera Narodowa.",
-      "why": "Stylish repertoire Verdi with English surtitles—a dependable high-calibre Warsaw opera night.",
-      "perf": [
-        [
-          "2027-01-21",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "19:00"
-        ],
-        [
-          "2027-01-26",
-          "19:00"
-        ],
-        [
-          "2027-01-28",
-          "19:00"
-        ],
-        [
-          "2027-01-31",
-          "18:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl-en-sub",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-21",
-        "2027-01-23",
-        "2027-01-26",
-        "2027-01-28",
-        "2027-01-31"
-      ]
-    },
-    {
       "k": "rigoletto|teatr wielki opera narodowa",
       "t": "Rigoletto",
       "c": "opera",
       "v": "Teatr Wielki – Opera Narodowa",
       "p": "",
-      "u": "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/",
+      "u": "https://e-teatr.pl/rigoletto-arch-s24472",
       "tk": "https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-21_19-00/",
       "s": 8,
       "tier": "worth_it",
@@ -6577,39 +6520,6 @@
       ]
     },
     {
-      "k": "il ritorno d ulisse in patria claudio monteverdi|polska opera krolewska",
-      "t": "Il Ritorno d'Ulisse in Patria (Monteverdi)",
-      "c": "opera",
-      "v": "Polska Opera Królewska",
-      "p": "",
-      "u": "https://operakrolewska.pl/repetoire/il-ritorno-dulisse-in-patria-claudio-monteverdi-23012027/",
-      "tk": "https://operakrolewska.pl/repetoire/il-ritorno-dulisse-in-patria-claudio-monteverdi-23012027/",
-      "s": 9,
-      "tier": "must_see",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "what": "Monteverdi's rarely staged early-baroque odyssey by Polska Opera Królewska across just two performances.",
-      "why": "A peak historical-opera booking in Łazienki's jewel-box theatre—unusually rewarding even without English surtitles.",
-      "perf": [
-        [
-          "2027-01-23",
-          "19:00"
-        ],
-        [
-          "2027-01-24",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "koncert nadzwyczajny w 100 lecie konkursu chopinowskiego|filharmonia narodowa",
       "t": "Koncert nadzwyczajny w 100-lecie Konkursu Chopinowskiego",
       "c": "concert",
@@ -6681,7 +6591,7 @@
       "v": "Polska Opera Królewska",
       "p": "",
       "u": "https://e-teatr.pl/il-ritorno-d-ulisse-in-patria-s31657",
-      "tk": "https://operakrolewska.pl/repertuar/",
+      "tk": "https://operakrolewska.pl/repetoire/il-ritorno-dulisse-in-patria-claudio-monteverdi-23012027/",
       "s": 8,
       "tier": "worth_it",
       "urg": "one_night",
@@ -6695,6 +6605,10 @@
         [
           "2027-01-23",
           "19:00"
+        ],
+        [
+          "2027-01-24",
+          "19:00"
         ]
       ],
       "run": null,
@@ -6702,7 +6616,7 @@
       "first_seen": "2026-12-29T13:59:22Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-23"
+        "2027-01-24"
       ]
     },
     {
@@ -9072,8 +8986,8 @@
       "new_dates": []
     },
     {
-      "k": "the fairy queen henry purcell|polska opera krolewska",
-      "t": "The Fairy Queen – Henry Purcell",
+      "k": "the fairy queen|polska opera krolewska",
+      "t": "The Fairy Queen — Henry Purcell",
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
@@ -9086,8 +9000,8 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
-      "what": "Henry Purcell's lively Baroque semi-opera performed by Polska Opera Królewska.",
-      "why": "Intimate period staging of Purcell's wit and melody is one of Warsaw's finest Baroque treats.",
+      "what": "Henry Purcell's baroque semi-opera loosely based on Shakespeare, performed by Polska Opera Królewska.",
+      "why": "Period-instrument elegance in an intimate setting makes this a rewarding, English-sung night with Polish surtitles.",
       "perf": [
         [
           "2027-02-06",
@@ -9100,9 +9014,12 @@
       ],
       "run": null,
       "lang": "pl-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
+      "first_seen": "2026-12-29T14:14:22Z",
       "is_new": true,
-      "new_dates": []
+      "new_dates": [
+        "2027-02-06",
+        "2027-02-07"
+      ]
     },
     {
       "k": "motocultor across europe tour 2027 rhapsody of fire serious black supports|klub stodola",
@@ -9537,8 +9454,8 @@
       ]
     },
     {
-      "k": "madrigali guerrieri et amorosi claudio monteverdi|polska opera krolewska",
-      "t": "Madrigali Guerrieri et Amorosi – Claudio Monteverdi",
+      "k": "madrigali guerrieri et amorosi|polska opera krolewska",
+      "t": "Madrigali guerrieri et amorosi — Claudio Monteverdi",
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
@@ -9551,8 +9468,8 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
-      "what": "Claudio Monteverdi's dramatic eighth book of madrigals performed for one evening.",
-      "why": "Bold early-music programming showcasing theatrical Italian Baroque at its sharpest.",
+      "what": "Dramatic vocal evening of Claudio Monteverdi's eighth book of madrigals by Polska Opera Królewska.",
+      "why": "A rare one-night chance to hear Monteverdi's fiery, theatrical madrigals performed with period craft.",
       "perf": [
         [
           "2027-02-13",
@@ -9561,9 +9478,11 @@
       ],
       "run": null,
       "lang": "pl-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
+      "first_seen": "2026-12-29T14:14:22Z",
       "is_new": true,
-      "new_dates": []
+      "new_dates": [
+        "2027-02-13"
+      ]
     },
     {
       "k": "richard spaven quartet|jassmine",
@@ -9762,8 +9681,8 @@
       "new_dates": []
     },
     {
-      "k": "opera z zagrzebia w sercu europy kameralny wieczor operowy goscinny wystep solistow opery chorwackiego teatru narodowego w zagrzebiu|polska opera krolewska",
-      "t": "Opera z Zagrzebia w Sercu Europy (Zagreb Opera Soloists)",
+      "k": "opera z zagrzebia w sercu europy kameralny wieczor operowy|polska opera krolewska",
+      "t": "Opera z Zagrzebia w sercu Europy (Zagreb Chamber Opera)",
       "c": "opera",
       "v": "Polska Opera Królewska",
       "p": "",
@@ -9776,8 +9695,8 @@
       "so": false,
       "tk_st": "available",
       "hrs": "",
-      "what": "Guest chamber opera recital by soloists from the Croatian National Theatre in Zagreb.",
-      "why": "A rare Warsaw appearance by visiting Balkan soloists, though modest in scale.",
+      "what": "Guest chamber recital featuring opera soloists from the Croatian National Theatre in Zagreb.",
+      "why": "Polite international exchange with solid vocal chops, though more for dedicated opera buffs than general audiences.",
       "perf": [
         [
           "2027-02-14",
@@ -9786,9 +9705,11 @@
       ],
       "run": null,
       "lang": "pl-sub",
-      "first_seen": "2026-12-29T13:39:33Z",
+      "first_seen": "2026-12-29T14:14:22Z",
       "is_new": true,
-      "new_dates": []
+      "new_dates": [
+        "2027-02-14"
+      ]
     },
     {
       "k": "julian lage|klub stodola",
