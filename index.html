@@ -203,6 +203,11 @@ details.row[open] .what,article.row .what{display:block;overflow:visible}
 .links a:hover{background:var(--wash);text-decoration:none}
 .links a.pri{background:var(--ink);border-color:var(--ink);color:var(--page)}
 .links a.pri:hover{opacity:.86}
+.links button.linkbtn{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border:1px solid var(--hairline);border-radius:999px;font-size:13px;font-weight:600;color:var(--muted);background:transparent;cursor:pointer}
+.links button.linkbtn:hover{background:var(--wash);color:var(--ink)}
+.links button.unhidebtn{color:var(--ok);border-color:var(--ok)}
+.links button.unhidebtn:hover{background:var(--wash);color:var(--ok)}
+.hidden-banner{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin-top:12px;padding:10px 14px;border:1px solid var(--hairline);background:var(--surface);border-radius:12px;font-size:13.5px;color:var(--ink2)}
 
 /* boxed highlights */
 .lead{background:var(--surface);border:1px solid var(--hairline);border-radius:14px;padding:2px 14px 4px;margin-top:4px;overflow:hidden}
@@ -271,8 +276,9 @@ dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(3px);-webkit-ba
 .skel-meta{height:13px;width:48%}
 
 /* toast */
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--ink);color:var(--page);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:100;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--ink);color:var(--page);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:100;max-width:calc(100vw - 32px);display:inline-flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{border:0;background:none;color:var(--gold);font-weight:700;cursor:pointer;padding:2px 4px;text-decoration:underline;text-underline-offset:2px}
 
 /* install guide inside dialog */
 .inst-steps{margin:14px 0 6px;padding:0;list-style:none;display:grid;gap:12px}
@@ -365,6 +371,7 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
       <button class="tbtn" type="button" id="togAvail" aria-pressed="false">🎟️ Available</button>
       <button class="tbtn saved-pill" type="button" id="togSaved" aria-pressed="false" hidden>♥ Saved (0)</button>
       <button class="tbtn" type="button" id="shareSavedBtn" hidden>Share shortlist</button>
+      <button class="tbtn" type="button" id="togHidden" aria-pressed="false" hidden>Hidden (0)</button>
       <select class="venue-sel" id="venueSel" aria-label="Filter by venue"><option value="">All venues</option></select>
       <input class="search-in" id="searchIn" type="search" placeholder="Search title, venue, artist…" aria-label="Search events">
       <button class="clear-btn" id="clearBtn" type="button" hidden>Reset</button>
@@ -376,6 +383,14 @@ footer .fr{display:flex;gap:8px 10px;flex-wrap:wrap;align-items:center}
     <span class="shared-actions">
       <button class="iconbtn pri" type="button" id="saveSharedAllBtn">Save all to mine</button>
       <button class="iconbtn" type="button" id="exitSharedBtn">Browse full radar</button>
+    </span>
+  </div>
+
+  <div class="hidden-banner" id="hiddenBanner" hidden>
+    <span id="hiddenLabel">Hidden events</span>
+    <span class="shared-actions">
+      <button class="iconbtn" type="button" id="unhideAllBtn">Unhide all</button>
+      <button class="iconbtn pri" type="button" id="exitHiddenBtn">Back to radar</button>
     </span>
   </div>
 
@@ -465,18 +480,26 @@ const WEEKEND_RANGE=(()=>{
 const NEXT7_END=addD(T,6);
 const CAL_OPEN_WEEKS=5, LEAD_N=6, TOP=9;
 
-let D=null, ALL=[], ORIG={}, SAVED=new Set();
-const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,sharedKeys:[],venue:"",q:"",calAll:false};
+let D=null, ALL=[], ORIG={}, SAVED=new Set(), HIDDEN=new Set(), openDayDate=null;
+const state={qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,onlyHidden:false,sharedKeys:[],venue:"",q:"",calAll:false};
 
-// Toast notification
+// Toast notification (supports optional Undo callback)
 let toastTimer=null;
-function showToast(msg){
+function showToast(msg, undoFn){
   const el=document.getElementById("toast");
   if(!el) return;
-  el.textContent=msg;
+  el.innerHTML=`<span>${esc(msg)}</span>`+(undoFn?`<button type="button" id="toastUndo">Undo</button>`:"");
+  if(undoFn){
+    const ub=document.getElementById("toastUndo");
+    if(ub) ub.addEventListener("click",()=>{
+      clearTimeout(toastTimer);
+      el.classList.remove("show");
+      undoFn();
+    },{once:true});
+  }
   el.classList.add("show");
   clearTimeout(toastTimer);
-  toastTimer=setTimeout(()=>el.classList.remove("show"),2200);
+  toastTimer=setTimeout(()=>el.classList.remove("show"),undoFn?4000:2200);
 }
 
 // Theme + dynamic status bar theme-color
@@ -559,7 +582,7 @@ if("serviceWorker" in navigator){
   });
 })();
 
-// Saved shortlist
+// Saved shortlist & per-device hidden events
 (function loadSaved(){
   try{
     const raw=JSON.parse(localStorage.getItem("wcr-saved")||"[]");
@@ -568,6 +591,15 @@ if("serviceWorker" in navigator){
 })();
 function persistSaved(){
   try{ localStorage.setItem("wcr-saved",JSON.stringify([...SAVED])); }catch(_){}
+}
+(function loadHidden(){
+  try{
+    const raw=JSON.parse(localStorage.getItem("wcr-hidden")||"[]");
+    if(Array.isArray(raw)) HIDDEN=new Set(raw);
+  }catch(_){}
+})();
+function persistHidden(){
+  try{ localStorage.setItem("wcr-hidden",JSON.stringify([...HIDDEN])); }catch(_){}
 }
 
 // Filters from URL query params first, then localStorage
@@ -618,7 +650,7 @@ const lgroup=p=>(LANG[p.lang]||["",""])[1];
 const isNewDrop=p=>Boolean(p.is_new||(p.new_dates&&p.new_dates.length));
 const isMustSee=p=>p.tier==="must_see"||p.s>=TOP;
 const tierMatch=p=>{
-  if(state.onlySaved) return true;
+  if(state.onlySaved||state.onlyHidden) return true;
   if(state.qtier==="must_see") return isMustSee(p);
   if(state.qtier==="curated") return p.s>=8;
   return true;
@@ -642,6 +674,8 @@ const matchesWhen=p=>{
 };
 const baseMatch=p=>{
   if(state.sharedKeys.length) return state.sharedKeys.includes(p.k);
+  if(state.onlyHidden) return HIDDEN.has(p.k);
+  if(HIDDEN.has(p.k)) return false;
   if(state.onlySaved&&!SAVED.has(p.k)) return false;
   if(!tierMatch(p)) return false;
   if(state.type!=="all"&&p.c!==state.type) return false;
@@ -725,7 +759,11 @@ function row(p,d,tm,o){
     p.u?A(p.u,tix?"Event page":"Event page & tickets",tix?"":"pri"):"",
     listen?A(listen,"Listen ↗"):"",
     p.v?A(maps,"Map"):"",
-    (!p.run&&d)?A(calLink(p,d,tm),"Add to calendar"):""].filter(Boolean).join("");
+    (!p.run&&d)?A(calLink(p,d,tm),"Add to calendar"):"",
+    HIDDEN.has(p.k)
+      ?`<button class="linkbtn unhidebtn" type="button" data-unhide="${esc(p.k)}">Unhide</button>`
+      :`<button class="linkbtn hidebtn" type="button" data-hide="${esc(p.k)}">Hide</button>`
+  ].filter(Boolean).join("");
   const saved=SAVED.has(p.k);
   const rowCls=`row c-${p.c}${must?" is-must":""}${p.so?" is-so":""}`;
   const saveBtn=`<button class="savebtn" type="button" data-save="${esc(p.k)}" aria-pressed="${saved}" aria-label="${saved?"Remove from shortlist":"Save to shortlist"}" title="${saved?"Saved":"Save to shortlist"}">${saved?"♥":"♡"}</button>`;
@@ -755,7 +793,7 @@ function onDay(d){
 function lastDay(){ let l=T; shown().forEach(p=>{ if(!p.run&&p.perf.length){ const e=p.perf[p.perf.length-1][0]; if(e>l) l=e; } }); return l; }
 
 function renderDrops(){
-  if(D._isBaseline||state.onlySaved) return "";
+  if(D._isBaseline||state.onlySaved||state.onlyHidden) return "";
   const list=shown().filter(p=>isNewDrop(p)&&!p.so).slice(0,8);
   if(!list.length) return "";
   const cards=list.map(p=>{
@@ -768,7 +806,7 @@ function renderDrops(){
 
 const LEAD_KINDS=["opera","ballet","concert","music","club","theatre","exhibition"];
 function renderLead(){
-  if(state.type==="exhibition"||state.onlySaved) return "";
+  if(state.type==="exhibition"||state.onlySaved||state.onlyHidden) return "";
   const en=p=>lgroup(p)==="en"?0:1;
   const firstPerf=p=>perfInRange(p)[0]||p.perf[0];
   const soon=p=>p.run?p.run[1]:(firstPerf(p)?firstPerf(p)[0]:"9999");
@@ -794,7 +832,7 @@ function renderLead(){
 
 function renderCal(){
   const dated=shown().filter(p=>!p.run&&p.perf.length);
-  if(!dated.length||state.when!=="all"||state.onlySaved) return "";
+  if(!dated.length||state.when!=="all"||state.onlySaved||state.onlyHidden) return "";
   const last=lastDay(), weeks=[]; for(let s=MON0;s<=last;s=addD(s,7)) weeks.push(s);
   if(!weeks.length) return "";
   const vis=state.calAll?weeks:weeks.slice(0,CAL_OPEN_WEEKS), hidden=weeks.length-vis.length;
@@ -879,6 +917,7 @@ function secondaryActiveCount(){
   if(state.onlyNew) n++;
   if(state.onlyAvail) n++;
   if(state.onlySaved) n++;
+  if(state.onlyHidden) n++;
   if(state.venue) n++;
   if(state.q.trim()) n++;
   return n;
@@ -910,13 +949,14 @@ function renderSummaryAndJump(){
 }
 
 function renderControls(){
+  const visAll=ALL.filter(p=>!HIDDEN.has(p.k));
   const qCounts={
-    must_see:ALL.filter(isMustSee).length,
-    curated:ALL.filter(p=>p.s>=8).length,
-    all:ALL.length
+    must_see:visAll.filter(isMustSee).length,
+    curated:visAll.filter(p=>p.s>=8).length,
+    all:visAll.length
   };
   document.getElementById("qtiers").innerHTML=QTIERS
-    .map(([k,l])=>`<button type="button" data-q="${k}" aria-pressed="${!state.onlySaved&&k===state.qtier}">${l} <span class="qcnt">${qCounts[k]}</span></button>`).join("");
+    .map(([k,l])=>`<button type="button" data-q="${k}" aria-pressed="${!state.onlySaved&&!state.onlyHidden&&k===state.qtier}">${l} <span class="qcnt">${qCounts[k]}</span></button>`).join("");
   const have=new Set(ALL.map(p=>p.c));
   if(state.type!=="all"&&!have.has(state.type)) state.type="all";
   document.getElementById("types").innerHTML=TYPES.filter(([k])=>k==="all"||have.has(k))
@@ -935,6 +975,16 @@ function renderControls(){
   savedBtn.setAttribute("aria-pressed",String(state.onlySaved));
   document.getElementById("shareSavedBtn").hidden=SAVED.size===0;
   document.getElementById("savedPollBtn").hidden=SAVED.size===0;
+
+  const hidBtn=document.getElementById("togHidden");
+  hidBtn.hidden=HIDDEN.size===0&&!state.onlyHidden;
+  hidBtn.textContent=`Hidden (${HIDDEN.size})`;
+  hidBtn.setAttribute("aria-pressed",String(state.onlyHidden));
+  const hb=document.getElementById("hiddenBanner");
+  if(hb){
+    hb.hidden=!state.onlyHidden;
+    if(!hb.hidden) document.getElementById("hiddenLabel").textContent=`Hidden events · ${HIDDEN.size}`;
+  }
 
   const sb=document.getElementById("sharedBanner");
   if(sb){
@@ -979,14 +1029,52 @@ function openSpan(a,b,title){
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
   dlg.scrollTop=0;
 }
-function openDay(d){ const n=dleft(d); openSpan(d,d,(n===0?"Today · ":n===1?"Tomorrow · ":"")+day(d)); }
+function openDay(d){ openDayDate=d; const n=dleft(d); openSpan(d,d,(n===0?"Today · ":n===1?"Tomorrow · ":"")+day(d)); }
 function shut(){ if(dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
-dlg.addEventListener("close",()=>{ document.documentElement.style.overflow=""; });
+dlg.addEventListener("close",()=>{ document.documentElement.style.overflow=""; openDayDate=null; });
 dlg.addEventListener("click",e=>{
   const sb=e.target.closest("[data-save]");
   if(sb){ e.preventDefault(); e.stopPropagation(); toggleSave(sb.dataset.save); return; }
+  const hb=e.target.closest("[data-hide]");
+  if(hb){ e.preventDefault(); e.stopPropagation(); hideEvent(hb.dataset.hide); return; }
+  const ub=e.target.closest("[data-unhide]");
+  if(ub){ e.preventDefault(); e.stopPropagation(); unhideEvent(ub.dataset.unhide); return; }
   if(e.target===dlg||e.target.closest(".dclose")) shut();
 });
+
+function refreshOpenDay(){
+  if(!openDayDate||!dlg.open) return;
+  const {nights}=onDay(openDayDate);
+  if(nights.length) openDay(openDayDate);
+  else shut();
+}
+function hideEvent(key){
+  const wasSaved=SAVED.has(key);
+  HIDDEN.add(key);
+  if(wasSaved){ SAVED.delete(key); persistSaved(); }
+  persistHidden();
+  renderControls();
+  render();
+  refreshOpenDay();
+  showToast("Hidden",()=>{
+    HIDDEN.delete(key);
+    if(wasSaved){ SAVED.add(key); persistSaved(); }
+    persistHidden();
+    renderControls();
+    render();
+    refreshOpenDay();
+    showToast("Restored");
+  });
+}
+function unhideEvent(key){
+  HIDDEN.delete(key);
+  persistHidden();
+  if(HIDDEN.size===0) state.onlyHidden=false;
+  renderControls();
+  render();
+  refreshOpenDay();
+  showToast("Restored");
+}
 
 function toggleSave(key){
   const adding=!SAVED.has(key);
@@ -1013,14 +1101,29 @@ document.getElementById("fmoreBtn").addEventListener("click",()=>{
 document.querySelector(".bar").addEventListener("click",e=>{
   if(!D) return;
   const q=e.target.closest("[data-q]"), t=e.target.closest("[data-t]"), l=e.target.closest("[data-l]"), w=e.target.closest("[data-w]");
-  if(q){ state.qtier=q.dataset.q; state.onlySaved=false; update(); }
+  if(q){ state.qtier=q.dataset.q; state.onlySaved=false; state.onlyHidden=false; update(); }
   else if(t){ state.type=t.dataset.t; update(); }
   else if(l){ state.lang=l.dataset.l; update(); }
   else if(w){ state.when=w.dataset.w; update(); }
 });
 document.getElementById("togNew").addEventListener("click",()=>{ if(!D) return; state.onlyNew=!state.onlyNew; update(); });
 document.getElementById("togAvail").addEventListener("click",()=>{ if(!D) return; state.onlyAvail=!state.onlyAvail; update(); });
-document.getElementById("togSaved").addEventListener("click",()=>{ if(!D) return; state.onlySaved=!state.onlySaved; update(); });
+document.getElementById("togSaved").addEventListener("click",()=>{ if(!D) return; state.onlySaved=!state.onlySaved; if(state.onlySaved) state.onlyHidden=false; update(); });
+document.getElementById("togHidden").addEventListener("click",()=>{ if(!D) return; state.onlyHidden=!state.onlyHidden; if(state.onlyHidden) state.onlySaved=false; update(); });
+document.getElementById("unhideAllBtn").addEventListener("click",()=>{
+  if(!D||!HIDDEN.size) return;
+  const prev=[...HIDDEN];
+  HIDDEN.clear();
+  persistHidden();
+  state.onlyHidden=false;
+  update();
+  showToast(`Restored ${prev.length} ${prev.length===1?"event":"events"}`);
+});
+document.getElementById("exitHiddenBtn").addEventListener("click",()=>{
+  if(!D) return;
+  state.onlyHidden=false;
+  update();
+});
 document.getElementById("venueSel").addEventListener("change",e=>{ if(!D) return; state.venue=e.target.value; update(); });
 let qTimer=null;
 document.getElementById("searchIn").addEventListener("input",e=>{
@@ -1031,7 +1134,7 @@ document.getElementById("searchIn").addEventListener("input",e=>{
 });
 document.getElementById("clearBtn").addEventListener("click",()=>{
   if(!D) return;
-  Object.assign(state,{qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,sharedKeys:[],venue:"",q:""});
+  Object.assign(state,{qtier:"curated",type:"all",lang:"all",when:"all",onlyNew:false,onlyAvail:false,onlySaved:false,onlyHidden:false,sharedKeys:[],venue:"",q:""});
   update();
 });
 document.getElementById("saveSharedAllBtn").addEventListener("click",()=>{
@@ -1072,6 +1175,10 @@ document.getElementById("shareSavedBtn").addEventListener("click",()=>{
 document.getElementById("main").addEventListener("click",e=>{
   const sb=e.target.closest("[data-save]");
   if(sb){ e.preventDefault(); e.stopPropagation(); toggleSave(sb.dataset.save); return; }
+  const hb=e.target.closest("[data-hide]");
+  if(hb){ e.preventDefault(); e.stopPropagation(); hideEvent(hb.dataset.hide); return; }
+  const ub=e.target.closest("[data-unhide]");
+  if(ub){ e.preventDefault(); e.stopPropagation(); unhideEvent(ub.dataset.unhide); return; }
   const d=e.target.closest("[data-day]"); if(d){ openDay(d.dataset.day); return; }
   const l=e.target.closest("[data-l]"); if(l){ state.lang=l.dataset.l; update(); return; }
   if(e.target.id==="calMore"||e.target.id==="calLess"){ state.calAll=e.target.id==="calMore"; render(); }
@@ -1133,11 +1240,14 @@ function loadProgramme(isRefresh){
     ALL=(D.picks||[])
       .map(p=>Object.assign({},p,{perf:(p.perf||[]).filter(x=>x[0]>=T)}))
       .filter(p=>p.run?p.run[1]>=T:p.perf.length>0);
-    // Drop saved IDs that no longer exist in the radar
+    // Drop saved & hidden IDs that no longer exist in the radar
     const validKeys=new Set(ALL.map(p=>p.k));
     const before=SAVED.size;
     SAVED.forEach(k=>{ if(!validKeys.has(k)) SAVED.delete(k); });
     if(SAVED.size!==before) persistSaved();
+    const hBefore=HIDDEN.size;
+    HIDDEN.forEach(k=>{ if(!validKeys.has(k)) HIDDEN.delete(k); });
+    if(HIDDEN.size!==hBefore) persistHidden();
 
     const newCnt=ALL.filter(p=>p.is_new).length;
     D._isBaseline=ALL.length>20&&(newCnt/ALL.length)>0.8;
