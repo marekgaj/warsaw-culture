@@ -1,16 +1,16 @@
 {
   "built": "2026-12-29",
-  "built_at": "2026-12-29T15:07:49Z",
+  "built_at": "2026-12-29T15:10:12Z",
   "weeks": 16,
-  "sources_ok": 25,
-  "sources_total": 25,
+  "sources_ok": 24,
+  "sources_total": 24,
   "default_tier": "curated",
   "stats": {
-    "total": 346,
-    "must_see": 51,
-    "curated_8plus": 185,
-    "top_picks": 51,
-    "new_drops": 346,
+    "total": 338,
+    "must_see": 50,
+    "curated_8plus": 180,
+    "top_picks": 50,
+    "new_drops": 338,
     "coming_soon": 3,
     "sold_out": 15
   },
@@ -862,36 +862,6 @@
       ]
     },
     {
-      "k": "jasna 1 nye|jasna 1",
-      "t": "Jasna 1 NYE",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/jasna-1-nye-2/",
-      "tk": "https://jasna1.com/event/jasna-1-nye-2/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Three-room New Year's Eve rave headlined by Belgian pioneer CJ Bolland, Estella Boersma, and Jasna 1 residents.",
-      "why": "Far better curated than typical Warsaw NYE parties, anchored by a rave legend and a sharp local roster.",
-      "perf": [
-        [
-          "2026-12-31",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "magiczna rana|studio teatrgaleria",
       "t": "Magiczna rana (The Magic Wound)",
       "c": "theatre",
@@ -1314,36 +1284,6 @@
         "2027-02-05",
         "2027-02-06"
       ]
-    },
-    {
-      "k": "avanti 5 0 benefit for feminoteka|jasna 1",
-      "t": "Avanti 5.0 – Benefit for Feminoteka",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/avanti-5-0-benefit-for-feminoteka/",
-      "tk": "https://jasna1.com/event/avanti-5-0-benefit-for-feminoteka/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Charity club and live night supporting Feminoteka with 2k88, Marysia Osu, Aleksandra Slyż & Alex Freiheit, and Elijah Minnelli.",
-      "why": "A stacked snapshot of Warsaw's sharpest experimental and club talent playing for a worthy cause.",
-      "perf": [
-        [
-          "2027-01-02",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "eks|teatr ateneum im stefana jaracza",
@@ -1830,38 +1770,6 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
-    },
-    {
-      "k": "jasna 4 all|jasna 1",
-      "t": "Jasna 4 All: Allstars",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/jasna-4-all-allstars/",
-      "tk": "https://jasna1.com/event/jasna-4-all-allstars/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Local resident showcase at Jasna 1 featuring Tamaz, Marcuccio, SBTM, Kata (live), and Nøiseia.",
-      "why": "Solid homegrown electronic night on a great sound system, though lacking a standout international draw.",
-      "perf": [
-        [
-          "2027-01-05",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-05"
-      ]
     },
     {
       "k": "kto chce byc zydem|teatr wspolczesny",
@@ -2854,36 +2762,6 @@
         "2027-01-10",
         "2027-01-12"
       ]
-    },
-    {
-      "k": "j1 emaho presents|jasna 1",
-      "t": "J1: Emaho! Presents Raär",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/j1-emaho-presents/",
-      "tk": "https://jasna1.com/event/j1-emaho-presents/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Emaho! collective showcase headlined by French lo-fi electro and techno producer Raär alongside local DJs.",
-      "why": "A solid mid-tier booking worth checking on a free night if you like gritty French club sounds.",
-      "perf": [
-        [
-          "2027-01-08",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "lalka 89 kapitalistyczna komedia romantyczna|teatr rampa",
@@ -4695,36 +4573,6 @@
       "new_dates": []
     },
     {
-      "k": "j1 warsaw united 3 0 edykt narocz13 wireframe belkot|jasna 1",
-      "t": "J1: Warsaw United 3.0",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/j1-warsaw-united-3-0-%e2%9c%a9-edykt-x-narocz13-x-wireframe-x-belkot/",
-      "tk": "https://jasna1.com/event/j1-warsaw-united-3-0-%e2%9c%a9-edykt-x-narocz13-x-wireframe-x-belkot/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Four-collective marathon (Edykt, Narocz13, Wireframe, Bełkot) featuring Chino, 997, and a huge roster of local live acts.",
-      "why": "Heavy on local Warsaw collectives rather than touring names, though Chino live and the energy make it browsable.",
-      "perf": [
-        [
-          "2027-01-15",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "nie tylko o milosci recital zbigniewa zamachowskiego|teatr polonia",
       "t": "Nie tylko o miłości: Zbigniew Zamachowski",
       "c": "concert",
@@ -4910,44 +4758,6 @@
         [
           "2027-01-16",
           "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "j1|jasna 1",
-      "t": "Jasna 1: Anthony Rother, DJ Mell G & Olivia",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/j1-14/",
-      "tk": "https://jasna1.com/event/j1-14/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Multi-date club run pairing German electro veteran Anthony Rother with DJ Mell G, Olivia, and Błażej Malinowski b2b Spectribe.",
-      "why": "Top-shelf electro and hypnotic techno curation that plays directly to Jasna 1's rooms.",
-      "perf": [
-        [
-          "2027-01-16",
-          "23:00"
-        ],
-        [
-          "2027-01-22",
-          "23:00"
-        ],
-        [
-          "2027-01-23",
-          "23:00"
         ]
       ],
       "run": null,
@@ -8250,36 +8060,6 @@
       ]
     },
     {
-      "k": "j1 guest list|jasna 1",
-      "t": "J1: Guest List – Mala",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/j1-guest-list-2/",
-      "tk": "https://jasna1.com/event/j1-guest-list-2/",
-      "s": 9,
-      "tier": "must_see",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Dubstep pioneer and Deep Medi boss Mala plays Jasna 1 alongside Dobrawka, Hermeneia, and Praga Express.",
-      "why": "A rare, unmissable Warsaw booking for a true UK bass legend on one of the city's best sound systems.",
-      "perf": [
-        [
-          "2027-01-29",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
       "k": "akropolis nasze|teatr polski w warszawie",
       "t": "Akropolis nasze (Our Akropolis)",
       "c": "theatre",
@@ -8870,36 +8650,6 @@
         "2027-01-30",
         "2027-01-31"
       ]
-    },
-    {
-      "k": "j1 shadows|jasna 1",
-      "t": "J1: Shadows – Setaoc Mass & Phara present Seconds",
-      "c": "club",
-      "v": "Jasna 1",
-      "p": "",
-      "u": "https://jasna1.com/event/j1-shadows-4/",
-      "tk": "https://jasna1.com/event/j1-shadows-4/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Hypnotic techno showcase bringing Setaoc Mass and Phara's collaborative Seconds project with Anika Kunst and MKO.",
-      "why": "Focused, high-caliber European techno booking tailored for purists rather than festival tourists.",
-      "perf": [
-        [
-          "2027-01-30",
-          "23:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "black veil brides|klub stodola",
