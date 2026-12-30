@@ -1,6 +1,6 @@
 {
   "built": "2026-12-30",
-  "built_at": "2026-12-30T15:22:36Z",
+  "built_at": "2026-12-30T22:16:49Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
@@ -12,7 +12,7 @@
     "top_picks": 51,
     "new_drops": 304,
     "coming_soon": 3,
-    "sold_out": 9
+    "sold_out": 8
   },
   "picks": [
     {
@@ -27,8 +27,8 @@
       "tier": "must_see",
       "urg": "fast_sellout",
       "top": true,
-      "so": true,
-      "tk_st": "sold_out",
+      "so": false,
+      "tk_st": "available",
       "hrs": "",
       "free": "",
       "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
@@ -133,7 +133,7 @@
       "v": "STUDIO teatrgaleria",
       "p": "",
       "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3972&ter_idt=381ef811d600e8ffc07d5eab4dd86464",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -147,8 +147,7 @@
       "perf": [
         [
           "2026-12-30",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3972&ter_idt=381ef811d600e8ffc07d5eab4dd86464"
+          "19:00"
         ],
         [
           "2027-01-03",
@@ -372,7 +371,7 @@
       "v": "Teatr Polonia",
       "p": "",
       "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1002526",
+      "tk": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
       "s": 7,
       "tier": "radar",
       "urg": "",
