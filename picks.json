@@ -1,49 +1,69 @@
 {
-  "built": "2026-12-29",
-  "built_at": "2026-12-29T22:18:05Z",
+  "built": "2026-12-30",
+  "built_at": "2026-12-30T15:22:36Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
-    "total": 303,
+    "total": 304,
     "must_see": 51,
-    "curated_8plus": 179,
+    "curated_8plus": 181,
     "top_picks": 51,
-    "new_drops": 303,
+    "new_drops": 304,
     "coming_soon": 3,
-    "sold_out": 10
+    "sold_out": 9
   },
   "picks": [
     {
-      "k": "23 i pol godziny|teatr wspolczesny",
-      "t": "23 i pół godziny",
+      "k": "bracia lehman|teatr wspolczesny",
+      "t": "Bracia Lehman (The Lehman Trilogy)",
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://wspolczesny.pl/spektakle/23-i-pol-godziny/",
-      "tk": "https://wspolczesny.pl/spektakle/23-i-pol-godziny/",
-      "s": 8,
-      "tier": "worth_it",
+      "u": "https://wspolczesny.pl/spektakle/bracia-lehman/",
+      "tk": "https://wspolczesny.pl/spektakle/bracia-lehman/",
+      "s": 9,
+      "tier": "must_see",
       "urg": "fast_sellout",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
+      "top": true,
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
       "free": "",
-      "what": "Polish-language contemporary drama directed by Jarosław Tumidajski at Teatr Współczesny.",
-      "why": "Sold out across all three dates—a strong, well-crafted repertory night worth grabbing on returns.",
+      "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
+      "why": "Monumental text, flagship Warsaw ensemble, and eight straight sold-out nights—hunt returns immediately.",
       "perf": [
         [
-          "2026-12-29",
+          "2026-12-30",
           "19:00"
         ],
         [
-          "2027-01-13",
+          "2026-12-31",
           "19:00"
         ],
         [
-          "2027-01-14",
+          "2027-01-02",
+          "19:00"
+        ],
+        [
+          "2027-01-03",
+          "17:00"
+        ],
+        [
+          "2027-01-05",
+          "19:00"
+        ],
+        [
+          "2027-01-19",
+          "19:00"
+        ],
+        [
+          "2027-01-20",
+          "19:00"
+        ],
+        [
+          "2027-01-21",
           "19:00"
         ]
       ],
@@ -52,8 +72,12 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
-        "2027-01-13",
-        "2027-01-14"
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-05",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21"
       ]
     },
     {
@@ -75,10 +99,6 @@
       "what": "Sławomir Narloch stages a theatrical take on the lives of Polish rural women at Teatr Współczesny.",
       "why": "Ambitious adaptation of a major Polish cultural topic at one of Warsaw's sharpest repertory houses.",
       "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ],
         [
           "2026-12-30",
           "19:00"
@@ -126,10 +146,6 @@
       "why": "Consistently rewarding modern Warsaw theatre at a top venue with sharp artistic curation.",
       "perf": [
         [
-          "2026-12-29",
-          "19:00"
-        ],
-        [
           "2026-12-30",
           "19:00",
           "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3972&ter_idt=381ef811d600e8ffc07d5eab4dd86464"
@@ -138,6 +154,10 @@
           "2027-01-03",
           "16:30",
           "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139"
+        ],
+        [
+          "2027-02-20",
+          "16:00"
         ],
         [
           "2027-03-29",
@@ -150,7 +170,7 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
-        "2027-03-29"
+        "2027-02-20"
       ]
     },
     {
@@ -172,10 +192,6 @@
       "what": "Contemporary Polish drama directed by acclaimed filmmaker Bartek Konopka at Teatr Ateneum.",
       "why": "A strong directorial draw at a storied repertory house makes this a solid Warsaw theatre night.",
       "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ],
         [
           "2026-12-30",
           "19:00"
@@ -217,10 +233,6 @@
       "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
       "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
       "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ],
         [
           "2026-12-30",
           "19:00"
@@ -354,181 +366,6 @@
       ]
     },
     {
-      "k": "grzegorz turnau|jassmine",
-      "t": "Grzegorz Turnau",
-      "c": "music",
-      "v": "Jassmine",
-      "p": "",
-      "u": "https://jassmine.com/concert/grzegorz-turnau-10/",
-      "tk": "https://jassmine.com/concert/grzegorz-turnau-10/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Intimate club set by beloved Polish poetic singer-songwriter Grzegorz Turnau.",
-      "why": "Warm treat for Polish-speaking fans of classic songcraft, already sold out.",
-      "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "otworz oczy|teatr polski w warszawie",
-      "t": "Otwórz oczy",
-      "c": "theatre",
-      "v": "Teatr Polski w Warszawie",
-      "p": "",
-      "u": "https://e-teatr.pl/otworz-oczy-s31159",
-      "tk": "https://www.teatrpolski.waw.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Igor Gorzkowski directs a Polish-language drama on the classical stage of Teatr Polski.",
-      "why": "Respected director and only two upcoming dates make it a solid radar pick for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-29",
-          "19:30"
-        ],
-        [
-          "2026-12-30",
-          "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "zapetlona|teatr polonia",
-      "t": "Zapętlona",
-      "c": "theatre",
-      "v": "Teatr Polonia",
-      "p": "",
-      "u": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
-      "tk": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Krystyna Janda directs this Polish-language chamber play at her own Teatr Polonia.",
-      "why": "Dependable mid-tier boulevard theatre for Polish speakers, if rarely artistically adventurous.",
-      "perf": [
-        [
-          "2026-12-29",
-          "19:00"
-        ],
-        [
-          "2027-01-08",
-          "19:00"
-        ],
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-02-24",
-          "19:00"
-        ],
-        [
-          "2027-02-25",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "bracia lehman|teatr wspolczesny",
-      "t": "Bracia Lehman (The Lehman Trilogy)",
-      "c": "theatre",
-      "v": "Teatr Współczesny",
-      "p": "",
-      "u": "https://wspolczesny.pl/spektakle/bracia-lehman/",
-      "tk": "https://wspolczesny.pl/spektakle/bracia-lehman/",
-      "s": 9,
-      "tier": "must_see",
-      "urg": "fast_sellout",
-      "top": true,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
-      "why": "Monumental text, flagship Warsaw ensemble, and eight straight sold-out nights—hunt returns immediately.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "17:00"
-        ],
-        [
-          "2027-01-05",
-          "19:00"
-        ],
-        [
-          "2027-01-19",
-          "19:00"
-        ],
-        [
-          "2027-01-20",
-          "19:00"
-        ],
-        [
-          "2027-01-21",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-05",
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21"
-      ]
-    },
-    {
       "k": "co po grace|teatr polonia",
       "t": "Co po Grace?",
       "c": "theatre",
@@ -566,6 +403,36 @@
         [
           "2027-02-17",
           "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "otworz oczy|teatr polski w warszawie",
+      "t": "Otwórz oczy",
+      "c": "theatre",
+      "v": "Teatr Polski w Warszawie",
+      "p": "",
+      "u": "https://e-teatr.pl/otworz-oczy-s31159",
+      "tk": "https://www.teatrpolski.waw.pl/repertuar",
+      "s": 7,
+      "tier": "radar",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Igor Gorzkowski directs a Polish-language drama on the classical stage of Teatr Polski.",
+      "why": "Respected director and only two upcoming dates make it a solid radar pick for Polish speakers.",
+      "perf": [
+        [
+          "2026-12-30",
+          "19:30"
         ]
       ],
       "run": null,
@@ -2512,6 +2379,48 @@
       ]
     },
     {
+      "k": "zapetlona|teatr polonia",
+      "t": "Zapętlona",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.teatrpolonia.pl/event-data/5077/zapetlona",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/988398",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Krystyna Janda directs this Polish-language chamber play at her own Teatr Polonia.",
+      "why": "Dependable mid-tier boulevard theatre for Polish speakers, if rarely artistically adventurous.",
+      "perf": [
+        [
+          "2027-01-08",
+          "19:00"
+        ],
+        [
+          "2027-01-09",
+          "19:00"
+        ],
+        [
+          "2027-02-24",
+          "19:00"
+        ],
+        [
+          "2027-02-25",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
       "k": "byk|studio teatrgaleria",
       "t": "Byk (The Bull)",
       "c": "theatre",
@@ -3142,6 +3051,43 @@
       "new_dates": []
     },
     {
+      "k": "23 i pol godziny|teatr wspolczesny",
+      "t": "23 i pół godziny",
+      "c": "theatre",
+      "v": "Teatr Współczesny",
+      "p": "",
+      "u": "https://e-teatr.pl/23-i-pol-godziny-s30818",
+      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "fast_sellout",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Polish-language contemporary drama directed by Jarosław Tumidajski at Teatr Współczesny.",
+      "why": "Sold out across all three dates—a strong, well-crafted repertory night worth grabbing on returns.",
+      "perf": [
+        [
+          "2027-01-13",
+          "19:00"
+        ],
+        [
+          "2027-01-14",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-13",
+        "2027-01-14"
+      ]
+    },
+    {
       "k": "milosc od ostatniego wejrzenia|teatr dramatyczny",
       "t": "Miłość od ostatniego wejrzenia",
       "c": "theatre",
@@ -3246,8 +3192,7 @@
         ],
         [
           "2027-01-15",
-          "19:00",
-          "https://bilety.nowyteatr.org/nienumerowane.html?id=3147&idt=ed197831ff33c1e3d10d951b18a21161"
+          "19:00"
         ]
       ],
       "run": null,
@@ -8656,6 +8601,14 @@
           "2027-02-14",
           "19:00",
           "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4177&ter_idt=884a072770558b3876143a915bb23431"
+        ],
+        [
+          "2027-02-27",
+          "19:00"
+        ],
+        [
+          "2027-02-28",
+          "17:00"
         ]
       ],
       "run": null,
@@ -8663,9 +8616,8 @@
       "first_seen": "2026-12-29T14:54:31Z",
       "is_new": true,
       "new_dates": [
-        "2027-02-12",
-        "2027-02-13",
-        "2027-02-14"
+        "2027-02-27",
+        "2027-02-28"
       ]
     },
     {
@@ -9531,45 +9483,6 @@
       "new_dates": []
     },
     {
-      "k": "piekny poczatek|studio teatrgaleria",
-      "t": "Piękny początek",
-      "c": "theatre",
-      "v": "STUDIO teatrgaleria",
-      "p": "",
-      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/piekny-poczatek/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4205&ter_idt=478419e17944d6605791ec1f99b75311",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Two-date contemporary repertoire production at Studio Teatrgaleria.",
-      "why": "Decent mid-tier house option, less urgent than Studio's bigger draws.",
-      "perf": [
-        [
-          "2027-02-20",
-          "16:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4205&ter_idt=478419e17944d6605791ec1f99b75311"
-        ],
-        [
-          "2027-02-21",
-          "16:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4206&ter_idt=880fb1a3ac07c03058650b3148a92667"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-02-20",
-        "2027-02-21"
-      ]
-    },
-    {
       "k": "bach wodecki polska muzyka filmowa|filharmonia narodowa",
       "t": "Bach–Wodecki: Polska Muzyka Filmowa",
       "c": "concert",
@@ -9598,6 +9511,40 @@
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
+    },
+    {
+      "k": "piekny poczatek|studio teatrgaleria",
+      "t": "Piękny początek",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/piekny-poczatek/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4206&ter_idt=880fb1a3ac07c03058650b3148a92667",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Two-date contemporary repertoire production at Studio Teatrgaleria.",
+      "why": "Decent mid-tier house option, less urgent than Studio's bigger draws.",
+      "perf": [
+        [
+          "2027-02-21",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4206&ter_idt=880fb1a3ac07c03058650b3148a92667"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T14:54:31Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-20",
+        "2027-02-21"
+      ]
     },
     {
       "k": "ulani|teatr narodowy",
@@ -11430,6 +11377,43 @@
       "new_dates": []
     },
     {
+      "k": "co sie wydarzylo w madison county|studio teatrgaleria",
+      "t": "Co się wydarzyło w Madison County (The Bridges of Madison County)",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/co-sie-wydarzylo-w-madison-county/",
+      "tk": "https://teatrstudio.pl/pl/teatr/wydarzenia/co-sie-wydarzylo-w-madison-county/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of the classic romantic drama at Warsaw's Teatr Studio.",
+      "why": "Solid repertoire at a top Warsaw stage, though Polish-only and short of a must-see landmark.",
+      "perf": [
+        [
+          "2027-03-30",
+          "19:30"
+        ],
+        [
+          "2027-03-31",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-30T15:22:36Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-30",
+        "2027-03-31"
+      ]
+    },
+    {
       "k": "kiefer|jassmine",
       "t": "Kiefer",
       "c": "music",
@@ -11780,6 +11764,34 @@
       "new_dates": [
         "2027-04-18"
       ]
+    },
+    {
+      "k": "helena parys wamp i maszyna|muzeum sztuki nowoczesnej msn",
+      "t": "Helena Parys. Wamp i maszyna (Vamp and Machine)",
+      "c": "exhibition",
+      "v": "Muzeum Sztuki Nowoczesnej (MSN)",
+      "p": "",
+      "u": "https://artmuseum.pl/wystawy/helena-parys-wamp-i-maszyna",
+      "tk": "https://artmuseum.pl/wystawy/helena-parys-wamp-i-maszyna",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Thu & Sat 11:00–19:00, Fri 11:00–20:00, Sun 11:00–18:00",
+      "free": "Free ground floor",
+      "what": "Curated exhibition at Warsaw's Museum of Modern Art featuring Helena Parys.",
+      "why": "Strong, language-free MSN programming worth planning around, though niche rather than a blockbuster.",
+      "perf": [],
+      "run": [
+        "2027-01-29",
+        "2027-05-05"
+      ],
+      "lang": "none",
+      "first_seen": "2026-12-30T15:22:36Z",
+      "is_new": true,
+      "new_dates": []
     }
   ]
 }
