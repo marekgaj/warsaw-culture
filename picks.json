@@ -1,18 +1,18 @@
 {
-  "built": "2026-12-30",
-  "built_at": "2026-12-30T22:16:49Z",
+  "built": "2026-12-31",
+  "built_at": "2026-12-31T15:32:40Z",
   "weeks": 16,
-  "sources_ok": 23,
+  "sources_ok": 22,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
     "total": 304,
     "must_see": 51,
-    "curated_8plus": 181,
+    "curated_8plus": 182,
     "top_picks": 51,
     "new_drops": 304,
     "coming_soon": 3,
-    "sold_out": 8
+    "sold_out": 7
   },
   "picks": [
     {
@@ -21,8 +21,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://wspolczesny.pl/spektakle/bracia-lehman/",
-      "tk": "https://wspolczesny.pl/spektakle/bracia-lehman/",
+      "u": "https://e-teatr.pl/bracia-lehman-s31135",
+      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
@@ -34,10 +34,6 @@
       "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
       "why": "Monumental text, flagship Warsaw ensemble, and eight straight sold-out nights—hunt returns immediately.",
       "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
         [
           "2026-12-31",
           "19:00"
@@ -79,407 +75,6 @@
         "2027-01-20",
         "2027-01-21"
       ]
-    },
-    {
-      "k": "chlopki|teatr wspolczesny",
-      "t": "Chłopki",
-      "c": "theatre",
-      "v": "Teatr Współczesny",
-      "p": "",
-      "u": "https://e-teatr.pl/chlopki-s30695",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Sławomir Narloch stages a theatrical take on the lives of Polish rural women at Teatr Współczesny.",
-      "why": "Ambitious adaptation of a major Polish cultural topic at one of Warsaw's sharpest repertory houses.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2027-01-13",
-          "19:00"
-        ],
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-01-15",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15"
-      ]
-    },
-    {
-      "k": "mala empiria|studio teatrgaleria",
-      "t": "Mała empiria",
-      "c": "theatre",
-      "v": "STUDIO teatrgaleria",
-      "p": "",
-      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary stage piece directed by Anna Ilczuk at avant-leaning STUDIO teatrgaleria.",
-      "why": "Consistently rewarding modern Warsaw theatre at a top venue with sharp artistic curation.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "16:30",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139"
-        ],
-        [
-          "2027-02-20",
-          "16:00"
-        ],
-        [
-          "2027-03-29",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4242&ter_idt=c2fb95e84a68a21a367e29f476b48410"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-02-20"
-      ]
-    },
-    {
-      "k": "w progu|teatr ateneum im stefana jaracza",
-      "t": "W progu",
-      "c": "theatre",
-      "v": "Teatr Ateneum im. Stefana Jaracza",
-      "p": "",
-      "u": "https://e-teatr.pl/w-progu-s13869",
-      "tk": "https://teatrateneum.pl/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary Polish drama directed by acclaimed filmmaker Bartek Konopka at Teatr Ateneum.",
-      "why": "A strong directorial draw at a storied repertory house makes this a solid Warsaw theatre night.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "17:00"
-        ],
-        [
-          "2027-01-31",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-30",
-        "2027-01-31"
-      ]
-    },
-    {
-      "k": "wicked|teatr muzyczny roma",
-      "t": "Wicked",
-      "c": "theatre",
-      "v": "Teatr Muzyczny Roma",
-      "p": "",
-      "u": "https://e-teatr.pl/wicked-s29436",
-      "tk": "https://www.teatrroma.pl/repertuar/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
-      "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-06",
-          "19:00"
-        ],
-        [
-          "2027-01-07",
-          "19:00"
-        ],
-        [
-          "2027-01-08",
-          "19:00"
-        ],
-        [
-          "2027-01-09",
-          "15:00"
-        ],
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-01-10",
-          "17:00"
-        ],
-        [
-          "2027-01-13",
-          "19:00"
-        ],
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-01-15",
-          "19:00"
-        ],
-        [
-          "2027-01-16",
-          "15:00"
-        ],
-        [
-          "2027-01-16",
-          "19:00"
-        ],
-        [
-          "2027-01-17",
-          "17:00"
-        ],
-        [
-          "2027-01-20",
-          "12:00"
-        ],
-        [
-          "2027-01-21",
-          "19:00"
-        ],
-        [
-          "2027-01-22",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "15:00"
-        ],
-        [
-          "2027-01-23",
-          "19:00"
-        ],
-        [
-          "2027-01-24",
-          "17:00"
-        ],
-        [
-          "2027-01-27",
-          "12:00"
-        ],
-        [
-          "2027-01-28",
-          "18:00"
-        ],
-        [
-          "2027-01-29",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "15:00"
-        ],
-        [
-          "2027-01-30",
-          "19:00"
-        ],
-        [
-          "2027-01-31",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-24",
-        "2027-01-27",
-        "2027-01-28",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31"
-      ]
-    },
-    {
-      "k": "co po grace|teatr polonia",
-      "t": "Co po Grace?",
-      "c": "theatre",
-      "v": "Teatr Polonia",
-      "p": "",
-      "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
-      "tk": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Chamber comedy-drama directed by Krzysztof Dracz at Teatr Polonia.",
-      "why": "Competent, actor-forward mid-tier repertory fare worth a casual look for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00"
-        ],
-        [
-          "2026-12-31",
-          "17:00"
-        ],
-        [
-          "2026-12-31",
-          "20:00"
-        ],
-        [
-          "2027-02-16",
-          "19:00"
-        ],
-        [
-          "2027-02-17",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "otworz oczy|teatr polski w warszawie",
-      "t": "Otwórz oczy",
-      "c": "theatre",
-      "v": "Teatr Polski w Warszawie",
-      "p": "",
-      "u": "https://e-teatr.pl/otworz-oczy-s31159",
-      "tk": "https://www.teatrpolski.waw.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Igor Gorzkowski directs a Polish-language drama on the classical stage of Teatr Polski.",
-      "why": "Respected director and only two upcoming dates make it a solid radar pick for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "very very happy end|teatr powszechny",
-      "t": "Very, very happy end",
-      "c": "theatre",
-      "v": "Teatr Powszechny",
-      "p": "",
-      "u": "https://powszechny.com/pl/spektakle/very-very-happy-end",
-      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4297&idt=456ccd9bf383b52b20005f476db67316&d=3&idw=422",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary Polish production featuring Karolina Adamczyk at boldly progressive Teatr Powszechny.",
-      "why": "Powszechny rarely plays it safe, making this an intriguing lower-key pick for adventurous theatregoers.",
-      "perf": [
-        [
-          "2026-12-30",
-          "19:00",
-          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4297&idt=456ccd9bf383b52b20005f476db67316&d=3&idw=422"
-        ],
-        [
-          "2026-12-31",
-          "18:00",
-          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422"
-        ],
-        [
-          "2026-12-31",
-          "20:30",
-          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4299&idt=096250c99c8e732e20747dddeea22118&d=3&idw=422"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
     },
     {
       "k": "nye non stop day 1 ben klock|smolna 38",
@@ -666,13 +261,13 @@
       "v": "Teatr Współczesny",
       "p": "",
       "u": "https://wspolczesny.pl/spektakle/pacyfisci/",
-      "tk": "https://wspolczesny.pl/spektakle/pacyfisci/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
       "top": false,
-      "so": true,
-      "tk_st": "sold_out",
+      "so": false,
+      "tk_st": "available",
       "hrs": "",
       "free": "",
       "what": "Contemporary Polish drama at Teatr Współczesny starring acclaimed character actor Jacek Braciak.",
@@ -680,7 +275,8 @@
       "perf": [
         [
           "2026-12-31",
-          "17:30"
+          "17:30",
+          "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2026-12-31",
@@ -703,6 +299,195 @@
         "2027-01-02",
         "2027-01-03"
       ]
+    },
+    {
+      "k": "wicked|teatr muzyczny roma",
+      "t": "Wicked",
+      "c": "theatre",
+      "v": "Teatr Muzyczny Roma",
+      "p": "",
+      "u": "https://e-teatr.pl/wicked-s29436",
+      "tk": "https://www.teatrroma.pl/repertuar/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
+      "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
+      "perf": [
+        [
+          "2026-12-31",
+          "19:00"
+        ],
+        [
+          "2027-01-06",
+          "19:00"
+        ],
+        [
+          "2027-01-07",
+          "19:00"
+        ],
+        [
+          "2027-01-08",
+          "19:00"
+        ],
+        [
+          "2027-01-09",
+          "15:00"
+        ],
+        [
+          "2027-01-09",
+          "19:00"
+        ],
+        [
+          "2027-01-10",
+          "17:00"
+        ],
+        [
+          "2027-01-13",
+          "19:00"
+        ],
+        [
+          "2027-01-14",
+          "19:00"
+        ],
+        [
+          "2027-01-15",
+          "19:00"
+        ],
+        [
+          "2027-01-16",
+          "15:00"
+        ],
+        [
+          "2027-01-16",
+          "19:00"
+        ],
+        [
+          "2027-01-17",
+          "17:00"
+        ],
+        [
+          "2027-01-20",
+          "12:00"
+        ],
+        [
+          "2027-01-21",
+          "19:00"
+        ],
+        [
+          "2027-01-22",
+          "19:00"
+        ],
+        [
+          "2027-01-23",
+          "15:00"
+        ],
+        [
+          "2027-01-23",
+          "19:00"
+        ],
+        [
+          "2027-01-24",
+          "17:00"
+        ],
+        [
+          "2027-01-27",
+          "12:00"
+        ],
+        [
+          "2027-01-28",
+          "18:00"
+        ],
+        [
+          "2027-01-29",
+          "19:00"
+        ],
+        [
+          "2027-01-30",
+          "15:00"
+        ],
+        [
+          "2027-01-30",
+          "19:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ]
+    },
+    {
+      "k": "co po grace|teatr polonia",
+      "t": "Co po Grace?",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1008249",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Chamber comedy-drama directed by Krzysztof Dracz at Teatr Polonia.",
+      "why": "Competent, actor-forward mid-tier repertory fare worth a casual look for Polish speakers.",
+      "perf": [
+        [
+          "2026-12-31",
+          "17:00"
+        ],
+        [
+          "2026-12-31",
+          "20:00"
+        ],
+        [
+          "2027-02-16",
+          "19:00"
+        ],
+        [
+          "2027-02-17",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": []
     },
     {
       "k": "dom otwarty|teatr polski w warszawie",
@@ -869,6 +654,41 @@
       ],
       "run": null,
       "lang": "",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "very very happy end|teatr powszechny",
+      "t": "Very, very happy end",
+      "c": "theatre",
+      "v": "Teatr Powszechny",
+      "p": "",
+      "u": "https://powszechny.com/pl/spektakle/very-very-happy-end",
+      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary Polish production featuring Karolina Adamczyk at boldly progressive Teatr Powszechny.",
+      "why": "Powszechny rarely plays it safe, making this an intriguing lower-key pick for adventurous theatregoers.",
+      "perf": [
+        [
+          "2026-12-31",
+          "18:00",
+          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422"
+        ],
+        [
+          "2026-12-31",
+          "20:30"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": []
@@ -1251,6 +1071,48 @@
       "new_dates": [
         "2027-01-02",
         "2027-01-03"
+      ]
+    },
+    {
+      "k": "mala empiria|studio teatrgaleria",
+      "t": "Mała empiria",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary stage piece directed by Anna Ilczuk at avant-leaning STUDIO teatrgaleria.",
+      "why": "Consistently rewarding modern Warsaw theatre at a top venue with sharp artistic curation.",
+      "perf": [
+        [
+          "2027-01-03",
+          "16:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3974&ter_idt=b669114e56d6757bd6ac506ce3752139"
+        ],
+        [
+          "2027-02-20",
+          "16:00"
+        ],
+        [
+          "2027-03-29",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4242&ter_idt=c2fb95e84a68a21a367e29f476b48410"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-02-20"
       ]
     },
     {
@@ -3084,6 +2946,48 @@
       "new_dates": [
         "2027-01-13",
         "2027-01-14"
+      ]
+    },
+    {
+      "k": "chlopki|teatr wspolczesny",
+      "t": "Chłopki",
+      "c": "theatre",
+      "v": "Teatr Współczesny",
+      "p": "",
+      "u": "https://e-teatr.pl/chlopki-s30695",
+      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Sławomir Narloch stages a theatrical take on the lives of Polish rural women at Teatr Współczesny.",
+      "why": "Ambitious adaptation of a major Polish cultural topic at one of Warsaw's sharpest repertory houses.",
+      "perf": [
+        [
+          "2027-01-13",
+          "19:00"
+        ],
+        [
+          "2027-01-14",
+          "19:00"
+        ],
+        [
+          "2027-01-15",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
       ]
     },
     {
@@ -7264,6 +7168,43 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-30",
+        "2027-01-31"
+      ]
+    },
+    {
+      "k": "w progu|teatr ateneum im stefana jaracza",
+      "t": "W progu",
+      "c": "theatre",
+      "v": "Teatr Ateneum im. Stefana Jaracza",
+      "p": "",
+      "u": "https://e-teatr.pl/w-progu-s13869",
+      "tk": "https://teatrateneum.pl/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary Polish drama directed by acclaimed filmmaker Bartek Konopka at Teatr Ateneum.",
+      "why": "A strong directorial draw at a storied repertory house makes this a solid Warsaw theatre night.",
+      "perf": [
+        [
+          "2027-01-30",
+          "17:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
       "is_new": true,
       "new_dates": [
         "2027-01-30",
@@ -11762,6 +11703,38 @@
       "is_new": true,
       "new_dates": [
         "2027-04-18"
+      ]
+    },
+    {
+      "k": "ninajirachi|klub stodola",
+      "t": "Ninajirachi",
+      "c": "music",
+      "v": "Klub Stodoła",
+      "p": "",
+      "u": "https://www.stodola.pl/koncerty/ninajirachi-137225.html",
+      "tk": "https://ticketclub.pl/koncerty/ninajirachi-klub-stodola-warszawa-9936/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Australian electronic producer Ninajirachi brings her high-energy hyperpop and club set to Klub Stodoła.",
+      "why": "A rare Warsaw stop from a sharp, forward-thinking international producer—strong pick for fans of left-field dance music.",
+      "perf": [
+        [
+          "2027-04-20",
+          ""
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-31T15:32:40Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-20"
       ]
     },
     {
