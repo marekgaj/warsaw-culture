@@ -1,8 +1,8 @@
 {
   "built": "2026-12-31",
-  "built_at": "2026-12-31T15:32:40Z",
+  "built_at": "2026-12-31T22:00:17Z",
   "weeks": 16,
-  "sources_ok": 22,
+  "sources_ok": 23,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
@@ -12,7 +12,7 @@
     "top_picks": 51,
     "new_drops": 304,
     "coming_soon": 3,
-    "sold_out": 7
+    "sold_out": 8
   },
   "picks": [
     {
@@ -177,7 +177,7 @@
       "v": "STUDIO teatrgaleria",
       "p": "",
       "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3931&ter_idt=a7e7df0ca375fb0d458def8d14390356",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -191,8 +191,7 @@
       "perf": [
         [
           "2026-12-31",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3931&ter_idt=a7e7df0ca375fb0d458def8d14390356"
+          "19:00"
         ],
         [
           "2027-01-02",
@@ -261,7 +260,7 @@
       "v": "Teatr Współczesny",
       "p": "",
       "u": "https://wspolczesny.pl/spektakle/pacyfisci/",
-      "tk": "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
+      "tk": "https://wspolczesny.pl/spektakle/pacyfisci/",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -275,8 +274,7 @@
       "perf": [
         [
           "2026-12-31",
-          "17:30",
-          "https://biletomat.pl/embedded/rezerwacja/354752?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
+          "17:30"
         ],
         [
           "2026-12-31",
@@ -542,8 +540,8 @@
       "tier": "radar",
       "urg": "one_night",
       "top": false,
-      "so": false,
-      "tk_st": "available",
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
       "free": "",
       "what": "Teatr Wielki's festive New Year's Eve symphonic gala modelled on London's Last Night of the Proms.",
@@ -634,7 +632,7 @@
       "v": "Nowy Teatr",
       "p": "",
       "u": "https://nowyteatr.org/pl/kalendarz/przetanczmy-to",
-      "tk": "https://bilety.nowyteatr.org/nienumerowane.html?id=3157&idt=2684281dfb1335a1b6c68f414e325826",
+      "tk": "https://nowyteatr.org/pl/kalendarz/przetanczmy-to",
       "s": 7,
       "tier": "radar",
       "urg": "one_night",
@@ -648,8 +646,7 @@
       "perf": [
         [
           "2026-12-31",
-          "20:00",
-          "https://bilety.nowyteatr.org/nienumerowane.html?id=3157&idt=2684281dfb1335a1b6c68f414e325826"
+          "20:00"
         ]
       ],
       "run": null,
