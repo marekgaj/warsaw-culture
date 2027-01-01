@@ -1,43 +1,71 @@
 {
-  "built": "2026-12-31",
-  "built_at": "2026-12-31T22:00:17Z",
+  "built": "2027-01-01",
+  "built_at": "2027-01-01T15:56:38Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
-    "total": 304,
-    "must_see": 51,
-    "curated_8plus": 182,
-    "top_picks": 51,
-    "new_drops": 304,
+    "total": 317,
+    "must_see": 53,
+    "curated_8plus": 192,
+    "top_picks": 53,
+    "new_drops": 200,
     "coming_soon": 3,
-    "sold_out": 8
+    "sold_out": 7
   },
   "picks": [
+    {
+      "k": "nye non stop day 2 eargasm god|smolna 38",
+      "t": "NYE Non Stop Day 2: Eargasm God",
+      "c": "club",
+      "v": "Smolna 38",
+      "p": "",
+      "u": "https://smolna38.org/events/nye-non-stop-day-2",
+      "tk": "https://smolna38.org/events/nye-non-stop-day-2",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Second day of Smolna's New Year marathon led by Polish hard-dance fixture Eargasm God across four rooms.",
+      "why": "Fun, high-energy continuation for marathon survivors, though mostly local outside the headliner.",
+      "perf": [
+        [
+          "2027-01-01",
+          "21:00"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2026-12-29T13:59:22Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-01-01"
+      ]
+    },
     {
       "k": "bracia lehman|teatr wspolczesny",
       "t": "Bracia Lehman (The Lehman Trilogy)",
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/bracia-lehman-s31135",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/bracia-lehman/",
+      "tk": "https://wspolczesny.pl/spektakle/bracia-lehman/",
       "s": 9,
       "tier": "must_see",
       "urg": "fast_sellout",
       "top": true,
-      "so": false,
-      "tk_st": "available",
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
       "free": "",
       "what": "Oskar Winiarski directs Stefano Massini's sweeping family-and-capitalism epic at Teatr Współczesny.",
       "why": "Monumental text, flagship Warsaw ensemble, and eight straight sold-out nights—hunt returns immediately.",
       "perf": [
-        [
-          "2026-12-31",
-          "19:00"
-        ],
         [
           "2027-01-02",
           "19:00"
@@ -66,7 +94,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-02",
         "2027-01-03",
@@ -74,652 +102,6 @@
         "2027-01-19",
         "2027-01-20",
         "2027-01-21"
-      ]
-    },
-    {
-      "k": "nye non stop day 1 ben klock|smolna 38",
-      "t": "NYE Non Stop Day 1: Ben Klock",
-      "c": "club",
-      "v": "Smolna 38",
-      "p": "",
-      "u": "https://smolna38.org/events/nye-non-stop-day-1",
-      "tk": "https://smolna38.org/events/nye-non-stop-day-1",
-      "s": 9,
-      "tier": "must_see",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Four-room New Year's Eve blowout at Smolna 38 headlined by Berghain resident techno icon Ben Klock.",
-      "why": "The flagship techno NYE ticket in Warsaw, anchored by a genuinely major international headliner.",
-      "perf": [
-        [
-          "2026-12-31",
-          "21:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2026-12-31"
-      ]
-    },
-    {
-      "k": "strach przed lataniem|tr warszawa",
-      "t": "Strach przed lataniem (Fear of Flying)",
-      "c": "theatre",
-      "v": "TR Warszawa",
-      "p": "",
-      "u": "https://trwarszawa.pl/program/strach-przed-lataniem/",
-      "tk": "https://trwarszawa.pl/program/strach-przed-lataniem/",
-      "s": 9,
-      "tier": "must_see",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Bold contemporary staging by Weronika Szczawińska at TR Warszawa riffing on Erica Jong's classic novel.",
-      "why": "Essential modern Warsaw theatre: incisive director, major flagship stage, genuinely provocative ideas.",
-      "perf": [
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "17:00"
-        ],
-        [
-          "2027-01-05",
-          "19:00"
-        ],
-        [
-          "2027-01-06",
-          "19:00"
-        ],
-        [
-          "2027-03-19",
-          "19:00"
-        ],
-        [
-          "2027-03-20",
-          "19:00"
-        ],
-        [
-          "2027-03-21",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-03-19",
-        "2027-03-20",
-        "2027-03-21"
-      ]
-    },
-    {
-      "k": "magiczna rana|studio teatrgaleria",
-      "t": "Magiczna rana (The Magic Wound)",
-      "c": "theatre",
-      "v": "STUDIO teatrgaleria",
-      "p": "",
-      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/",
-      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Stage adaptation of Dorota Masłowska's razor-sharp novel, directed by Radosław B. Maciąg at STUDIO.",
-      "why": "Buzzy contemporary literary adaptation at one of Warsaw's most adventurous galleries-cum-theatres.",
-      "perf": [
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-02",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646"
-        ],
-        [
-          "2027-01-03",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3932&ter_idt=2d98f7c75e713cda8acf4ad1f6259616"
-        ],
-        [
-          "2027-03-05",
-          "19:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4234&ter_idt=20e73a0a835e416a9469ee10aa530234"
-        ],
-        [
-          "2027-03-07",
-          "16:00",
-          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4236&ter_idt=064364fda043807e78536ffb8f439599"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-03-05",
-        "2027-03-07"
-      ]
-    },
-    {
-      "k": "sylwester kuba wiecek jose torres|jassmine",
-      "t": "NYE: Kuba Więcek & Jose Torres",
-      "c": "music",
-      "v": "Jassmine",
-      "p": "",
-      "u": "https://jassmine.com/concert/sylwester-kuba-wiecek-jose-torres/",
-      "tk": "https://jassmine.com/concert/sylwester-kuba-wiecek-jose-torres/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "fast_sellout",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Sold-out New Year's Eve pairing saxophonist Kuba Więcek with percussionist Jose Torres.",
-      "why": "Inventive jazz-meets-Afro-Cuban fire that easily beats Warsaw's standard NYE parties.",
-      "perf": [
-        [
-          "2026-12-31",
-          "20:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "pacyfisci|teatr wspolczesny",
-      "t": "Pacyfiści (Pacifists)",
-      "c": "theatre",
-      "v": "Teatr Współczesny",
-      "p": "",
-      "u": "https://wspolczesny.pl/spektakle/pacyfisci/",
-      "tk": "https://wspolczesny.pl/spektakle/pacyfisci/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary Polish drama at Teatr Współczesny starring acclaimed character actor Jacek Braciak.",
-      "why": "Top-tier Warsaw rep stage anchored by one of Poland's sharpest actors; strong pick if you speak Polish.",
-      "perf": [
-        [
-          "2026-12-31",
-          "17:30"
-        ],
-        [
-          "2026-12-31",
-          "20:30"
-        ],
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-02",
-        "2027-01-03"
-      ]
-    },
-    {
-      "k": "wicked|teatr muzyczny roma",
-      "t": "Wicked",
-      "c": "theatre",
-      "v": "Teatr Muzyczny Roma",
-      "p": "",
-      "u": "https://e-teatr.pl/wicked-s29436",
-      "tk": "https://www.teatrroma.pl/repertuar/",
-      "s": 8,
-      "tier": "worth_it",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
-      "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
-      "perf": [
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-06",
-          "19:00"
-        ],
-        [
-          "2027-01-07",
-          "19:00"
-        ],
-        [
-          "2027-01-08",
-          "19:00"
-        ],
-        [
-          "2027-01-09",
-          "15:00"
-        ],
-        [
-          "2027-01-09",
-          "19:00"
-        ],
-        [
-          "2027-01-10",
-          "17:00"
-        ],
-        [
-          "2027-01-13",
-          "19:00"
-        ],
-        [
-          "2027-01-14",
-          "19:00"
-        ],
-        [
-          "2027-01-15",
-          "19:00"
-        ],
-        [
-          "2027-01-16",
-          "15:00"
-        ],
-        [
-          "2027-01-16",
-          "19:00"
-        ],
-        [
-          "2027-01-17",
-          "17:00"
-        ],
-        [
-          "2027-01-20",
-          "12:00"
-        ],
-        [
-          "2027-01-21",
-          "19:00"
-        ],
-        [
-          "2027-01-22",
-          "19:00"
-        ],
-        [
-          "2027-01-23",
-          "15:00"
-        ],
-        [
-          "2027-01-23",
-          "19:00"
-        ],
-        [
-          "2027-01-24",
-          "17:00"
-        ],
-        [
-          "2027-01-27",
-          "12:00"
-        ],
-        [
-          "2027-01-28",
-          "18:00"
-        ],
-        [
-          "2027-01-29",
-          "19:00"
-        ],
-        [
-          "2027-01-30",
-          "15:00"
-        ],
-        [
-          "2027-01-30",
-          "19:00"
-        ],
-        [
-          "2027-01-31",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-24",
-        "2027-01-27",
-        "2027-01-28",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31"
-      ]
-    },
-    {
-      "k": "co po grace|teatr polonia",
-      "t": "Co po Grace?",
-      "c": "theatre",
-      "v": "Teatr Polonia",
-      "p": "",
-      "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
-      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1008249",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Chamber comedy-drama directed by Krzysztof Dracz at Teatr Polonia.",
-      "why": "Competent, actor-forward mid-tier repertory fare worth a casual look for Polish speakers.",
-      "perf": [
-        [
-          "2026-12-31",
-          "17:00"
-        ],
-        [
-          "2026-12-31",
-          "20:00"
-        ],
-        [
-          "2027-02-16",
-          "19:00"
-        ],
-        [
-          "2027-02-17",
-          "19:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "dom otwarty|teatr polski w warszawie",
-      "t": "Dom otwarty (Open House)",
-      "c": "theatre",
-      "v": "Teatr Polski w Warszawie",
-      "p": "",
-      "u": "https://e-teatr.pl/dom-otwarty-s28289",
-      "tk": "https://www.teatrpolski.waw.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Michał Bałucki's 19th-century Polish bourgeois comedy directed by Krystyna Janda at Teatr Polski.",
-      "why": "Handsome classic repertory with Janda's lively touch — solid heritage outing, though conservative.",
-      "perf": [
-        [
-          "2026-12-31",
-          "19:00"
-        ],
-        [
-          "2027-01-02",
-          "19:00"
-        ],
-        [
-          "2027-01-03",
-          "17:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-02",
-        "2027-01-03"
-      ]
-    },
-    {
-      "k": "gala sylwestrowa last night of the proms in warsaw|teatr wielki opera narodowa",
-      "t": "Gala Sylwestrowa: Last Night of the Proms in Warsaw",
-      "c": "concert",
-      "v": "Teatr Wielki – Opera Narodowa",
-      "p": "",
-      "u": "https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/",
-      "tk": "https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/",
-      "s": 7,
-      "tier": "radar",
-      "urg": "one_night",
-      "top": false,
-      "so": true,
-      "tk_st": "sold_out",
-      "hrs": "",
-      "free": "",
-      "what": "Teatr Wielki's festive New Year's Eve symphonic gala modelled on London's Last Night of the Proms.",
-      "why": "Glittery, language-free holiday spectacle—fun for the occasion, if predictably crowd-pleasing.",
-      "perf": [
-        [
-          "2026-12-31",
-          "20:00",
-          "https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "kinky boots|teatr dramatyczny",
-      "t": "Kinky Boots",
-      "c": "theatre",
-      "v": "Teatr Dramatyczny",
-      "p": "",
-      "u": "https://e-teatr.pl/kinky-boots-s19627",
-      "tk": "https://teatrdramatyczny.pl/repertuar",
-      "s": 7,
-      "tier": "radar",
-      "urg": "limited_run",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Polish staging of the Cyndi Lauper and Harvey Fierstein Broadway hit, directed by Ewelina Pietrowiak.",
-      "why": "Well-mounted, high-energy crowd-pleaser for musical fans, even if the IP feels familiar.",
-      "perf": [
-        [
-          "2026-12-31",
-          "20:00"
-        ],
-        [
-          "2027-01-02",
-          "20:00"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-02"
-      ]
-    },
-    {
-      "k": "koncert sylwestrowy zaproszenie do tanca|filharmonia narodowa",
-      "t": "Koncert sylwestrowy: Zaproszenie do tańca",
-      "c": "concert",
-      "v": "Filharmonia Narodowa",
-      "p": "",
-      "u": "https://filharmonia.pl/repertuar/koncert-sylwestrowy-2026",
-      "tk": "https://filharmonia.pl/repertuar/koncert-sylwestrowy-2026",
-      "s": 7,
-      "tier": "radar",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "New Year's Eve orchestral gala at Filharmonia Narodowa built around dance repertoire.",
-      "why": "Polished festive tradition with top players, even if holiday galas rarely break artistic ground.",
-      "perf": [
-        [
-          "2026-12-31",
-          "20:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "przetanczmy to sylwester w nowym teatrze|nowy teatr",
-      "t": "Przetańczmy to! Sylwester w Nowym Teatrze (NYE Party)",
-      "c": "music",
-      "v": "Nowy Teatr",
-      "p": "",
-      "u": "https://nowyteatr.org/pl/kalendarz/przetanczmy-to",
-      "tk": "https://nowyteatr.org/pl/kalendarz/przetanczmy-to",
-      "s": 7,
-      "tier": "radar",
-      "urg": "one_night",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Nowy Teatr’s New Year’s Eve dance night featuring the Wojtek Mazolewski Quintet and actors.",
-      "why": "Cooler than your average NYE gala thanks to Mazolewski’s band, though still a festive party night.",
-      "perf": [
-        [
-          "2026-12-31",
-          "20:00"
-        ]
-      ],
-      "run": null,
-      "lang": "",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "very very happy end|teatr powszechny",
-      "t": "Very, very happy end",
-      "c": "theatre",
-      "v": "Teatr Powszechny",
-      "p": "",
-      "u": "https://powszechny.com/pl/spektakle/very-very-happy-end",
-      "tk": "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Contemporary Polish production featuring Karolina Adamczyk at boldly progressive Teatr Powszechny.",
-      "why": "Powszechny rarely plays it safe, making this an intriguing lower-key pick for adventurous theatregoers.",
-      "perf": [
-        [
-          "2026-12-31",
-          "18:00",
-          "https://bilety.powszechny.com/rezerwacja/numerowane.html?id=4298&idt=96e4781183955a5d1e7416ba2ab24972&d=3&idw=422"
-        ],
-        [
-          "2026-12-31",
-          "20:30"
-        ]
-      ],
-      "run": null,
-      "lang": "pl",
-      "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
-    },
-    {
-      "k": "nye non stop day 2 eargasm god|smolna 38",
-      "t": "NYE Non Stop Day 2: Eargasm God",
-      "c": "club",
-      "v": "Smolna 38",
-      "p": "",
-      "u": "https://smolna38.org/events/nye-non-stop-day-2",
-      "tk": "https://smolna38.org/events/nye-non-stop-day-2",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Second day of Smolna's New Year marathon led by Polish hard-dance fixture Eargasm God across four rooms.",
-      "why": "Fun, high-energy continuation for marathon survivors, though mostly local outside the headliner.",
-      "perf": [
-        [
-          "2027-01-01",
-          "21:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
-      "new_dates": [
-        "2027-01-01"
       ]
     },
     {
@@ -765,10 +147,68 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-05",
         "2027-02-06"
+      ]
+    },
+    {
+      "k": "strach przed lataniem|tr warszawa",
+      "t": "Strach przed lataniem (Fear of Flying)",
+      "c": "theatre",
+      "v": "TR Warszawa",
+      "p": "",
+      "u": "https://trwarszawa.pl/program/strach-przed-lataniem/",
+      "tk": "https://trwarszawa.pl/program/strach-przed-lataniem/",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Bold contemporary staging by Weronika Szczawińska at TR Warszawa riffing on Erica Jong's classic novel.",
+      "why": "Essential modern Warsaw theatre: incisive director, major flagship stage, genuinely provocative ideas.",
+      "perf": [
+        [
+          "2027-01-02",
+          "19:00"
+        ],
+        [
+          "2027-01-03",
+          "17:00"
+        ],
+        [
+          "2027-01-05",
+          "19:00"
+        ],
+        [
+          "2027-01-06",
+          "19:00"
+        ],
+        [
+          "2027-03-19",
+          "19:00"
+        ],
+        [
+          "2027-03-20",
+          "19:00"
+        ],
+        [
+          "2027-03-21",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
       ]
     },
     {
@@ -806,11 +246,60 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-02",
         "2027-01-03",
         "2027-01-05"
+      ]
+    },
+    {
+      "k": "magiczna rana|studio teatrgaleria",
+      "t": "Magiczna rana (The Magic Wound)",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of Dorota Masłowska's razor-sharp novel, directed by Radosław B. Maciąg at STUDIO.",
+      "why": "Buzzy contemporary literary adaptation at one of Warsaw's most adventurous galleries-cum-theatres.",
+      "perf": [
+        [
+          "2027-01-02",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4201&ter_idt=7fd250d08e91984bd6432d1840c11646"
+        ],
+        [
+          "2027-01-03",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=3932&ter_idt=2d98f7c75e713cda8acf4ad1f6259616"
+        ],
+        [
+          "2027-03-05",
+          "19:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4234&ter_idt=20e73a0a835e416a9469ee10aa530234"
+        ],
+        [
+          "2027-03-07",
+          "16:00",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4236&ter_idt=064364fda043807e78536ffb8f439599"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-03-05",
+        "2027-03-07"
       ]
     },
     {
@@ -844,7 +333,44 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
+      "new_dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ]
+    },
+    {
+      "k": "pacyfisci|teatr wspolczesny",
+      "t": "Pacyfiści (Pacifists)",
+      "c": "theatre",
+      "v": "Teatr Współczesny",
+      "p": "",
+      "u": "https://e-teatr.pl/pacyfisci-s31134",
+      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Contemporary Polish drama at Teatr Współczesny starring acclaimed character actor Jacek Braciak.",
+      "why": "Top-tier Warsaw rep stage anchored by one of Poland's sharpest actors; strong pick if you speak Polish.",
+      "perf": [
+        [
+          "2027-01-02",
+          "19:00"
+        ],
+        [
+          "2027-01-03",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
       "new_dates": [
         "2027-01-02",
         "2027-01-03"
@@ -893,7 +419,7 @@
       "run": null,
       "lang": "pl-en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -929,7 +455,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-02",
         "2027-01-03"
@@ -1030,8 +556,77 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "dom otwarty|teatr polski w warszawie",
+      "t": "Dom otwarty (Open House)",
+      "c": "theatre",
+      "v": "Teatr Polski w Warszawie",
+      "p": "",
+      "u": "https://e-teatr.pl/dom-otwarty-s28289",
+      "tk": "https://www.teatrpolski.waw.pl/repertuar",
+      "s": 7,
+      "tier": "radar",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Michał Bałucki's 19th-century Polish bourgeois comedy directed by Krystyna Janda at Teatr Polski.",
+      "why": "Handsome classic repertory with Janda's lively touch — solid heritage outing, though conservative.",
+      "perf": [
+        [
+          "2027-01-02",
+          "19:00"
+        ],
+        [
+          "2027-01-03",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ]
+    },
+    {
+      "k": "kinky boots|teatr dramatyczny",
+      "t": "Kinky Boots",
+      "c": "theatre",
+      "v": "Teatr Dramatyczny",
+      "p": "",
+      "u": "https://e-teatr.pl/kinky-boots-s19627",
+      "tk": "https://teatrdramatyczny.pl/repertuar",
+      "s": 7,
+      "tier": "radar",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Polish staging of the Cyndi Lauper and Harvey Fierstein Broadway hit, directed by Ewelina Pietrowiak.",
+      "why": "Well-mounted, high-energy crowd-pleaser for musical fans, even if the IP feels familiar.",
+      "perf": [
+        [
+          "2027-01-02",
+          "20:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-01-02"
+      ]
     },
     {
       "k": "napis|teatr ateneum im stefana jaracza",
@@ -1064,7 +659,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-02",
         "2027-01-03"
@@ -1107,7 +702,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-20"
       ]
@@ -1147,7 +742,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-03",
         "2027-01-05",
@@ -1182,7 +777,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -1212,7 +807,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -1254,7 +849,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -1263,8 +858,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/kto-chce-byc-Zydem-s26481",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/kto-chce-byc-zydem/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359714?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 7,
       "tier": "radar",
       "urg": "",
@@ -1282,17 +877,19 @@
         ],
         [
           "2027-01-06",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359714?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-07",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359715?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-05",
         "2027-01-06",
@@ -1326,7 +923,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-05"
       ]
@@ -1337,8 +934,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/trucizna-s31714",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/trucizna/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359818?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -1360,22 +957,167 @@
         ],
         [
           "2027-01-08",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359818?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-09",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359824?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-06",
         "2027-01-07",
         "2027-01-08",
         "2027-01-09"
+      ]
+    },
+    {
+      "k": "wicked|teatr muzyczny roma",
+      "t": "Wicked",
+      "c": "theatre",
+      "v": "Teatr Muzyczny Roma",
+      "p": "",
+      "u": "https://e-teatr.pl/wicked-s29436",
+      "tk": "https://www.teatrroma.pl/repertuar/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Wojciech Kępczyński directs Warsaw's big-budget Polish staging of the Broadway musical hit at Roma.",
+      "why": "Splashy, polished blockbuster spectacle—strong entertainment value across an ample 27-date run.",
+      "perf": [
+        [
+          "2027-01-06",
+          "19:00"
+        ],
+        [
+          "2027-01-07",
+          "19:00"
+        ],
+        [
+          "2027-01-08",
+          "19:00"
+        ],
+        [
+          "2027-01-09",
+          "15:00"
+        ],
+        [
+          "2027-01-09",
+          "19:00"
+        ],
+        [
+          "2027-01-10",
+          "17:00"
+        ],
+        [
+          "2027-01-13",
+          "19:00"
+        ],
+        [
+          "2027-01-14",
+          "19:00"
+        ],
+        [
+          "2027-01-15",
+          "19:00"
+        ],
+        [
+          "2027-01-16",
+          "15:00"
+        ],
+        [
+          "2027-01-16",
+          "19:00"
+        ],
+        [
+          "2027-01-17",
+          "17:00"
+        ],
+        [
+          "2027-01-20",
+          "12:00"
+        ],
+        [
+          "2027-01-21",
+          "19:00"
+        ],
+        [
+          "2027-01-22",
+          "19:00"
+        ],
+        [
+          "2027-01-23",
+          "15:00"
+        ],
+        [
+          "2027-01-23",
+          "19:00"
+        ],
+        [
+          "2027-01-24",
+          "17:00"
+        ],
+        [
+          "2027-01-27",
+          "12:00"
+        ],
+        [
+          "2027-01-28",
+          "18:00"
+        ],
+        [
+          "2027-01-29",
+          "19:00"
+        ],
+        [
+          "2027-01-30",
+          "15:00"
+        ],
+        [
+          "2027-01-30",
+          "19:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
       ]
     },
     {
@@ -1419,7 +1161,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10"
@@ -1468,7 +1210,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08"
       ]
@@ -1531,7 +1273,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-17",
         "2027-02-18",
@@ -1565,7 +1307,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-07"
       ]
@@ -1617,7 +1359,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-07",
         "2027-01-08",
@@ -1678,7 +1420,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-19",
         "2027-02-20",
@@ -1716,7 +1458,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09"
@@ -1773,7 +1515,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-05",
         "2027-03-06",
@@ -1815,7 +1557,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09",
@@ -1853,7 +1595,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09"
@@ -1890,7 +1632,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -1991,15 +1733,33 @@
         [
           "2027-04-03",
           "18:00"
+        ],
+        [
+          "2027-04-09",
+          "19:30"
+        ],
+        [
+          "2027-04-10",
+          "18:00"
+        ],
+        [
+          "2027-04-16",
+          "19:30"
+        ],
+        [
+          "2027-04-17",
+          "18:00"
         ]
       ],
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
-        "2027-04-02",
-        "2027-04-03"
+        "2027-04-09",
+        "2027-04-10",
+        "2027-04-16",
+        "2027-04-17"
       ]
     },
     {
@@ -2065,7 +1825,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-24",
         "2027-02-25",
@@ -2104,7 +1864,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09"
@@ -2149,7 +1909,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09",
@@ -2192,7 +1952,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09",
@@ -2230,7 +1990,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-08",
         "2027-01-09"
@@ -2270,13 +2030,33 @@
         [
           "2027-02-25",
           "19:00"
+        ],
+        [
+          "2027-03-24",
+          "19:00"
+        ],
+        [
+          "2027-03-25",
+          "19:00"
+        ],
+        [
+          "2027-03-29",
+          "16:00"
+        ],
+        [
+          "2027-03-29",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-24",
+        "2027-03-25",
+        "2027-03-29"
+      ]
     },
     {
       "k": "byk|studio teatrgaleria",
@@ -2311,7 +2091,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10"
@@ -2364,7 +2144,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10",
@@ -2404,7 +2184,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10"
@@ -2441,7 +2221,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10"
@@ -2477,13 +2257,24 @@
         [
           "2027-01-23",
           "16:00"
+        ],
+        [
+          "2027-03-13",
+          "15:30"
+        ],
+        [
+          "2027-03-14",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-13",
+        "2027-03-14"
+      ]
     },
     {
       "k": "szczesliwe dni|teatr dramatyczny",
@@ -2516,7 +2307,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-09",
         "2027-01-10"
@@ -2555,7 +2346,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-10",
         "2027-01-12"
@@ -2586,7 +2377,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2614,7 +2405,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2643,13 +2434,19 @@
         [
           "2027-02-19",
           "19:00"
+        ],
+        [
+          "2027-03-14",
+          "16:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-14"
+      ]
     },
     {
       "k": "zygmunt krauze x hashtag ensemble listen and think koncert premierowy plyty|studio koncertowe polskiego radia",
@@ -2678,7 +2475,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-10"
       ]
@@ -2708,7 +2505,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2736,7 +2533,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2745,8 +2542,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/cravate-club-s30753",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/cravate-club/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359834?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 7,
       "tier": "radar",
       "urg": "limited_run",
@@ -2760,17 +2557,19 @@
       "perf": [
         [
           "2027-01-10",
-          "17:00"
+          "17:00",
+          "https://biletomat.pl/embedded/rezerwacja/359834?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-12",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359846?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-10",
         "2027-01-12"
@@ -2801,7 +2600,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2831,7 +2630,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-10"
       ]
@@ -2867,7 +2666,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -2900,13 +2699,24 @@
         [
           "2027-03-02",
           "19:00"
+        ],
+        [
+          "2027-04-06",
+          "19:00"
+        ],
+        [
+          "2027-04-13",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-04-06",
+        "2027-04-13"
+      ]
     },
     {
       "k": "23 i pol godziny|teatr wspolczesny",
@@ -2914,8 +2724,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/23-i-pol-godziny-s30818",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/23-i-pol-godziny/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359852?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "fast_sellout",
@@ -2929,7 +2739,8 @@
       "perf": [
         [
           "2027-01-13",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359852?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-14",
@@ -2939,7 +2750,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-13",
         "2027-01-14"
@@ -2951,8 +2762,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/chlopki-s30695",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/chlopki/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359720?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -2974,13 +2785,14 @@
         ],
         [
           "2027-01-15",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359720?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-13",
         "2027-01-14",
@@ -3014,7 +2826,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-13"
       ]
@@ -3053,13 +2865,24 @@
         [
           "2027-02-14",
           "16:00"
+        ],
+        [
+          "2027-03-12",
+          "19:00"
+        ],
+        [
+          "2027-03-13",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-12",
+        "2027-03-13"
+      ]
     },
     {
       "k": "reprezentacja|nowy teatr",
@@ -3098,7 +2921,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -3128,7 +2951,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -3170,7 +2993,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-14",
         "2027-01-15",
@@ -3236,7 +3059,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-12",
         "2027-02-13",
@@ -3270,7 +3093,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -3308,7 +3131,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3368,7 +3191,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-06",
         "2027-02-07",
@@ -3410,7 +3233,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3444,7 +3267,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -3500,7 +3323,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-12",
         "2027-03-13",
@@ -3542,7 +3365,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3591,7 +3414,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3634,7 +3457,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3668,7 +3491,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15"
       ]
@@ -3695,13 +3518,19 @@
         [
           "2027-01-15",
           "19:00"
+        ],
+        [
+          "2027-03-19",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-19"
+      ]
     },
     {
       "k": "ostatnia lekcja|teatr ateneum im stefana jaracza",
@@ -3738,7 +3567,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3788,7 +3617,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3830,7 +3659,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-15",
         "2027-01-16",
@@ -3864,7 +3693,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -3898,7 +3727,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-17"
@@ -3910,8 +3739,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/laborantka-s29725",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/laborantka/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359869?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "limited_run",
@@ -3925,7 +3754,8 @@
       "perf": [
         [
           "2027-01-16",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359869?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-17",
@@ -3935,7 +3765,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-17"
@@ -3972,7 +3802,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-17"
@@ -4012,13 +3842,24 @@
         [
           "2027-02-14",
           "19:00"
+        ],
+        [
+          "2027-03-06",
+          "15:30"
+        ],
+        [
+          "2027-03-07",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-06",
+        "2027-03-07"
+      ]
     },
     {
       "k": "il matrimonio segreto potajemne malzenstwo|warszawska opera kameralna",
@@ -4051,7 +3892,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-18"
@@ -4088,7 +3929,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-17"
@@ -4127,7 +3968,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16",
         "2027-01-17"
@@ -4160,7 +4001,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-16"
       ]
@@ -4213,7 +4054,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4243,7 +4084,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4271,7 +4112,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4301,8 +4142,41 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "pozegnanie z tytulem laborantka|teatr wspolczesny",
+      "t": "Pożegnanie z tytułem: Laborantka",
+      "c": "theatre",
+      "v": "Teatr Współczesny",
+      "p": "",
+      "u": "https://wspolczesny.pl/spektakle/laborantka/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359888?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Final farewell performance of the play Laborantka at Teatr Współczesny.",
+      "why": "Respected dramatic venue saying goodbye to a title, though strictly for Polish-speaking audiences.",
+      "perf": [
+        [
+          "2027-01-17",
+          "17:00",
+          "https://biletomat.pl/embedded/rezerwacja/359888?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-17"
+      ]
     },
     {
       "k": "maz i zona|teatr polonia",
@@ -4343,7 +4217,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4384,7 +4258,7 @@
       "run": null,
       "lang": "",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-19",
         "2027-01-20",
@@ -4418,7 +4292,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4452,7 +4326,7 @@
       "run": null,
       "lang": "",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-19",
         "2027-01-20"
@@ -4511,7 +4385,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-12",
         "2027-02-13",
@@ -4524,8 +4398,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/wstyd-s22346",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/wstyd/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359731?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -4551,21 +4425,24 @@
         ],
         [
           "2027-01-29",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359731?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-30",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359732?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-31",
-          "17:00"
+          "17:00",
+          "https://biletomat.pl/embedded/rezerwacja/359733?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-19",
         "2027-01-20",
@@ -4622,7 +4499,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-19",
         "2027-01-20",
@@ -4653,13 +4530,19 @@
         [
           "2027-01-19",
           "19:00"
+        ],
+        [
+          "2027-03-09",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-09"
+      ]
     },
     {
       "k": "sztuka wywiadu|teatr polonia",
@@ -4700,7 +4583,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4730,7 +4613,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-20"
       ]
@@ -4773,7 +4656,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-20",
         "2027-01-21",
@@ -4811,7 +4694,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-20",
         "2027-01-21"
@@ -4848,7 +4731,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-20",
         "2027-01-21"
@@ -4917,7 +4800,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-12",
         "2027-02-13",
@@ -4952,7 +4835,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -4999,7 +4882,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-21",
         "2027-01-23",
@@ -5054,7 +4937,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5096,7 +4979,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-21",
         "2027-01-22",
@@ -5131,7 +5014,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-21"
       ]
@@ -5174,7 +5057,7 @@
       "run": null,
       "lang": "pl-en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5214,7 +5097,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-24"
@@ -5255,7 +5138,7 @@
       "run": null,
       "lang": "pl-en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5268,8 +5151,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/dwunastu-gniewnych-ludzi-s31425",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/dwunastu-gniewnych-ludzi/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359727?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -5283,15 +5166,18 @@
       "perf": [
         [
           "2027-01-22",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359727?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-23",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359728?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-24",
-          "17:00"
+          "17:00",
+          "https://biletomat.pl/embedded/rezerwacja/359729?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-26",
@@ -5301,7 +5187,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5344,7 +5230,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5394,7 +5280,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5428,7 +5314,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5458,7 +5344,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22"
       ]
@@ -5489,13 +5375,24 @@
         [
           "2027-01-23",
           "19:00"
+        ],
+        [
+          "2027-03-20",
+          "19:00"
+        ],
+        [
+          "2027-03-21",
+          "16:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-20",
+        "2027-03-21"
+      ]
     },
     {
       "k": "wariacje enigmatyczne|teatr ateneum im stefana jaracza",
@@ -5532,7 +5429,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-22",
         "2027-01-23",
@@ -5566,7 +5463,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5600,7 +5497,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-23",
         "2027-01-24"
@@ -5637,7 +5534,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-24"
       ]
@@ -5680,11 +5577,43 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-23",
         "2027-01-24",
         "2027-01-26"
+      ]
+    },
+    {
+      "k": "sublime|komuna warszawa",
+      "t": "Sublime",
+      "c": "theatre",
+      "v": "Komuna Warszawa",
+      "p": "0 USD",
+      "u": "https://komuna.warszawa.pl/wydarzenia/sublime-2/?occurrence=2027-01-23&#038;time=1800730800",
+      "tk": "https://komuna.warszawa.pl/wydarzenia/sublime-2/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "One-night solo performance by Kraczkowska at independent venue Komuna Warszawa.",
+      "why": "Sharp contemporary physical-performance booking from a standout performer at a vital indie stage.",
+      "perf": [
+        [
+          "2027-01-23",
+          ""
+        ]
+      ],
+      "run": null,
+      "lang": "",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-01-23"
       ]
     },
     {
@@ -5718,7 +5647,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-23",
         "2027-01-24"
@@ -5752,7 +5681,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-23"
       ]
@@ -5788,7 +5717,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-23",
         "2027-01-24"
@@ -5821,7 +5750,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5852,7 +5781,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-24"
       ]
@@ -5884,7 +5813,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5914,7 +5843,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5948,7 +5877,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -5982,7 +5911,7 @@
       "run": null,
       "lang": "pl-en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-26",
         "2027-01-27"
@@ -5994,8 +5923,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/afterplay-s31426",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/afterplay/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359913?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 7,
       "tier": "radar",
       "urg": "limited_run",
@@ -6009,17 +5938,19 @@
       "perf": [
         [
           "2027-01-26",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359913?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-27",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359916?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-26",
         "2027-01-27"
@@ -6056,7 +5987,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -6094,7 +6025,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-26",
         "2027-01-27",
@@ -6134,7 +6065,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-27",
         "2027-01-28"
@@ -6193,7 +6124,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-02",
         "2027-02-03",
@@ -6231,7 +6162,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-27",
         "2027-01-28"
@@ -6289,7 +6220,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-02",
         "2027-02-03"
@@ -6326,7 +6257,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28",
         "2027-01-29"
@@ -6371,7 +6302,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28",
         "2027-01-29",
@@ -6406,7 +6337,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -6456,7 +6387,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28",
         "2027-01-29",
@@ -6503,7 +6434,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28",
         "2027-01-29",
@@ -6550,7 +6481,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28",
         "2027-01-29",
@@ -6585,7 +6516,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -6594,8 +6525,8 @@
       "c": "theatre",
       "v": "Teatr Współczesny",
       "p": "",
-      "u": "https://e-teatr.pl/vanitas-s28934",
-      "tk": "https://www.wspolczesny.pl/repertuar/biezacy",
+      "u": "https://wspolczesny.pl/spektakle/vanitas/",
+      "tk": "https://biletomat.pl/embedded/rezerwacja/359903?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d",
       "s": 7,
       "tier": "radar",
       "urg": "one_night",
@@ -6609,13 +6540,14 @@
       "perf": [
         [
           "2027-01-28",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359903?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-28"
       ]
@@ -6655,7 +6587,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29",
         "2027-01-30",
@@ -6690,7 +6622,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -6720,7 +6652,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -6766,7 +6698,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-13",
         "2027-03-14"
@@ -6777,9 +6709,9 @@
       "t": "Szkoła uwodzenia",
       "c": "theatre",
       "v": "Komuna Warszawa",
-      "p": "",
-      "u": "https://e-teatr.pl/szkola-uwodzenia-s31436",
-      "tk": "https://komuna.warszawa.pl/kalendarz/",
+      "p": "0 USD",
+      "u": "https://komuna.warszawa.pl/wydarzenia/szkola-uwodzenia/?occurrence=2027-01-29&#038;time=1801249200",
+      "tk": "https://komuna.warszawa.pl/wydarzenia/szkola-uwodzenia/",
       "s": 8,
       "tier": "worth_it",
       "urg": "",
@@ -6796,18 +6728,30 @@
           "19:00"
         ],
         [
+          "2027-01-29",
+          ""
+        ],
+        [
           "2027-01-30",
           "19:00"
         ],
         [
+          "2027-01-30",
+          ""
+        ],
+        [
           "2027-01-31",
           "19:00"
+        ],
+        [
+          "2027-01-31",
+          ""
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29",
         "2027-01-30",
@@ -6849,7 +6793,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29",
         "2027-01-30",
@@ -6891,7 +6835,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29",
         "2027-01-30",
@@ -6946,7 +6890,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-05",
         "2027-02-06",
@@ -6980,7 +6924,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29"
       ]
@@ -6997,8 +6941,8 @@
       "tier": "radar",
       "urg": "one_night",
       "top": false,
-      "so": true,
-      "tk_st": "sold_out",
+      "so": false,
+      "tk_st": "available",
       "hrs": "",
       "free": "",
       "what": "Sold-out autobiographical anniversary monologue performed by Teatr Polonia founder Krystyna Janda.",
@@ -7007,13 +6951,19 @@
         [
           "2027-01-29",
           "19:00"
+        ],
+        [
+          "2027-03-16",
+          "19:00"
         ]
       ],
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-03-16"
+      ]
     },
     {
       "k": "once|teatr muzyczny roma",
@@ -7054,7 +7004,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-29",
         "2027-01-30",
@@ -7088,7 +7038,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7128,7 +7078,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-30",
         "2027-01-31"
@@ -7165,7 +7115,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-30",
         "2027-01-31"
@@ -7202,7 +7152,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-30",
         "2027-01-31"
@@ -7235,7 +7185,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7277,7 +7227,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7307,7 +7257,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7345,7 +7295,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-30",
         "2027-01-31"
@@ -7376,7 +7326,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7406,7 +7356,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7434,6 +7384,34 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": []
+    },
+    {
+      "k": "monolit w poszukiwaniu nowych materii po czlowieku|csw zamek ujazdowski",
+      "t": "{ Monolit } W poszukiwaniu nowych materii po człowieku",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/-monolit-",
+      "tk": "https://u-jazdowski.pl/program/wystawy/-monolit-",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Thematic exhibition at CSW Zamek Ujazdowski exploring post-human materiality and speculative ecologies beyond the anthropocene.",
+      "why": "An ambitious contemporary art proposal worth planning around if you're drawn to ecology, theory, and experimental media.",
+      "perf": [],
+      "run": [
+        "2026-01-01",
+        "2027-01-31"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
       "is_new": true,
       "new_dates": []
     },
@@ -7464,7 +7442,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7495,7 +7473,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-01-31"
       ]
@@ -7527,7 +7505,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7557,7 +7535,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7587,7 +7565,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7621,7 +7599,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7692,7 +7670,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7734,7 +7712,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7765,7 +7743,7 @@
       "run": null,
       "lang": "",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7801,7 +7779,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7852,7 +7830,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-05",
         "2027-02-06",
@@ -7888,7 +7866,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-05"
       ]
@@ -7920,7 +7898,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -7954,7 +7932,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-06",
         "2027-02-07"
@@ -7987,7 +7965,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8023,7 +8001,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-06",
         "2027-02-07"
@@ -8062,7 +8040,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-07",
         "2027-02-09"
@@ -8093,7 +8071,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8123,7 +8101,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8156,13 +8134,19 @@
         [
           "2027-03-07",
           "18:00"
+        ],
+        [
+          "2027-04-11",
+          "18:00"
         ]
       ],
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-04-11"
+      ]
     },
     {
       "k": "sinfonia varsovia koncert urodzinowy|teatr wielki opera narodowa",
@@ -8192,7 +8176,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8228,7 +8212,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-09",
         "2027-02-10"
@@ -8261,7 +8245,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8292,7 +8276,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8343,7 +8327,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-11",
         "2027-02-12",
@@ -8379,7 +8363,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8425,7 +8409,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8455,7 +8439,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:41Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-12"
       ]
@@ -8498,7 +8482,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-12",
         "2027-02-13",
@@ -8551,7 +8535,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-27",
         "2027-02-28"
@@ -8584,7 +8568,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8614,7 +8598,7 @@
       "run": null,
       "lang": "",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8644,7 +8628,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:41Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-13"
       ]
@@ -8676,7 +8660,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-13"
       ]
@@ -8708,7 +8692,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8738,7 +8722,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-13"
       ]
@@ -8768,7 +8752,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8798,7 +8782,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8854,7 +8838,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-30"
       ]
@@ -8886,7 +8870,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -8916,7 +8900,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T14:14:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-14"
       ]
@@ -8948,8 +8932,53 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "co po grace|teatr polonia",
+      "t": "Co po Grace?",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.teatrpolonia.pl/event-data/4971/co-po-grace-2025-11-24-12-43-12-684",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1008249",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Chamber comedy-drama directed by Krzysztof Dracz at Teatr Polonia.",
+      "why": "Competent, actor-forward mid-tier repertory fare worth a casual look for Polish speakers.",
+      "perf": [
+        [
+          "2027-02-16",
+          "19:00"
+        ],
+        [
+          "2027-02-17",
+          "19:00"
+        ],
+        [
+          "2027-03-10",
+          "19:00"
+        ],
+        [
+          "2027-03-11",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-03-10",
+        "2027-03-11"
+      ]
     },
     {
       "k": "czekajac na godota|teatr narodowy",
@@ -8994,7 +9023,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-17",
         "2027-02-18",
@@ -9029,7 +9058,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-18"
       ]
@@ -9077,7 +9106,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-18",
         "2027-02-19",
@@ -9124,7 +9153,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-18",
         "2027-02-20",
@@ -9158,7 +9187,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9188,7 +9217,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9234,7 +9263,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9264,7 +9293,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9305,7 +9334,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-19",
         "2027-02-20",
@@ -9347,7 +9376,7 @@
       "run": null,
       "lang": "pl-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9383,7 +9412,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-20",
         "2027-02-21"
@@ -9416,7 +9445,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9446,7 +9475,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9477,7 +9506,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-20",
         "2027-02-21"
@@ -9516,7 +9545,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-21",
         "2027-02-23"
@@ -9549,7 +9578,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9611,7 +9640,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9657,7 +9686,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9703,7 +9732,7 @@
       "run": null,
       "lang": "pl-en-sub",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-25",
         "2027-02-26",
@@ -9742,7 +9771,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-25"
       ]
@@ -9782,7 +9811,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-26",
         "2027-02-27",
@@ -9827,7 +9856,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-26",
         "2027-02-27",
@@ -9862,7 +9891,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9892,7 +9921,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9953,7 +9982,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -9987,7 +10016,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10023,7 +10052,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-27",
         "2027-02-28"
@@ -10056,7 +10085,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10084,7 +10113,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10112,7 +10141,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10153,13 +10182,38 @@
           "2027-03-05",
           "14:00",
           "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-03-05_14-00/"
+        ],
+        [
+          "2027-04-13",
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-04-13_14-00/"
+        ],
+        [
+          "2027-04-14",
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-04-14_14-00/"
+        ],
+        [
+          "2027-04-15",
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-04-15_14-00/"
+        ],
+        [
+          "2027-04-16",
+          "14:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/chodzenie/termin/2027-04-16_14-00/"
         ]
       ],
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
-      "new_dates": []
+      "is_new": false,
+      "new_dates": [
+        "2027-04-13",
+        "2027-04-14",
+        "2027-04-15",
+        "2027-04-16"
+      ]
     },
     {
       "k": "edyta bartosiewicz szkice|jassmine",
@@ -10188,7 +10242,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10229,7 +10283,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10259,7 +10313,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10295,7 +10349,7 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10325,7 +10379,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10355,8 +10409,40 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "zapiski z wygnania|teatr polonia",
+      "t": "Zapiski z wygnania",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.teatrpolonia.pl/event-data/3341/zapiski-z-wygnania",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1024134",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "One-night Polish-language dramatic performance at Teatr Polonia.",
+      "why": "A weightier, better-regarded entry in Polonia's usually lighter repertoire for Polish speakers.",
+      "perf": [
+        [
+          "2027-03-06",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-06"
+      ]
     },
     {
       "k": "elsewhere obara kullhammar vagan mjaset johansen|jassmine",
@@ -10385,7 +10471,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10415,7 +10501,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-11"
       ]
@@ -10451,7 +10537,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10481,7 +10567,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10511,8 +10597,78 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "ferdydurke|teatr polonia",
+      "t": "Ferdydurke",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.ochteatr.com.pl/event-data/4848/ferdydurke-2024-10-24",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1035399",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage adaptation of Witold Gombrowicz's classic novel at Teatr Polonia.",
+      "why": "Reliable literary staple for Polish speakers, if more conventional than Warsaw's experimental stages.",
+      "perf": [
+        [
+          "2027-03-11",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2026-12-29T13:39:33Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-03-11"
+      ]
+    },
+    {
+      "k": "pulverkopf|nowy teatr",
+      "t": "Pulverkopf",
+      "c": "theatre",
+      "v": "Nowy Teatr",
+      "p": "",
+      "u": "https://nowyteatr.org/pl/kalendarz/pulverkopf",
+      "tk": "https://bilety.nowyteatr.org/numerowane.html?id=3163&idt=d32d4d309a0f518a9083791ae7465462",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Stage production directed by Katarzyna Kalwat at Nowy Teatr across two dates.",
+      "why": "Essential contemporary Polish theatre from a sharp director at Warsaw's most vital repertory house.",
+      "perf": [
+        [
+          "2027-03-12",
+          "18:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3163&idt=d32d4d309a0f518a9083791ae7465462"
+        ],
+        [
+          "2027-03-12",
+          "19:00",
+          "https://bilety.nowyteatr.org/numerowane.html?id=3162&idt=5e39468f5405e92b6b30ef1a69209207"
+        ]
+      ],
+      "run": null,
+      "lang": "",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-12"
+      ]
     },
     {
       "k": "jakub jozef orlinski wielkie glosy|teatr wielki opera narodowa",
@@ -10542,7 +10698,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10572,7 +10728,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10602,7 +10758,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10630,7 +10786,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10658,7 +10814,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10686,7 +10842,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10714,7 +10870,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10744,7 +10900,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10772,7 +10928,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10806,7 +10962,7 @@
       "run": null,
       "lang": "",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-16",
         "2027-03-17"
@@ -10839,7 +10995,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10869,7 +11025,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10899,7 +11055,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10929,7 +11085,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -10959,7 +11115,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11005,7 +11161,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11046,8 +11202,40 @@
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
+    },
+    {
+      "k": "czarodziejska gora|nowy teatr",
+      "t": "Czarodziejska góra (The Magic Mountain)",
+      "c": "theatre",
+      "v": "Nowy Teatr",
+      "p": "",
+      "u": "https://nowyteatr.org/pl/kalendarz/czarodziejska-gora-2026",
+      "tk": "https://nowyteatr.org/pl/kalendarz/czarodziejska-gora-2026",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "fast_sellout",
+      "top": false,
+      "so": true,
+      "tk_st": "sold_out",
+      "hrs": "",
+      "free": "",
+      "what": "Single-night sold-out staging by Paweł Mykietyn and Andrzej Chyra at Nowy Teatr.",
+      "why": "Landmark modern music-theatre event that sells out immediately; hunt for returns if you can.",
+      "perf": [
+        [
+          "2027-03-19",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-19"
+      ]
     },
     {
       "k": "waglewski fisz emade|klub stodola",
@@ -11076,7 +11264,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11106,7 +11294,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11134,7 +11322,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11209,7 +11397,7 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T14:54:31Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-23",
         "2027-03-24",
@@ -11244,14 +11432,25 @@
           "2027-03-31",
           "19:00",
           "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-31_19-00/"
+        ],
+        [
+          "2027-04-02",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-04-02_19-00/"
+        ],
+        [
+          "2027-04-04",
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-04-04_18-00/"
         ]
       ],
       "run": null,
       "lang": "en-sub",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
-        "2027-03-31"
+        "2027-04-02",
+        "2027-04-04"
       ]
     },
     {
@@ -11282,7 +11481,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11310,7 +11509,7 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-29T13:39:33Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": []
     },
     {
@@ -11351,6 +11550,43 @@
       ]
     },
     {
+      "k": "cwaniary|teatr polonia",
+      "t": "Cwaniary",
+      "c": "theatre",
+      "v": "Teatr Polonia",
+      "p": "",
+      "u": "https://www.teatrpolonia.pl/event-data/3883/cwaniary",
+      "tk": "https://ochpolonia.bilety24.pl/tickets/type/id/1019153",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Polish-language repertory staging playing two dates at Teatr Polonia.",
+      "why": "Accessible mid-tier Warsaw theatre offering decent entertainment for Polish speakers on a free night.",
+      "perf": [
+        [
+          "2027-03-30",
+          "19:00"
+        ],
+        [
+          "2027-03-31",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-03-30",
+        "2027-03-31"
+      ]
+    },
+    {
       "k": "kiefer|jassmine",
       "t": "Kiefer",
       "c": "music",
@@ -11377,9 +11613,60 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-31"
+      ]
+    },
+    {
+      "k": "maria de buenos aires|teatr wielki opera narodowa",
+      "t": "María de Buenos Aires",
+      "c": "opera",
+      "v": "Teatr Wielki – Opera Narodowa",
+      "p": "",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/",
+      "tk": "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/termin/2027-04-01_19-00/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Two-part surrealist tango opera sung in Spanish with libretto by Horacio Ferrer.",
+      "why": "Vivid, atmospheric departure from standard opera fare; note that surtitles are Polish only.",
+      "perf": [
+        [
+          "2027-04-01",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/termin/2027-04-01_19-00/"
+        ],
+        [
+          "2027-04-03",
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/termin/2027-04-03_12-00/"
+        ],
+        [
+          "2027-04-10",
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/termin/2027-04-10_12-00/"
+        ],
+        [
+          "2027-04-11",
+          "12:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/maria-de-buenos-aires/termin/2027-04-11_12-00/"
+        ]
+      ],
+      "run": null,
+      "lang": "en-sub",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-01",
+        "2027-04-03",
+        "2027-04-10",
+        "2027-04-11"
       ]
     },
     {
@@ -11409,9 +11696,48 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-01"
+      ]
+    },
+    {
+      "k": "czarodziejski flet|teatr wielki opera narodowa",
+      "t": "Czarodziejski flet (The Magic Flute)",
+      "c": "opera",
+      "v": "Teatr Wielki – Opera Narodowa",
+      "p": "",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejski-flet/",
+      "tk": "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejski-flet/termin/2027-04-03_19-00/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "limited_run",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Mozart's two-act opera performed in German at Teatr Wielki – Opera Narodowa.",
+      "why": "Dependable big-stage repertory classic with just two dates, though listed with Polish surtitles only.",
+      "perf": [
+        [
+          "2027-04-03",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejski-flet/termin/2027-04-03_19-00/"
+        ],
+        [
+          "2027-04-18",
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejski-flet/termin/2027-04-18_18-00/"
+        ]
+      ],
+      "run": null,
+      "lang": "en-sub",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-03",
+        "2027-04-18"
       ]
     },
     {
@@ -11441,6 +11767,39 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
+      "is_new": false,
+      "new_dates": [
+        "2027-04-03"
+      ]
+    },
+    {
+      "k": "manon|studio teatrgaleria",
+      "t": "Manon",
+      "c": "theatre",
+      "v": "STUDIO teatrgaleria",
+      "p": "",
+      "u": "https://teatrstudio.pl/pl/aktualnosci/the-met-live-in-hd-2026-27-bilety-i-karnety/",
+      "tk": "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4142&ter_idt=873e72659975d8868115f50e9d414334",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Single-date Polish-language stage production at STUDIO teatrgaleria.",
+      "why": "Strong house reputation makes it worth checking on a free night, though limited details temper hype.",
+      "perf": [
+        [
+          "2027-04-03",
+          "17:30",
+          "https://bilety.teatrstudio.pl/numerowane.html?ter_id=4142&ter_idt=873e72659975d8868115f50e9d414334"
+        ]
+      ],
+      "run": null,
+      "lang": "pl",
+      "first_seen": "2027-01-01T15:56:38Z",
       "is_new": true,
       "new_dates": [
         "2027-04-03"
@@ -11473,7 +11832,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-04"
       ]
@@ -11505,9 +11864,98 @@
       "run": null,
       "lang": "pl",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-04"
+      ]
+    },
+    {
+      "k": "prometeusz|teatr wielki opera narodowa",
+      "t": "Prometeusz (Prometheus)",
+      "c": "ballet",
+      "v": "Teatr Wielki – Opera Narodowa",
+      "p": "",
+      "u": "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/",
+      "tk": "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-08_19-00/",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Full-length two-act contemporary ballet premiered by the Polish National Ballet.",
+      "why": "Major recent house creation and fully language-free, making it an easy pick for international audiences.",
+      "perf": [
+        [
+          "2027-04-08",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-08_19-00/"
+        ],
+        [
+          "2027-04-09",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-09_19-00/"
+        ],
+        [
+          "2027-04-10",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-10_19-00/"
+        ],
+        [
+          "2027-04-11",
+          "18:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-11_18-00/"
+        ],
+        [
+          "2027-04-17",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-17_19-00/"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-08",
+        "2027-04-09",
+        "2027-04-10",
+        "2027-04-11",
+        "2027-04-17"
+      ]
+    },
+    {
+      "k": "swiatlo w mroku|filharmonia narodowa",
+      "t": "Światło w mroku (Light in the Darkness)",
+      "c": "concert",
+      "v": "Filharmonia Narodowa",
+      "p": "",
+      "u": "https://filharmonia.pl/repertuar/swiatlo-w-mroku",
+      "tk": "https://filharmonia.pl/repertuar/swiatlo-w-mroku",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Evening concert at Filharmonia Narodowa scheduled for a single Thursday night.",
+      "why": "Language-free night at Warsaw's flagship concert hall; solid pick despite sparse programme notes.",
+      "perf": [
+        [
+          "2027-04-08",
+          "19:00"
+        ]
+      ],
+      "run": null,
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-08"
       ]
     },
     {
@@ -11537,7 +11985,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:41Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-10"
       ]
@@ -11569,7 +12017,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-10"
       ]
@@ -11601,7 +12049,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-12"
       ]
@@ -11633,7 +12081,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-15"
       ]
@@ -11665,7 +12113,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-17"
       ]
@@ -11697,7 +12145,7 @@
       "run": null,
       "lang": "en",
       "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-04-18"
       ]
@@ -11735,6 +12183,38 @@
       ]
     },
     {
+      "k": "dara|klub stodola",
+      "t": "DARA",
+      "c": "music",
+      "v": "Klub Stodoła",
+      "p": "",
+      "u": "https://www.stodola.pl/koncerty/dara-137237.html",
+      "tk": "https://ticketclub.pl/koncerty/dara-klub-stodola-warszawa-9985/",
+      "s": 7,
+      "tier": "radar",
+      "urg": "one_night",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "",
+      "free": "",
+      "what": "Bulgarian pop star DARA brings her glossy, high-energy dance-pop live set to Klub Stodoła for one night.",
+      "why": "Polished mainstream pop fun for fans of the genre, landing squarely in casual radar territory rather than essential Warsaw culture.",
+      "perf": [
+        [
+          "2027-04-21",
+          ""
+        ]
+      ],
+      "run": null,
+      "lang": "en",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": [
+        "2027-04-21"
+      ]
+    },
+    {
       "k": "helena parys wamp i maszyna|muzeum sztuki nowoczesnej msn",
       "t": "Helena Parys. Wamp i maszyna (Vamp and Machine)",
       "c": "exhibition",
@@ -11759,6 +12239,146 @@
       ],
       "lang": "none",
       "first_seen": "2026-12-30T15:22:36Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "23 04 08 08 2027 nadchodzaca rosliny i wojna monika drozynska|csw zamek ujazdowski",
+      "t": "Monika Drożyńska: Rośliny i wojna (Plants and War)",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/rosliny-i-wojna",
+      "tk": "https://u-jazdowski.pl/program/wystawy/rosliny-i-wojna",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Solo exhibition by Polish textile artist Monika Drożyńska examining the intersection of flora and conflict at CSW Zamek Ujazdowski.",
+      "why": "Drożyńska's sharp, politically charged embroidery works consistently make her one of Poland's more compelling contemporary voices.",
+      "perf": [],
+      "run": [
+        "",
+        "2027-08-08"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "09 04 22 08 2027 nadchodzaca tarik kiswanson|csw zamek ujazdowski",
+      "t": "Tarik Kiswanson",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/tarik-kiswanson",
+      "tk": "https://u-jazdowski.pl/program/wystawy/tarik-kiswanson",
+      "s": 9,
+      "tier": "must_see",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Solo exhibition by Prix Marcel Duchamp winner Tarik Kiswanson at CSW Zamek Ujazdowski.",
+      "why": "A rare, major Warsaw outing by an acclaimed international artist working across sculpture, sound, and video on memory and displacement.",
+      "perf": [],
+      "run": [
+        "",
+        "2027-08-22"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "julita wojcik|csw zamek ujazdowski",
+      "t": "Julita Wójcik",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/julita-wojcik-",
+      "tk": "https://u-jazdowski.pl/program/wystawy/julita-wojcik-",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Solo exhibition by Polish contemporary artist Julita Wójcik at CSW Zamek Ujazdowski.",
+      "why": "Notable institutional showcase from a major figure in Polish public and conceptual art.",
+      "perf": [],
+      "run": [
+        "2027-09-17",
+        "2028-01-17"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "nadchodzaca olga micinska|csw zamek ujazdowski",
+      "t": "Olga Micińska",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/olga-micinska",
+      "tk": "https://u-jazdowski.pl/program/wystawy/olga-micinska",
+      "s": 7,
+      "tier": "radar",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Upcoming solo exhibition by Olga Micińska at CSW Zamek Ujazdowski.",
+      "why": "Worth keeping on the art radar, though sparse advance details keep it below must-see status for now.",
+      "perf": [],
+      "run": [
+        "2027-09-17",
+        "2028-01-17"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
+      "is_new": true,
+      "new_dates": []
+    },
+    {
+      "k": "nadchodzaca toposy kobiecosci lat 80 w obiegu sztuki wspolczesnej|csw zamek ujazdowski",
+      "t": "Toposy kobiecości lat 80. w obiegu sztuki współczesnej",
+      "c": "exhibition",
+      "v": "CSW Zamek Ujazdowski",
+      "p": "",
+      "u": "https://u-jazdowski.pl/program/wystawy/wata-mieso-toposy-kobiecosci-lat-80-w-obiegu-sztuki-wspolczesnej",
+      "tk": "https://u-jazdowski.pl/program/wystawy/wata-mieso-toposy-kobiecosci-lat-80-w-obiegu-sztuki-wspolczesnej",
+      "s": 8,
+      "tier": "worth_it",
+      "urg": "",
+      "top": false,
+      "so": false,
+      "tk_st": "available",
+      "hrs": "Tue–Sun 11:00–19:00, Fri to 20:00",
+      "free": "",
+      "what": "Upcoming exhibition examining 1980s tropes of femininity in contemporary art at CSW.",
+      "why": "Focused institutional survey on a compelling art-historical angle at one of Warsaw's top venues.",
+      "perf": [],
+      "run": [
+        "2027-12-03",
+        "2028-05-07"
+      ],
+      "lang": "none",
+      "first_seen": "2027-01-01T15:56:38Z",
       "is_new": true,
       "new_dates": []
     }
