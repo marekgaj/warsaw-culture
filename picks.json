@@ -1,6 +1,6 @@
 {
   "built": "2027-01-01",
-  "built_at": "2027-01-01T15:56:38Z",
+  "built_at": "2027-01-01T22:22:53Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
@@ -12,7 +12,7 @@
     "top_picks": 53,
     "new_drops": 200,
     "coming_soon": 3,
-    "sold_out": 7
+    "sold_out": 8
   },
   "picks": [
     {
@@ -4127,8 +4127,8 @@
       "tier": "radar",
       "urg": "",
       "top": false,
-      "so": false,
-      "tk_st": "available",
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
       "free": "",
       "what": "Young Polish quintet brings high-energy avant-jazz and collective improvisation under the Jazz po Polsku banner.",
@@ -9608,7 +9608,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T22:18:05Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-02-24"
       ]
@@ -11356,7 +11356,7 @@
       "run": null,
       "lang": "none",
       "first_seen": "2026-12-29T22:18:05Z",
-      "is_new": true,
+      "is_new": false,
       "new_dates": [
         "2027-03-23",
         "2027-03-24"
