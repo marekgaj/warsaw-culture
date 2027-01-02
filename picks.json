@@ -1,52 +1,20 @@
 {
-  "built": "2027-01-01",
-  "built_at": "2027-01-01T22:22:53Z",
+  "built": "2027-01-02",
+  "built_at": "2027-01-02T14:42:33Z",
   "weeks": 16,
   "sources_ok": 23,
   "sources_total": 23,
   "default_tier": "curated",
   "stats": {
-    "total": 317,
+    "total": 316,
     "must_see": 53,
     "curated_8plus": 192,
     "top_picks": 53,
-    "new_drops": 200,
+    "new_drops": 199,
     "coming_soon": 3,
-    "sold_out": 8
+    "sold_out": 9
   },
   "picks": [
-    {
-      "k": "nye non stop day 2 eargasm god|smolna 38",
-      "t": "NYE Non Stop Day 2: Eargasm God",
-      "c": "club",
-      "v": "Smolna 38",
-      "p": "",
-      "u": "https://smolna38.org/events/nye-non-stop-day-2",
-      "tk": "https://smolna38.org/events/nye-non-stop-day-2",
-      "s": 7,
-      "tier": "radar",
-      "urg": "",
-      "top": false,
-      "so": false,
-      "tk_st": "available",
-      "hrs": "",
-      "free": "",
-      "what": "Second day of Smolna's New Year marathon led by Polish hard-dance fixture Eargasm God across four rooms.",
-      "why": "Fun, high-energy continuation for marathon survivors, though mostly local outside the headliner.",
-      "perf": [
-        [
-          "2027-01-01",
-          "21:00"
-        ]
-      ],
-      "run": null,
-      "lang": "none",
-      "first_seen": "2026-12-29T13:59:22Z",
-      "is_new": false,
-      "new_dates": [
-        "2027-01-01"
-      ]
-    },
     {
       "k": "bracia lehman|teatr wspolczesny",
       "t": "Bracia Lehman (The Lehman Trilogy)",
@@ -72,11 +40,13 @@
         ],
         [
           "2027-01-03",
-          "17:00"
+          "17:00",
+          "https://biletomat.pl/embedded/rezerwacja/359735?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-05",
-          "19:00"
+          "19:00",
+          "https://biletomat.pl/embedded/rezerwacja/359737?salesChannelId=1b4f0c5c-6ddf-4af9-b37d-dab030a9573d"
         ],
         [
           "2027-01-19",
@@ -9430,8 +9400,8 @@
       "tier": "radar",
       "urg": "",
       "top": false,
-      "so": false,
-      "tk_st": "available",
+      "so": true,
+      "tk_st": "sold_out",
       "hrs": "",
       "free": "",
       "what": "French-Canadian jazz vocalist Laura Anglade delivers poised, vintage-tinged phrasing and swing standards.",
@@ -11912,6 +11882,11 @@
           "2027-04-17",
           "19:00",
           "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-17_19-00/"
+        ],
+        [
+          "2027-04-22",
+          "19:00",
+          "https://teatrwielki.pl/kalendarium/2026-2027/prometeusz/termin/2027-04-22_19-00/"
         ]
       ],
       "run": null,
@@ -11919,11 +11894,7 @@
       "first_seen": "2027-01-01T15:56:38Z",
       "is_new": true,
       "new_dates": [
-        "2027-04-08",
-        "2027-04-09",
-        "2027-04-10",
-        "2027-04-11",
-        "2027-04-17"
+        "2027-04-22"
       ]
     },
     {
